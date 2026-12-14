@@ -13,6 +13,7 @@
   - [地图和全球定位系统（GPS）](#地图和全球定位系统（gps）)
   - [工单](#工单)
   - [工时记录](#工时记录)
+  - [控制面板](#控制面板)
   - [搜索引擎](#搜索引擎)
   - [数据库管理](#数据库管理)
   - [文件传输 - 对象存储和文件服务器](#文件传输---对象存储和文件服务器)
@@ -20,6 +21,7 @@
   - [文档管理 - 电子书](#文档管理---电子书)
   - [日志管理](#日志管理)
   - [流媒体 - 视频流媒体](#流媒体---视频流媒体)
+  - [流媒体 - 音频流媒体](#流媒体---音频流媒体)
   - [游戏](#游戏)
   - [游戏 - 管理工具和控制面板](#游戏---管理工具和控制面板)
   - [生成式人工智能（GenAI）](#生成式人工智能（genai）)
@@ -76,7 +78,7 @@
 
 - [CraftCMS](https://craftcms.com/) - 以内容为先的CMS，旨在为开发人员和内容管理者提供愉快的生活体验。 ([演示](https://craftcms.com/demo), [源代码](https://github.com/craftcms/cms)) `⊘ Proprietary` `PHP`
 - [Kirby](https://getkirby.com/) - 基于文件的CMS。易于设置。易于使用。非常灵活。 ([源代码](https://github.com/getkirby/kirby)) `⊘ Proprietary` `PHP`
-- [October](https://octobercms.com/) - 基于 Laravel PHP 框架的 CMS 平台。 ([源代码](https://github.com/octobercms/october)) `⊘ Proprietary` `PHP`
+- [october](https://octobercms.com/) - 基于 Laravel PHP 框架的 CMS 平台。 ([源代码](https://github.com/octobercms/october)) `⊘ Proprietary` `PHP`
 
 
 ### 分析
@@ -84,6 +86,7 @@
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
 - [RudderStack](https://rudderstack.com/) - 收集、统一、转换和存储客户数据，并将其路由到各种常见、流行的营销、销售和产品工具（Segment 的替代方案）。 ([源代码](https://github.com/rudderlabs/rudder-server/)) `Elastic-2.0` `Docker/K8S/Go/Node.js`
+- [SparkyFitness](https://codewithcj.github.io/SparkyFitness/) - 跟踪营养、运动、身体指标和健康数据的健身追踪工具（MyFitnessPal 的替代品）。 ([源代码](https://github.com/CodeWithCJ/SparkyFitness)) `⊘ Proprietary` `Docker`
 
 
 ### 地图和全球定位系统（GPS）
@@ -115,11 +118,18 @@
 - [Virtual TimeClock](https://www.redcort.com/timeclock) - 强大而易于使用的时间跟踪软件。 ([演示](https://www.redcort.com/timeclock/free-timeclock-software-trial)) `⊘ Proprietary` `Unknown`
 
 
+### 控制面板
+
+**[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
+
+- [Cosmos](https://cosmos-cloud.io/) - 自托管平台，集成反向代理、SSL 证书管理、SSO 认证、防火墙和 Docker 管理。 ([源代码](https://github.com/azukaar/cosmos-Server)) `Apache-2.0/Commons-Clause` `Docker/Go`
+
+
 ### 搜索引擎
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
-- [Elasticsearch](https://www.elastic.co/elasticsearch/) - 分布式的、RESTful的搜索和分析引擎。 ([源代码](https://github.com/elastic/elasticsearch)) `SSPL-1.0` `Java`
+- [ElasticSearch](https://www.elastic.co/elasticsearch/) - 分布式的、RESTful的搜索和分析引擎。 ([源代码](https://github.com/elastic/elasticsearch)) `SSPL-1.0` `Java`
 
 
 ### 数据库管理
@@ -128,7 +138,7 @@
 
 - [Cluster Control](https://severalnines.com/clustercontrol/) - 用监控、负载均衡等功能在几次点击中设置多个数据库。 `⊘ Proprietary` `deb/Ansible/Shell/Docker`
 - [Directus](https://directus.io/) - 一个用于SQL数据库的即时应用和API。Directus为开发人员提供了一个实时的GraphQL+REST API，可包装新的或现有的SQL数据库，并为非技术用户提供了直观的管理应用。 ([源代码](https://github.com/directus/directus)) `BUSL-1.1` `Node.js/Docker`
-- [MindsDB](https://mindsdb.com/) - 现有数据库的 AI 层，让你能够使用标准查询语句轻松开发、训练和部署最先进的机器学习模型。 ([源代码](https://github.com/mindsdb/minds)) `Elastic-2.0` `Docker/Python`
+- [MindsDB](https://mindsdb.com/) - 现有数据库的 AI 层，让你能够使用标准查询语句轻松开发、训练和部署最先进的机器学习模型。 ([源代码](https://github.com/mindsdb/mindshub)) `Elastic-2.0` `Docker/Python`
 - [NocoDB](https://www.nocodb.com/) - 无代码平台，可将任何数据库转换为智能电子表格（Airtable 和 Smartsheet 的替代品）。 ([源代码](https://github.com/nocodb/nocodb)) `SUL-1.0` `Node.js/Docker`
 
 
@@ -136,6 +146,7 @@
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
+- [Hoodik](https://hoodik.io) - 端到端加密的云存储服务器。文件在浏览器中加密和解密，服务器只保存密文。可运行于 SQLite 或 PostgreSQL，数据块存储于本地磁盘或任何兼容 S3 的服务。 ([源代码](https://github.com/hudikhq/hoodik)) `CC-BY-NC-4.0` `Docker`
 - [sftpgo Community Edition](https://github.com/drakkan/sftpgo) - 灵活、功能齐全且高度可配置的 SFTP 服务器，支持可选的 FTP/S 和 WebDAV。 `AGPL-3.0/⊘ Proprietary` `Go/deb/Docker`
 
 
@@ -174,6 +185,13 @@
 - [Subsonic](http://www.subsonic.org/pages/index.jsp) - 基于 Web 的媒体流媒体和点歌机。 ([演示](http://demo.subsonic.org/j_acegi_security_check?j_username=guest4&j_password=guest&_acegi_security_remember_me=check)) `⊘ Proprietary` `Unknown`
 
 
+### 流媒体 - 音频流媒体
+
+**[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
+
+- [Väinö](https://supponexus.com/products/vaino) - 面向树莓派的高保真音乐服务器，提供 iOS 和 Android 配套应用。 `⊘ Proprietary` `Python`
+
+
 ### 游戏
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
@@ -199,7 +217,7 @@
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
-- [OXID eShop](https://oxidforge.org/en/) - OXID eShop是一款功能丰富、灵活的开源电子商务软件。 ([源代码](https://github.com/OXID-eSales/oxideshop_ce)) `⊘ Proprietary` `PHP`
+- [OXID eShop](https://oxidforge.org/en/) - 功能丰富、灵活的电子商务软件。 ([源代码](https://github.com/OXID-eSales/oxideshop_ce)) `⊘ Proprietary` `PHP`
 - [Sharetribe](https://www.sharetribe.com) - 开源平台，可用于创建自己的点对点市场，也提供SaaS模型。 ([源代码](https://github.com/sharetribe/sharetribe)) `⊘ Proprietary` `Ruby`
 
 
@@ -261,6 +279,7 @@
 - [Akaunting](https://akaunting.com/) - 为小型企业和自由职业者设计的会计软件。 ([源代码](https://github.com/akaunting/akaunting)) `BUSL-1.1` `PHP`
 - [Assets](https://github.com/venil7/assets) `⚠` - 个人净资产与投资追踪工具。 `⊘ Proprietary` `Docker`
 - [Invoice Ninja](https://www.invoiceninja.org/) - 在线向客户开具发票的强大工具。 ([演示](https://app.invoiceninja.com/invoices/create), [源代码](https://github.com/invoiceninja/invoiceninja)) `Elastic-2.0` `PHP/Docker/K8S`
+- [monetr](https://monetr.app/) - 专注于规划周期性支出的预算应用。 ([源代码](https://github.com/monetr/monetr)) `FSL-1.1-MIT` `Docker/K8S`
 - [Pancake](https://www.pancakeapp.com/) - 在线发票、项目管理、时间跟踪和提案软件。 `⊘ Proprietary` `PHP`
 
 
@@ -277,14 +296,14 @@
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
-- [RepoFlow](https://www.repoflow.io) - 简化 npm、PyPI、Docker、Go、Helm 等的包管理。提供 10GB 存储、10GB 带宽、100 个包和无限用户的免费云端试用，或可自托管（仅限个人使用）。 `⊘ Proprietary` `Node.js/Docker`
+- [RepoFlow](https://www.repoflow.io) - 简化 npm、PyPI、Docker、Go、Helm 等的包管理。云端可免费试用，提供 10GB 存储、10GB 带宽、100 个包和无限用户；也可在自有服务器上部署，仅限个人使用。 `⊘ Proprietary` `Node.js/Docker`
 
 
 ### 软件开发 - 低代码
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
-- [Budibase](https://www.budibase.com) - 在几分钟内构建和自动化内部工具、管理面板、仪表板、CRUD 应用等（与 Outsystems、Retool、Mendix、Appian 等类似）。 ([源代码](https://github.com/Budibase/budibase)) `⊘ Proprietary` `Node.js/Docker/K8S`
+- [Budibase](https://www.budibase.com) - 在几分钟内构建并自动化内部工具、管理面板、仪表板、CRUD 应用等（Outsystems、Retool、Mendix 的替代品）。 ([源代码](https://github.com/Budibase/budibase)) `⊘ Proprietary` `Node.js/Docker/K8S`
 - [Dify.ai](https://dify.ai) - 构建、测试和部署LLM应用程序。 ([源代码](https://github.com/langgenius/dify)) `Apache-2.0/Commons-Clause` `Docker`
 - [UI Bakery](https://uibakery.io) - 快速构建内部工具、客户门户和 CRUD 应用。配置定时任务和 Webhook。通过 GUI 创建结构和管理数据。 ([演示](https://cloud.uibakery.io), [源代码](https://github.com/uibakery/self-hosted)) `⊘ Proprietary` `Docker/K8S`
 
@@ -303,7 +322,6 @@
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
-- [92five](https://github.com/chintanbanugaria/92five) - 自托管的项目管理应用。 `⊘ Proprietary` `PHP`
 - [Active Collab](https://activecollab.com/) - 项目管理。 `⊘ Proprietary` `PHP`
 - [BitBucket Server](https://www.atlassian.com/software/bitbucket/enterprise/data-center) - 企业级 Git 解决方案（GitLab 的替代品）。 `⊘ Proprietary` `Java`
 - [Buddy Enterprise](https://buddy.works/) - Git 和持续集成/交付平台。 `⊘ Proprietary` `Node.js/Java`
@@ -337,7 +355,7 @@
 - [Chatwoot](https://www.chatwoot.com) - 客户沟通平台（Intercom 和 Zendesk 的替代品）。 ([源代码](https://github.com/chatwoot/chatwoot)) `⊘ Proprietary` `Ruby/Docker/K8S`
 - [Groupboard](https://www.groupboard.com/products/) - 在线白板、音频/视频会议、屏幕共享、共享代码编辑和可选的会话录制/回放。 `⊘ Proprietary` `Unknown`
 - [Mattermost](https://mattermost.com/) - 用于安全协作的平台，覆盖整个软件开发生命周期，可与Gitlab集成（替代Slack）。 ([源代码](https://github.com/mattermost/mattermost)) `⊘ Proprietary` `Go/Docker/K8S`
-- [PrivMX WebMail](https://privmx.com) - 替代性的私有邮件系统 - 基于Web，通过设计端到端加密，自托管，去中心化，使用独立的PKI。易于安装和管理，免费软件，开源。 `⊘ Proprietary` `PHP`
+- [PrivMX WebMail](https://privmx.com) - 基于 Web、使用独立 PKI 的端到端加密电子邮件平台。 `⊘ Proprietary` `PHP`
 - [Virola Messenger](https://virola.io/) - 支持私聊与群聊、持续语音和视频会议、文件共享、集成任务板的即时通讯与协作工具（Slack 替代品）。 `⊘ Proprietary` `C++`
 - [WorkAdventure](https://workadventu.re) - 以16位RPG视频游戏的形式呈现的虚拟办公/虚拟会议应用。 ([演示](https://play.staging.workadventu.re/@/tcm/workadventure/wa-village), [源代码](https://github.com/workadventure/workadventure)) `AGPL-3.0/Commons-Clause` `Docker`
 
@@ -385,6 +403,7 @@
 - `Commons-Clause` - [Commons Clause License](https://commonsclause.com/)
 - `DPL` - [Devblocks Public License 1.0](https://cerb.ai/license/)
 - `Elastic-2.0` - [Elastic License 2.0](https://spdx.org/licenses/Elastic-2.0.html)
+- `FSL-1.1-MIT` - [Functional Source License, Version 1.1, MIT Future License](https://spdx.org/licenses/FSL-1.1-MIT.html)
 - `NPOSL-3.0` - [Non-Profit Open Software License 3.0](https://spdx.org/licenses/NPOSL-3.0.html)
 - `SSPL-1.0` - [Server Side Public License](https://spdx.org/licenses/SSPL-1.0.html)
 - `SUL-1.0` - [Sustainable Use License v1.0](https://spdx.org/licenses/SUL-1.0.html)
