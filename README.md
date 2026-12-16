@@ -1229,7 +1229,7 @@ _相关: [档案和数字保存](#档案和数字保存)_
 
 [数字媒体](https://en.wikipedia.org/wiki/Digital_media)管理工具和软件。
 
-_相关: [自动化](#自动化), [流媒体](#流媒体), [流媒体 - 音频流媒体](#流媒体---音频流媒体), [流媒体 - 多媒体流媒体](#流媒体---多媒体流媒体), [流媒体 - 视频流媒体](#流媒体---视频流媒体)_
+_相关: [自动化](#自动化), [流媒体 - 音频流媒体](#流媒体---音频流媒体), [流媒体 - 多媒体流媒体](#流媒体---多媒体流媒体), [流媒体 - 视频流媒体](#流媒体---视频流媒体)_
 
 - [Autoredact](https://github.com/karant-dev/AutoRedact) - 客户端本地 OCR 自动检测并模糊图片中敏感信息的隐私脱敏工具。 `MIT` `TypeScript`
 - [Avataaars Generator](https://github.com/fangpenlin/avataaars-generator) - 生成 Avataaars 头像的简易 React 应用。 `MIT` `TypeScript`
