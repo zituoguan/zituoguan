@@ -163,7 +163,6 @@
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
-- [Bookwyrm](https://joinbookwyrm.com/) - Bookwyrm 是一个社交网络，用于追踪阅读、讨论图书、撰写书评，并发现下一本要读的书。 ([源代码](https://github.com/bookwyrm-social/bookwyrm)) `⊘ Proprietary` `Python`
 - [Ubooquity](https://vaemendis.net/ubooquity/) - 用于漫画和电子书库的免费、多用途、轻量级、多平台且安全的家庭服务器。 `⊘ Proprietary` `Java`
 
 
