@@ -183,7 +183,7 @@
 
 管理和优化 AI 智能体上下文信息的工具与框架，包括上下文数据库、上下文管理器和个性化上下文引擎。
 
-- [Agentic Context Engine](https://www.kayba.ai) - 让 AI 智能体从经验中学习。通过上下文管理实现智能体的持续改进和知识积累。 ([源代码](https://github.com/kayba-ai/agentic-context-engine)) `Apache-2.0` `Python/Docker`
+- [Agentic Context Engine](https://www.kayba.ai) - 让 AI 智能体从经验中持续学习的上下文引擎。 ([源代码](https://github.com/kayba-ai/agentic-context-engine)) `Apache-2.0` `Python/Docker`
 - [Alive](https://alivecontext.com) - Claude Code 的个人上下文管理器，持久化你的工作上下文、偏好和学习历程。 ([源代码](https://github.com/alivecontext/alive)) `MIT` `Python/Docker`
 - [Context Portal](https://github.com/GreatScottyMac/context-portal) - 基于 MCP 的记忆库服务，构建项目级知识图谱来增强 AI 助手的能力和上下文理解。 `Apache-2.0` `Python/Docker`
 - [OpenContext](https://0xranx.github.io/OpenContext) - 个人上下文存储，为 AI 智能体提供持久化上下文管理，支持内置技能和桌面 GUI。 ([源代码](https://github.com/0xranx/OpenContext)) `MIT` `Node.js/Docker`
@@ -198,8 +198,8 @@
 个人 AI 助手与 AI 操作系统，提供对话交互、任务自动化、跨平台集成和个性化服务。
 
 - [DeepChat](https://deepchat.thinkinai.xyz) - 连接强大 AI 到个人世界的智能助手，支持多模型、MCP 插件和跨平台桌面运行，具备智能体技能和个性化配置。 ([源代码](https://github.com/ThinkInAIXYZ/deepchat)) `Apache-2.0` `Docker`
-- [Frona](https://github.com/fronalabs/frona) - Frona 是一个自托管的  应用。 `MIT` `Docker`
-- [Inbox Zero](https://getinboxzero.com) - AI 个人邮件助手，帮助你快速清空收件箱。支持自动分类、批量处理、模板回复等。 ([源代码](https://github.com/elie222/inbox-zero)) `AGPL-3.0` `TypeScript/Docker`
+- [Frona](https://github.com/fronalabs/frona) - 个人 AI 助手，可创建自主智能体、配置工具并通过聊天界面与其交互。 `MIT` `Docker`
+- [Inbox Zero](https://getinboxzero.com) - 开源 AI 邮件助手，帮助你快速实现收件箱清零。 ([源代码](https://github.com/elie222/inbox-zero)) `AGPL-3.0` `TypeScript/Docker`
 - [LifeOS](https://ourlifeos.ai) - 通用 AI 增强平台。捕获你的身份、目标和上下文，通过了解你的 AI 辅助完成编码、创作、商业等任务。 ([源代码](https://github.com/danielmiessler/LifeOS)) `MIT` `TypeScript/Docker`
 - [Nanobot](https://nanobot.wiki) - 超轻量个人 AI 智能体，支持 WebUI、Telegram、Discord 等聊天渠道，具备工具调用、记忆、MCP 和自动化工作流。 ([源代码](https://github.com/HKUDS/nanobot)) `MIT` `Python/Docker`
 - [NanoClaw](https://nanoclaw.dev) - 轻量级个人 AI 聊天助手。 ([源代码](https://github.com/nanocoai/nanoclaw)) `GPL-3.0` `Docker`
@@ -216,8 +216,8 @@
 
 让 AI 理解和适应用户的个人化工具，涵盖用户画像建模、个性化微调和跨平台数据整合。
 
-- [AI Data Extraction](https://github.com/0xSero/ai-data-extraction) - 从 Cursor、Codex、Claude Code、Windsurf、Trae 等工具中提取你的个人 AI 对话历史数据。 `MIT` `Python/Docker`
-- [CatchMe](https://github.com/HKUDS/CatchMe) - 让 AI 智能体真正了解用户。通过屏幕记录和检索系统捕捉用户行为，实现深度个性化交互。 `Apache-2.0` `Python/Docker`
+- [AI Data Extraction](https://github.com/0xSero/ai-data-extraction) - 提取 Cursor、Codex、Claude Code、Windsurf 与 Trae 中的个人数据历史。 `MIT` `Python/Docker`
+- [CatchMe](https://github.com/HKUDS/CatchMe) - 让 AI 智能体真正个性化的记忆与召回工具。 `Apache-2.0` `Python/Docker`
 - [Cura](https://cura.heyshreyas.com) - 个人 AI 健康助手，管理用药提醒、健康追踪和个性化健康建议。 ([源代码](https://github.com/Shreyas-29/cura)) `MIT` `TypeScript/Docker`
 - [Open MedKit](https://open-medkit.vercel.app) - AI 驱动的个人药品管理器，帮助追踪用药计划、剂量和健康数据。 ([源代码](https://github.com/MonoYan/open-medkit)) `MIT` `TypeScript/Docker`
 - [PersonalizationMCP](https://github.com/YangLiangwei/PersonalizationMCP) - 基于 MCP 的统一个人数据中枢，让 AI 助手访问 Steam、YouTube、Bilibili 等平台的用户数据。 `MIT` `Python/Docker`
@@ -231,24 +231,24 @@ AI 智能体框架、自动化平台和自主工作流引擎，支持任务编�
 
 - [Agent Skills](https://github.com/addyosmani/agent-skills) - 生产级工程技能包，为 AI 编码智能体提供代码审查、测试、部署等专业能力。 `MIT` `JavaScript/Docker`
 - [Aider](https://aider.chat) - 终端中的 AI 结对编程助手，支持 Git 感知、多文件编辑和多种 LLM 提供商。 ([源代码](https://github.com/Aider-AI/aider)) `Apache-2.0` `Python/Docker`
-- [Astrbot](https://github.com/AstrBotDevs/AstrBot) - AI 智能体 Assistant & development 框架 that integrates lots of 即时通讯 platforms, LLMs, 插件 and AI feature, and can be your openclaw alternative. ✨。 `MIT` `Python/Docker`
+- [Astrbot](https://github.com/AstrBotDevs/AstrBot) - 集成多种即时通讯平台、大模型与插件的 AI 智能体助手与开发框架。 `MIT` `Python/Docker`
 - [CLI-Anything](https://clianything.cc) - 让所有命令行工具成为 AI 智能体可调用的能力，打通 AI 与终端工具链。 ([源代码](https://github.com/HKUDS/CLI-Anything)) `Apache-2.0` `Python/Docker`
 - [Cline](https://cline.bot) - 自主编码智能体，可作为 SDK、IDE 扩展或 CLI 助手运行，支持代码库上下文理解和工具调用。 ([源代码](https://github.com/cline/cline)) `Apache-2.0` `TypeScript/Docker`
 - [Continue](https://continue.dev) - 开源编码智能体，提供 IDE 内 AI 代码补全、对话和代码库上下文理解。 ([源代码](https://github.com/continuedev/continue)) `Apache-2.0` `TypeScript/Docker`
 - [Crucix](https://crucix.live) - 个人情报智能体，监控多个数据源（网页、社交媒体等）并在内容变化时主动通知你。 ([源代码](https://github.com/calesthio/Crucix)) `AGPL-3.0` `Node.js/Docker`
 - [Grok Build](https://x.ai/cli) - xAI 推出的编码智能体终端界面。全屏、鼠标交互、可扩展的 AI 编程助手。 ([源代码](https://github.com/xai-org/grok-build)) `Apache-2.0` `Rust/Docker`
-- [GSV](https://gsv.space) - 个人 AI 计算机。跨所有设备的分布式操作系统，统一智能体运行环境。 ([源代码](https://github.com/deathbyknowledge/gsv)) `MIT` `TypeScript/Docker`
+- [GSV](https://gsv.space) - 面向未来的个人助理。 ([源代码](https://github.com/deathbyknowledge/gsv)) `MIT` `TypeScript/Docker`
 - [Hermes Agent](https://hermes-agent.nousresearch.com) - 可自我进化的 AI 代理，具备内置学习循环。通过 Telegram、Discord 等平台交互，支持持久记忆、技能自动创建和定时任务。 ([源代码](https://github.com/nousresearch/hermes-agent)) `MIT` `Python/Docker`
 - [LoopKit](https://github.com/Archive228/loopkit) - 33 个经过实战检验的 AI 技能集合，搭配极简 Claude 框架，兼容 Claude Code、Cursor、Codex 等编码智能体。 `MIT` `Docker`
 - [OpenHands](https://openhands.dev) - AI 驱动的软件开发平台，自主编写代码、管理终端、浏览网页并与你协作。 ([源代码](https://github.com/OpenHands/OpenHands)) `MIT` `Python/Docker`
 - [OpenSpec](https://openspec.dev) - 面向 AI 编码助手的规范驱动开发（SDD）标准，通过结构化规范指导 AI 生成更准确的代码。 ([源代码](https://github.com/Fission-AI/openspec)) `MIT` `TypeScript/Docker`
-- [PersonalAgentKit](https://github.com/gbelinsky/PersonalAgentKit) - 培育个人 AI 的种子包。通过持续使用和学习不断进化的个人智能体框架。 `MIT` `Python/Docker`
+- [PersonalAgentKit](https://github.com/gbelinsky/PersonalAgentKit) - 可伴随使用持续成长的个人 AI 种子项目。 `MIT` `Python/Docker`
 - [PraisonAI](https://praison.ai) - 低代码多智能体 AI 框架，支持创建 24/7 自主工作的 AI 员工团队，自动解决复杂任务。 ([源代码](https://github.com/MervinPraison/PraisonAI)) `MIT` `Python/Docker`
 - [ResearchClaw](https://ymx10086.github.io/ResearchClaw) - 个人 AI 研究助手，支持文献综述、笔记记录、实验追踪和论文撰写全流程。 ([源代码](https://github.com/ymx10086/ResearchClaw)) `Apache-2.0` `Python/Docker`
 - [Rowboat](https://www.rowboatlabs.com) - 开源 AI 同事，具备记忆能力，可协作完成任务、管理知识库和自动化工作流程。 ([源代码](https://github.com/rowboatlabs/rowboat)) `Apache-2.0` `TypeScript/Docker`
 - [Skills](https://github.com/mattpocock/skills) - 面向真实工程师的 AI 编码技能集合，可直接加载到 Claude Code 等编码智能体中使用。 `MIT` `Docker`
 - [Superpowers](https://github.com/obra/superpowers) - AI 智能体技能框架与软件开发方法论，提供结构化构建和使用编码智能体的完整体系。 `MIT` `Docker`
-- [Understudy](https://understudy-ai.github.io/understudy) - AI 替补演员。观察你的操作，然后在你需要时自动执行重复性任务。 ([源代码](https://github.com/understudy-ai/understudy)) `MIT` `TypeScript/Docker`
+- [Understudy](https://understudy-ai.github.io/understudy) - 先观察、再执行的 AI 助手智能体。 ([源代码](https://github.com/understudy-ai/understudy)) `MIT` `TypeScript/Docker`
 - [Vessel](https://vessel.cartcs.com) - 物理 AI 运行时平台，连接数据流、检测事件、控制设备，支持物联网与自动化场景。 ([源代码](https://github.com/cartesiancs/vessel)) `Apache-2.0` `TypeScript/Docker`
 
 
@@ -267,7 +267,7 @@ AI 驱动的个人知识管理与第二大脑工具，结合 RAG、语义搜索�
 - [PrivateGPT](https://www.privategpt.dev) - 与文档私密对话的 API 层。支持 RAG、技能、工具、MCP 和本地模型，完全保护数据隐私。 ([源代码](https://github.com/zylon-ai/private-gpt)) `Apache-2.0` `Python/Docker`
 - [Quivr](https://quivr.app) - 你的 GenAI 第二大脑。与文档对话，支持多种文件格式和 RAG 检索，可自托管部署。 ([源代码](https://github.com/QuivrHQ/quivr)) `Apache-2.0` `Python/Docker`
 - [Smart2Brain](https://github.com/your-papa/obsidian-Smart2Brain) - Obsidian 插件，为你的第二大脑提供隐私优先的 AI 助手，支持本地 LLM 和语义搜索。 `MIT` `Docker`
-- [Surf](https://deta.surf) - 个人 AI 笔记本。整理文件和网页并自动生成笔记，支持本地优先存储、多模型选择和丰富的媒体类型。 ([源代码](https://github.com/deta/surf)) `Apache-2.0` `Docker`
+- [Surf](https://deta.surf) - 个人 AI 笔记工作台，可整理文件与网页并生成笔记。 ([源代码](https://github.com/deta/surf)) `Apache-2.0` `Docker`
 
 
 ### AI 记忆与持久化
@@ -287,17 +287,17 @@ AI 驱动的个人知识管理与第二大脑工具，结合 RAG、语义搜索�
 - [GraphRAG](https://microsoft.github.io/graphrag) - 基于知识图谱的检索增强生成系统，由 LLM 自动提取实体和关系构建可查询的知识图。 ([源代码](https://github.com/microsoft/graphrag)) `MIT` `Python/Docker`
 - [Hindsight](https://hindsight.vectorize.io) - 智能体记忆系统，通过经验积累和模式识别实现持续学习和自我改进。 ([源代码](https://github.com/vectorize-io/hindsight)) `MIT` `Python/Docker`
 - [Letta](https://docs.letta.com) - 具有高级记忆功能的状态型智能体平台。智能体可随时间学习和自我改进，支持 CLI 运行、桌面应用和 Slack 等渠道集成。 ([源代码](https://github.com/letta-ai/letta)) `Apache-2.0` `Python/Docker`
-- [Mem0](https://mem0.ai) - AI 智能体的通用记忆层。自动提取和存储用户偏好、会话上下文与事实信息，支持多级记忆（用户/会话/智能体）和语义检索。 ([源代码](https://github.com/mem0ai/mem0)) `Apache-2.0` `Python/Docker`
+- [Mem0](https://mem0.ai) - 面向 AI 智能体的持久化记忆层基础设施。 ([源代码](https://github.com/mem0ai/mem0)) `Apache-2.0` `Python/Docker`
 - [MemMachine](https://github.com/MemMachine/MemMachine) - AI 智能体的通用记忆层，提供可扩展、可互操作的记忆存储和检索，支持多种后端。 `Apache-2.0` `Python/Docker`
 - [Memobase](https://memobase.io) - 基于用户画像的长期记忆系统，专为 AI 聊天应用设计。支持结构化画像、事件时间线和批量处理，兼容多种 LLM。 ([源代码](https://github.com/memodb-io/memobase)) `Apache-2.0` `Python/Docker`
 - [MemOS AI](https://github.com/MemTensor/MemOS) - AI 记忆操作系统，为 LLM 和 AI 智能体提供超持久记忆、混合检索和跨任务技能复用。 `Apache-2.0` `TypeScript/Docker`
 - [MemVid](https://github.com/memvid/MemVid) - AI 智能体的记忆层。用单文件无服务器替代复杂 RAG 管线，提供嵌入式记忆存储和检索。 `Apache-2.0` `Rust/Docker`
 - [Nocturne Memory](https://github.com/Dataojitori/nocturne_memory) - 轻量级、可回滚、可视化的长期记忆服务器，专为 MCP 智能体设计，支持记忆时间线浏览。 `MIT` `Python/Docker`
-- [OpenMemory](https://github.com/CaviraOSS/OpenMemory) - 本地持久化记忆存储，兼容 Claude Desktop、GitHub Copilot、Codex 等 LLM 应用，支持 MCP 协议。 `Apache-2.0` `TypeScript/Docker`
+- [OpenMemory](https://github.com/CaviraOSS/OpenMemory) - 面向 LLM 应用的本地持久化记忆存储。 `Apache-2.0` `TypeScript/Docker`
 - [OpenRecall](https://github.com/openrecall/openrecall) - 完全开源、隐私优先的记忆回溯工具，定期记录屏幕活动并支持 AI 搜索和检索。 `AGPL-3.0` `Python/Docker`
 - [Pensieve](https://github.com/arkohut/pensieve) - 被动屏幕截图记录工具，提供 OCR 和语义搜索，所有数据本地存储，完全离线运行。 `Apache-2.0` `Python/Docker`
 - [Speaches](https://github.com/speaches-ai/speaches) - OpenAI 兼容的本地语音转文字和文字转语音服务，基于 faster-whisper 实现高性能转录。 `MIT` `Python/Docker`
-- [Supermemory](https://supermemory.ai) - AI 记忆与上下文引擎。从对话中自动提取事实、构建用户画像、处理知识更新与矛盾，支持混合搜索和多种数据源连接器。 ([源代码](https://github.com/supermemoryai/supermemory)) `MIT` `TypeScript/Python/Docker`
+- [Supermemory](https://supermemory.ai) - 极速可扩展的记忆与上下文引擎，支持完全本地运行。 ([源代码](https://github.com/supermemoryai/supermemory)) `MIT` `TypeScript/Python/Docker`
 - [Surya](https://github.com/datalab-to/surya) - 现代 OCR 引擎，支持 90+ 语言的文字检测、版面分析和阅读顺序识别。 `Apache-2.0` `Python/Docker`
 - [txtai](https://neuml.github.io/txtai) - 一体化 AI 框架，支持语义搜索、LLM 编排、RAG 和工作流自动化，可嵌入或独立部署。 ([源代码](https://github.com/neuml/txtai)) `Apache-2.0` `Python/Docker`
 - [Unsloth Studio](https://unsloth.ai/docs) - 在本地训练和微调开源大语言模型的统一界面。 ([源代码](https://github.com/unslothai/unsloth)) `GPL-3.0` `Docker`
@@ -412,60 +412,60 @@ IT [资产管理](https://en.wikipedia.org/wiki/Asset_management) 软件。
 
 [新闻聚合器](https://en.wikipedia.org/wiki/News_aggregator)，也称为订阅聚合器、订阅阅读器、新闻阅读器、[RSS](https://en.wikipedia.org/wiki/RSS)阅读器，是一种将网页内容（如报纸/博客/视频博客/播客）集中在一个位置以便轻松查看的应用程序。
 
-- [Bookheaven.reader](https://github.com/BookHeaven/BookHeaven.Reader) - BookHeaven Reader is an ebook reader app developed for Android e-ink readers (although it can work on any Android device) with the ability to 连接 to a BookHeaven 服务器 instance to 下载 ebooks, fonts and 同步 reading progress. `MIT` `HTML`
+- [Bookheaven.reader](https://github.com/BookHeaven/BookHeaven.Reader) - 面向 Android 电子墨水屏设备的 EPUB 电子书阅读器。 `MIT` `HTML`
 - [Bubo Reader](https://github.com/georgemandis/bubo-rss) - 非常极简的 RSS 阅读器。 ([演示](https://bubo-rss-demo.netlify.app/)) `MIT` `Node.js`
 - [Comics Reader](https://github.com/onigoetz/Comics-Reader) - 在平板上阅读漫画扫描件！ `MIT` `JavaScript`
 - [CommaFeed](https://www.commafeed.com/) - 受Google Reader启发的自托管RSS阅读器。 ([演示](https://www.commafeed.com/#/app/category/all), [源代码](https://github.com/Athou/commafeed)) `Apache-2.0` `Java/Docker`
-- [Extensions](https://github.com/FreshRSS/Extensions) - Extensions 是一个自托管的  应用。 `MIT` `Docker`
-- [Feedbin](https://feedbin.com) - RSS 订阅和新闻阅读器。 数据库管理和查询工具。 电子书和阅读管理平台。 ([源代码](https://github.com/feedbin/feedbin)) `GPL-3.0` `Docker`
-- [Feedcraft](https://github.com/Colin-XKL/FeedCraft) - Feedcraft 是一个自托管的  应用。 `MIT` `Docker`
+- [Extensions](https://github.com/FreshRSS/Extensions) - FreshRSS 官方扩展集合仓库。 `MIT` `Docker`
+- [Feedbin](https://feedbin.com) - 简洁优雅的在线 RSS 订阅阅读服务。 ([源代码](https://github.com/feedbin/feedbin)) `GPL-3.0` `Docker`
+- [Feedcraft](https://github.com/Colin-XKL/FeedCraft) - 轻量级 RSS 中间件，提供全文提取、翻译与摘要服务。 `MIT` `Docker`
 - [Feedlynx](https://github.com/wezm/feedlynx) - RSS 订阅和新闻阅读器。 `Apache-2.0` `Docker`
-- [Feedme](https://github.com/Seanium/FeedMe) - Feedme 是一个自托管的  应用。 `MIT` `Docker`
+- [Feedme](https://github.com/Seanium/FeedMe) - AI 驱动的轻量 RSS 阅读器。 `MIT` `Docker`
 - [Feeds Fun](https://feeds.fun/) - 带标签、评分和 AI 的新闻阅读器。 ([源代码](https://github.com/Tiendil/feeds.fun)) `BSD-3-Clause` `Python`
 - [FreshRSS](https://freshrss.org/) - 可自托管的 RSS 聚合器。 ([演示](https://demo.freshrss.org/i/), [源代码](https://github.com/FreshRSS/FreshRSS)) `AGPL-3.0` `PHP/Docker`
 - [Fusion](https://github.com/0x2E/fusion) - 轻量级的 RSS 聚合器和阅读器。 `MIT` `Go/Docker`
-- [Gist](https://github.com/9bingyin/Gist) - Gist 是一个自托管的  应用。 `MIT` `Docker`
-- [Glean](https://github.com/LeslieLeung/glean) - Glean 是一个自托管的  应用。 `MIT` `Docker`
+- [Gist](https://github.com/9bingyin/Gist) - 使用 React 与 Go 构建的现代 RSS 阅读器。 `MIT` `Docker`
+- [Glean](https://github.com/LeslieLeung/glean) - 自托管 RSS 阅读器与个人知识管理工具。 `MIT` `Docker`
 - [Goeland](https://github.com/slurdge/goeland) - 将任意 RSS/Atom 订阅源转换为精美的电子邮件摘要。 `MIT` `Go/Docker`
 - [html2rss](https://html2rss.github.io/web-application/) - RSS 订阅和新闻阅读器。 ([源代码](https://github.com/html2rss/html2rss-web)) `GPL-3.0` `Docker`
 - [JARR](https://1pxsolidblack.pl/jarr-en.html) - JARR（Just Another RSS Reader）是一个基于Web的新闻聚合器和阅读器（是Newspipe的分支）。 ([演示](https://www.jarr.info/), [源代码](https://github.com/jaesivsm/JARR)) `AGPL-3.0` `Docker/Python`
 - [Kill-the-Newsletter](https://kill-the-newsletter.com) - RSS 订阅和新闻阅读器。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/leafac/kill-the-newsletter)) `GPL-3.0` `Docker`
-- [Koodo Reader](https://github.com/troyeguo/koodo-reader) - Koodo Reader 是一个自托管的  应用。 `MIT` `Docker`
+- [Koodo Reader](https://github.com/troyeguo/koodo-reader) - 支持多平台同步与备份的现代电子书管理器与阅读器。 `MIT` `Docker`
 - [Koreader](https://github.com/koreader/koreader) - 支持 PDF、DjVu、EPUB、FB2 等多种格式的电子书阅读应用，可运行于 Cervantes、Kindle、Kobo、PocketBook 和 Android 设备。 `MIT` `Lua`
 - [Kriss Feed](https://github.com/tontof/kriss_feed) - 简单而智能（或愚蠢）的Feed阅读器。 `CC0-1.0` `PHP`
 - [Leed](https://github.com/LeedRSS/Leed) - 极简 RSS 聚合器（Leed 即 Light Feed）。 `AGPL-3.0` `PHP`
 - [LetterFeed](https://github.com/LeonMusCoden/LetterFeed) - RSS 订阅和新闻阅读器。 AI 驱动的智能应用和智能体平台。 `GPL-3.0` `Docker`
 - [Librum Server](https://github.com/Librum-Reader/Librum-Server) - The Librum 服务器。 `MIT` `C#`
 - [Miniflux](https://miniflux.app/) - 极简新闻阅读器。 ([源代码](https://github.com/miniflux/v2)) `Apache-2.0` `Go/deb/Docker`
-- [Mrrss](https://github.com/WCY-dt/MrRSS) - Mrrss 是一个自托管的  应用。 `MIT` `Docker`
+- [Mrrss](https://github.com/WCY-dt/MrRSS) - 现代化、跨平台且免费的 AI RSS 阅读器。 `MIT` `Docker`
 - [NewsBlur](https://www.newsblur.com/) - 个人新闻阅读器，将人们聚集在一起讨论世界。一种古老乐器的新声音。 ([源代码](https://github.com/samuelclay/NewsBlur)) `MIT` `Python`
-- [Newsnow](https://github.com/ourongxing/newsnow) - Newsnow 是一个自托管的  应用。 `MIT` `Docker`
+- [Newsnow](https://github.com/ourongxing/newsnow) - 优雅阅读实时热门新闻的资讯聚合工具。 `MIT` `Docker`
 - [Newspipe](https://git.sr.ht/~cedric/newspipe) - 网页新闻阅读器。 ([演示](https://www.newspipe.org/signup)) `AGPL-3.0` `Python`
-- [Nextcloud News](https://apps.nextcloud.com/apps/news) - RSS 订阅和新闻阅读器。 电子书和阅读管理平台。 ([源代码](https://github.com/nextcloud/news)) `GPL-3.0` `Docker`
-- [Nextflux](https://github.com/electh/nextflux) - Nextflux 是一个自托管的  应用。 `MIT` `Docker`
-- [Oksskolten](https://github.com/babarot/oksskolten) - Oksskolten 是一个自托管的  应用。 `MIT` `Docker`
+- [Nextcloud News](https://apps.nextcloud.com/apps/news) - Nextcloud 的 RSS/Atom 订阅阅读应用。 ([源代码](https://github.com/nextcloud/news)) `GPL-3.0` `Docker`
+- [Nextflux](https://github.com/electh/nextflux) - Miniflux 的第三方 Web 前端界面。 `MIT` `Docker`
+- [Oksskolten](https://github.com/babarot/oksskolten) - AI 原生的 RSS 阅读器。 `MIT` `Docker`
 - [OpenReader](https://docs.openreader.richardr.dev/) - EPUB、PDF、DOCX、MD 和 TXT 文件的文本转语音文档阅读器。使用高质量 TTS 实时朗读文档，或提取有声书。 ([源代码](https://github.com/richardr1126/openreader)) `MIT` `Docker`
 - [reader](https://github.com/lemon24/reader) - 仅依赖标准库和纯 Python 的订阅阅读器 Web 应用与库（可用于自定义构建）。 `BSD-3-Clause` `Python`
 - [Readflow](https://readflow.app) - 轻量级新闻阅读器，拥有现代化界面和功能：全文搜索、自动分类、归档、离线支持和通知。 ([源代码](https://github.com/ncarlier/readflow)) `AGPL-3.0` `Go/Docker`
-- [Refeed](https://github.com/michaelkremenetsky/Refeed) - RSS 订阅和新闻阅读器。 电子书和阅读管理平台。 `MIT` `Docker`
+- [Refeed](https://github.com/michaelkremenetsky/Refeed) - 开源 RSS 阅读器。 `MIT` `Docker`
 - [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge) - 为没有提供 RSS/ATOM 订阅的网站生成相应的订阅源。 `Unlicense` `PHP/Docker`
-- [Rss Funnel](https://github.com/shouya/rss-funnel) - Rss Funnel 是一个自托管的  应用。 `MIT` `Docker`
+- [Rss Funnel](https://github.com/shouya/rss-funnel) - 自托管 RSS 多工具，支持聚合与过滤。 `MIT` `Docker`
 - [RSS Monster](https://github.com/pietheinstrengholt/rssmonster) - 易用的基于 Web 的 RSS 聚合与阅读器，兼容 Fever API（Google Reader 的替代方案）。 `MIT` `PHP`
-- [Rss](https://github.com/ssddanbrown/rss) - Rss 是一个自托管的  应用。 `MIT` `Docker`
+- [Rss](https://github.com/ssddanbrown/rss) - 类似 Twitter 信息流的简单 RSS 聚合器（已迁移至 Codeberg）。 `MIT` `Docker`
 - [RSS2EMail](https://github.com/rss2email/rss2email) - 获取 RSS/Atom 源并将新内容推送到任意邮箱，支持 OPML。 `GPL-2.0` `Python/deb`
 - [RSSBox](https://rssbox.app) - RSS 订阅和新闻阅读器。 ([源代码](https://github.com/versun/RSSBox)) `GPL-3.0` `Docker`
 - [RSSHub](https://docs.rsshub.app) - 易用且可扩展的 RSS 聚合器，几乎可以为所有内容生成 RSS 源，从社交媒体到高校部门均可覆盖。 ([演示](https://rsshub.app), [源代码](https://github.com/DIYgod/RSSHub)) `MIT` `Node.js/Docker`
-- [Rsspub](https://github.com/harshit181/RSSPub) - Rsspub 是一个自托管的  应用。 `MIT` `Docker`
+- [Rsspub](https://github.com/harshit181/RSSPub) - 将 RSS 订阅与稍后读文章排版成个人日报，适合电子书阅读器阅读。 `MIT` `Docker`
 - [Selfoss](https://selfoss.aditu.de/) - 新型多用途 RSS 阅读器、实时流、混搭、聚合 Web 应用程序。 ([源代码](https://github.com/fossar/selfoss)) `GPL-3.0` `PHP`
-- [Send2ereader](https://github.com/daniel-j/send2ereader) - Send2ereader 是一个自托管的  应用。 `MIT` `Docker`
+- [Send2ereader](https://github.com/daniel-j/send2ereader) - 通过浏览器内置功能向 Kobo 或 Kindle 阅读器发送电子书。 `MIT` `Docker`
 - [Sprout Track](https://www.sprout-track.com) - RSS 订阅和新闻阅读器。 ([源代码](https://github.com/Oak-and-Sprout/sprout-track)) `GPL-3.0` `Docker`
 - [Stringer](https://github.com/stringer-rss/stringer) - 仍在开发中的反社交 RSS 阅读器。 `MIT` `Ruby`
 - [Tiny Tiny RSS](https://tt-rss.org) - 基于 Web 的新闻源（RSS/Atom）阅读与聚合工具。 ([源代码](https://github.com/tt-rss/tt-rss)) `GPL-3.0` `Docker/PHP`
 - [TinyFeed](https://feed.lovergne.dev/) - 使用简单 CLI 从多个订阅源生成静态 HTML 页面。 ([演示](https://feed.lovergne.dev/demo), [源代码](https://github.com/TheBigRoomXXL/tinyfeed)) `MIT` `Go/Docker`
-- [Ttrss](https://github.com/framasoft/ttrss) - Ttrss 是一个自托管的  应用。 `MIT` `Docker`
+- [Ttrss](https://github.com/framasoft/ttrss) - 基于 PHP 与 Ajax 的 RSS 订阅阅读器。 `MIT` `Docker`
 - [Upvote RSS](https://www.upvote-rss.com/) `⚠` - 从 Reddit、Hacker News、Lemmy、Mbin 等生成丰富的 RSS 源。 ([演示](https://www.upvote-rss.com/), [源代码](https://github.com/johnwarne/upvote-rss)) `MIT` `Docker/PHP`
 - [Yarr](https://github.com/nkanaev/yarr) - Yarr（yet another rss reader）是一个基于 Web 的订阅聚合器，既可作为桌面应用，也可作为个人服务器使用。 `MIT` `Go`
-- [Zenfeed](https://github.com/glidea/zenfeed) - Zenfeed 是一个自托管的  应用。 `MIT` `Docker`
+- [Zenfeed](https://github.com/glidea/zenfeed) - AI 驱动的 RSS 阅读与信息聚合服务。 `MIT` `Docker`
 
 
 ### URL 缩短服务
@@ -483,15 +483,15 @@ IT [资产管理](https://en.wikipedia.org/wiki/Asset_management) 软件。
 - [Flink](https://gitlab.com/rtraceio/web/flink) - 创建二维码、可嵌入的链接预览以及网站的元数据抓取/爬取。 ([演示](https://flink.is)) `MIT` `Docker`
 - [Kutt](https://kutt.to) - 现代化短链接服务，支持自定义域名和自定义短链。 ([演示](https://kutt.to), [源代码](https://github.com/thedevs-network/kutt)) `MIT` `Node.js/Docker`
 - [Marreta](https://marreta.link) - 网址缩短和链接管理服务。 ([源代码](https://github.com/manualdousuario/marreta)) `GPL-3.0` `Docker`
-- [nah.pet](https://github.com/heyitswit/nah.pet) - 轻量简单的网址缩短服务，可作为 TinyURL、YOURLS、Shlink 的替代品。 `MIT` `Node.js/Docker`
+- [nah.pet](https://github.com/heyitswit/nah.pet) - 替代 TinyURL、YOURLS、Shlink 的路径重写短链服务。 `MIT` `Node.js/Docker`
 - [re:Director](https://re-director.github.io/) - 简单的域名重定向管理工具。 ([源代码](https://github.com/re-Director/re-director)) `Apache-2.0` `Java/Docker`
 - [Redirecterr](https://github.com/varthe/Redirecterr) - 网址缩短和链接管理服务。 `Apache-2.0` `Docker`
 - [rs-short](https://git.42l.fr/42l/rs-short) - 用 Rust 编写的轻量级短链接服务，具备缓存、防垃圾机器人和钓鱼检测等功能。 ([演示](https://s.42l.fr/)) `MPL-2.0` `Rust`
 - [Shlink](https://shlink.io) - 具有 REST API 和命令行界面的 URL 缩短服务。包括官方的渐进式 Web 应用和 Docker 镜像。 ([源代码](https://github.com/getshlink/shlink), [客户端](https://shlink.io/apps)) `MIT` `PHP/Docker`
 - [Simple-URL-Shortener](https://github.com/azlux/Simple-URL-Shortener) - KISS URL缩短服务，支持公共或私有（需要帐户）。简约轻便，无依赖。 ([演示](https://u.azlux.fr)) `MIT` `PHP`
 - [Sink](https://Sink.Cool) - 简洁高效的网址缩短服务。 ([源代码](https://github.com/miantiao-me/Sink)) `GPL-3.0` `Docker`
-- [Snapp](https://github.com/urania-dev/snapp) - Snapp 是一个自托管的  应用。 `MIT` `Docker`
-- [SuperBin](https://github.com/Zhoros/SuperBin) - 网址缩短服务。 代码片段和文本分享工具。 `GPL-3.0` `Docker`
+- [Snapp](https://github.com/urania-dev/snapp) - 简单易用的 URL 短链接服务。 `MIT` `Docker`
+- [SuperBin](https://github.com/Zhoros/SuperBin) - 支持密码、curl 与二维码的 Pastebin、文件分享与短链服务。 `GPL-3.0` `Docker`
 - [YOURLS](https://yourls.org/) - 一组 PHP 脚本，用于运行自己的 URL 缩短服务。功能包括密码保护、URL 自定义、书签工具、统计、API、插件、jsonp。 ([源代码](https://github.com/YOURLS/YOURLS)) `MIT` `PHP`
 
 
@@ -512,7 +512,7 @@ _相关: [代理](#代理)_
 - [Lighttpd](https://www.lighttpd.net/) - 安全、快速、符合规范且非常灵活的 web 服务器，经过优化，适用于高性能环境。 ([源代码](https://git.lighttpd.net/lighttpd/lighttpd1.4)) `BSD-3-Clause` `C/deb/Docker`
 - [Nginx Proxy Manager](https://nginxproxymanager.com/) - 用于管理 Nginx 代理主机的 Docker 容器，具有简洁而强大的界面。 ([源代码](https://github.com/NginxProxyManager/nginx-proxy-manager)) `MIT` `Docker`
 - [NGINX](https://nginx.org/en/) - HTTP 和反向代理服务器、邮件代理服务器以及通用的 TCP/UDP 代理服务器。 ([源代码](https://github.com/nginx/nginx)) `BSD-2-Clause` `C/deb/Docker`
-- [Nginxconfig.io](https://github.com/digitalocean/nginxconfig.io) - Nginxconfig.io 是一个自托管的  应用。 `MIT` `Docker`
+- [Nginxconfig.io](https://github.com/digitalocean/nginxconfig.io) - 功能强大的 NGINX 配置生成器。 `MIT` `Docker`
 - [Pangolin](https://digpangolin.com/) - 身份感知的隧道反向代理，具有仪表盘 UI、访问控制和基于 WireGuard 的隧道（Cloudflare Tunnel、Tailscale 的替代品）。 ([源代码](https://github.com/fosrl/pangolin)) `AGPL-3.0` `Docker`
 - [Pomerium](https://www.pomerium.io) - 具备身份感知能力的反向代理，是现已过时的 oauth_proxy 的后继者。它会在将请求代理到后端之前插入 OAuth 步骤，从而可以安全地将自己的网站暴露到公网。 ([源代码](https://github.com/pomerium/pomerium)) `Apache-2.0` `Go/Docker`
 - [SafeLine](https://waf.chaitin.com/) - Web 应用防火墙/反向代理，用于保护你的 Web 应用免受攻击和利用。 ([演示](https://demo.waf.chaitin.com/), [源代码](https://github.com/chaitin/SafeLine)) `GPL-3.0` `Docker`
@@ -532,19 +532,19 @@ _相关: [代理](#代理)_
 
 _相关: [监控和状态页面](#监控和状态页面), [书签和链接分享](#书签和链接分享)_
 
-- [Astro](https://github.com/igorsheg/astro) - An open, extensible, 仪表板 for all of your homelab services. `MIT` `TypeScript/Docker`
+- [Astro](https://github.com/igorsheg/astro) - 面向所有家庭实验室服务的开放可扩展仪表板。 `MIT` `TypeScript/Docker`
 - [Astroluma](https://github.com/Sanjeet990/Astroluma) - 功能丰富的自托管仪表板。 `MIT` `Docker`
 - [Bender](https://github.com/jez500/bender) - 可管理链接的仪表板。 `MIT` `Docker`
 - [Compass](https://adinhodovic.github.io/compass/) - 面向服务、仪表板和文档的导航页，可从 Docker、Kubernetes、Tailscale 等来源自动发现服务。 ([源代码](https://github.com/adinhodovic/compass)) `Apache-2.0` `Go/Docker/K8S`
-- [Daedalos](https://github.com/DustinBrett/daedalOS) - 桌面 environment in the browser。 `MIT` `JavaScript`
+- [Daedalos](https://github.com/DustinBrett/daedalOS) - 在浏览器中运行的桌面环境。 `MIT` `JavaScript`
 - [Dashboard Icons](https://github.com/walkxhub/dashboard-icons) - 自托管仪表板。 `MIT` `Docker`
-- [Dasherr](https://github.com/erohtar/Dasherr) - A minimal and 轻量级 仪表板 for your 自托管 services (and bookmarks)。 `MIT` `JavaScript/Docker`
-- [Dashlet](https://github.com/jaberio/dashlet) - 轻量级 仪表板 for small apps。 `MIT` `JavaScript/Docker`
-- [DashLit](https://dashlit.cwec.dev/) - DashLit is 自托管 startpage for your 服务器. ([源代码](https://github.com/codewec/dashlit)) `MIT` `TypeScript`
-- [Dashwise Next](https://github.com/andreasmolnardev/dashwise-next) - Dashwise Next 是一个自托管的  应用。 `MIT` `Docker`
+- [Dasherr](https://github.com/erohtar/Dasherr) - 极简轻量的自托管服务与书签仪表板。 `MIT` `JavaScript/Docker`
+- [Dashlet](https://github.com/jaberio/dashlet) - 面向小型应用的轻量仪表板。 `MIT` `JavaScript/Docker`
+- [DashLit](https://dashlit.cwec.dev/) - 快速现代的自托管链接、工具与服务状态主页。 ([源代码](https://github.com/codewec/dashlit)) `MIT` `TypeScript`
+- [Dashwise Next](https://github.com/andreasmolnardev/dashwise-next) - 一体化的家庭实验室仪表板。 `MIT` `Docker`
 - [Dashy](https://dashy.to/) - 针对您的家庭实验室（homelab）的功能丰富的主页，带有简单的 YAML 配置。 ([演示](https://demo.dashy.to/), [源代码](https://github.com/lissy93/dashy)) `MIT` `Node.js/Docker`
-- [Easy Countdown](https://github.com/Yooooomi/easy-countdown) - Easy Countdown 是一个自托管的  应用。 `MIT` `Docker`
-- [Easy Gate](https://github.com/r7wx/easy-gate) - Easy Gate 是一个自托管的  应用。 `MIT` `Docker`
+- [Easy Countdown](https://github.com/Yooooomi/easy-countdown) - 简单易用的倒计时与计时器页面。 `MIT` `Docker`
+- [Easy Gate](https://github.com/r7wx/easy-gate) - 自托管基础设施的统一入口与导航页。 `MIT` `Docker`
 - [Flame](https://github.com/pawelmalak/flame) - 自托管的起始页仪表板。可轻松管理应用链接、书签和服务器状态概览。 `MIT` `TypeScript/Docker`
 - [Glance](https://github.com/glanceapp/glance) - 高度可定制的仪表板，将所有订阅聚合到一个界面。 `AGPL-3.0` `Docker/Go`
 - [gobookmarks](https://github.com/arran4/gobookmarks) - 显示存储在 GitHub、GitLab 或本地 Git 中的书签的登录页面。 `AGPL-3.0` `Go/Docker`
@@ -560,14 +560,14 @@ _相关: [监控和状态页面](#监控和状态页面), [书签和链接分享
 - [LinkStack](https://linkstack.org/) - 将您所有的社交媒体平台链接集中在一个页面上，通过直观、易于使用的用户/管理界面进行定制（是Linktree和Manylink的替代品）。 ([演示](https://linksta.cc/), [源代码](https://github.com/LinkStackOrg/LinkStack)) `AGPL-3.0` `PHP/Docker`
 - [LittleLink](https://littlelink.io/) - 简洁的个人主页链接工具，提供 100+ 品牌按钮（Linktree 的替代品）。 ([演示](https://littlelink.io/), [源代码](https://github.com/sethcottle/littlelink)) `MIT` `JavaScript`
 - [Mafl](https://mafl.hywax.space/) - 极简灵活的个人主页。 ([源代码](https://github.com/hywax/mafl)) `MIT` `Docker/Node.js`
-- [Mtab](https://github.com/tsxcw/mtab) - Mtab 是一个自托管的  应用。 `MIT` `Docker`
-- [Nav](https://github.com/xjh22222228/nav) - Nav 是一个自托管的  应用。 `MIT` `Docker`
+- [Mtab](https://github.com/tsxcw/mtab) - 免费无广告的书签导航程序，支持多端同步与在线导航。 `MIT` `Docker`
+- [Nav](https://github.com/xjh22222228/nav) - 简洁美观的自托管网址导航与书签管理工具。 `MIT` `Docker`
 - [Nimbus](https://nimbus.turboot.com/) - 支持拖放的现代化家庭实验室仪表板，提供可视化编辑器和简单配置。 ([演示](https://nimbus.turboot.com/), [源代码](https://github.com/Turbootzz/Nimbus)) `AGPL-3.0` `Docker`
 - [Personal Management System](https://volmarg.github.io/) - 组织日常生活的必需品，从简单的待办事项和笔记到付款和日程安排。 ([演示](https://github.com/Volmarg/personal-management-system#documentation--demo), [源代码](https://github.com/Volmarg/personal-management-system)) `MIT` `Docker`
 - [portkey](https://portkey.page) - 一个简洁的 Web 门户，可作为启动页展示链接与 URL 集合，同时支持添加自定义页面，且全部通过单个配置文件进行管理。 ([演示](https://demo.portkey.page), [源代码](https://github.com/kodehat/portkey)) `AGPL-3.0` `Go/Docker`
 - [ryot](https://github.com/ignisda/ryot) - 跟踪你生活的各个方面——媒体、健身等。 ([演示](https://github.com/IgnisDa/ryot?tab=readme-ov-file#-demo)) `GPL-3.0` `Docker`
 - [Starbase 80](https://github.com/notclickable-jordan/starbase-80) - 一个简单的主页，具有iPad风格的应用程序网格，适用于移动设备和桌面。只需一个JSON配置文件。 `MIT` `Docker`
-- [Webstack](https://github.com/helloxz/webstack) - Webstack 是一个自托管的  应用。 `MIT` `Docker`
+- [Webstack](https://github.com/helloxz/webstack) - OneNav 的 WebStack 主题。 `MIT` `Docker`
 - [Your Spotify](https://github.com/Yooooomi/your_spotify) `⚠` - 允许您记录Spotify播放活动，并通过Web应用程序提供有关它们的统计信息。 `MIT` `Node.js/Docker`
 
 
@@ -584,7 +584,7 @@ _相关: [个人仪表板](#个人仪表板)_
 - [Buku](https://github.com/jarun/Buku) - 强大的书签管理器和个人文本迷你网页。 `GPL-3.0` `Python/deb`
 - [Cogito](https://github.com/Tukks/cogito) - 又一个第二大脑应用。 `MIT` `Java`
 - [Digibunch](https://ladigitale.dev/digibunch/#/) - 创建链接捆绑，与您的学员或同事分享。 ([演示](https://ladigitale.dev/digibunch/#/b/5f67b12092b60), [源代码](https://codeberg.org/ladigitale/digibunch)) `AGPL-3.0` `Node.js/PHP`
-- [Elysian Extension](https://github.com/Aadityajoshi151/Elysian-Extension) - Elysian Extension 是一个自托管的  应用。 `MIT` `Docker`
+- [Elysian Extension](https://github.com/Aadityajoshi151/Elysian-Extension) - 将浏览器常用书签定期备份到家庭实验室 Elysian 服务器的浏览器扩展。 `MIT` `Docker`
 - [Espial](https://github.com/jonschoning/espial) - 支持多用户账户的基于 Web 的书签服务器。 `AGPL-3.0` `Haskell`
 - [Faridoon](https://jamesread.github.io/Faridoon/) - 即时通讯和社交平台。 ([源代码](https://github.com/jamesread/Faridoon)) `GPL-3.0` `Docker`
 - [Faved](https://faved.to/) - 精心设计的书签管理器，结合强大的标签、即时搜索和简洁无干扰的界面，专为大型收藏和高效工作流优化。 ([演示](https://demo.faved.to/), [源代码](https://github.com/denho/faved)) `MIT` `Docker`
@@ -600,15 +600,15 @@ _相关: [个人仪表板](#个人仪表板)_
 - [LinkWarden](https://linkwarden.app/) - 书签与存档管理器，用于保存实用链接。 ([源代码](https://github.com/linkwarden/linkwarden)) `MIT` `Docker/Node.js`
 - [NeonLink](https://github.com/AlexSciFier/neonlink) - 具有独特设计且可通过 Docker 简单安装的书签服务。 `MIT` `Docker`
 - [Pinkary](https://pinkary.com) - 书签收藏和链接管理工具。 ([源代码](https://github.com/pinkary-project/pinkary.com)) `GPL-3.0` `Docker`
-- [Postmarks](https://postmarks.glitch.me) - 书签收藏和链接管理工具。 电子书和阅读管理平台。 ([源代码](https://github.com/ckolderup/postmarks)) `GPL-3.0` `Docker`
+- [Postmarks](https://postmarks.glitch.me) - 运行在联邦宇宙上的单用户书签网站。 ([源代码](https://github.com/ckolderup/postmarks)) `GPL-3.0` `Docker`
 - [Readeck](https://readeck.org/en/) - 保存你喜欢并想永久保留的网页可读内容。可视为书签管理器和稍后阅读工具。 ([源代码](https://codeberg.org/readeck/readeck), [客户端](https://codeberg.org/readeck/browser-extension)) `AGPL-3.0` `Go/Docker`
-- [RSS Librarian](https://www.rsslibrarian.ch/librarian.php) - RSS 订阅和新闻阅读器。 电子书和阅读管理平台。 ([源代码](https://github.com/thefranke/rss-librarian)) `GPL-3.0` `Docker`
+- [RSS Librarian](https://www.rsslibrarian.ch/librarian.php) - 面向 RSS 爱好者的稍后读服务。 ([源代码](https://github.com/thefranke/rss-librarian)) `GPL-3.0` `Docker`
 - [Servas](https://github.com/beromir/Servas) - 一款自托管的书签管理工具。它支持通过标签、分组和专门用于以后访问的列表进行组织。支持多用户，并提供双因素认证 (2FA)。还提供了适用于 Firefox 和 Chrome 的伴侣浏览器扩展。 ([客户端](https://github.com/beromir/Servas#browser-extensions)) `GPL-3.0` `Docker/Node.js/PHP`
 - [Shaarli](https://github.com/shaarli/Shaarli) - 个人、极简、超快、无数据库的书签和链接分享平台。 ([演示](https://demo.shaarli.org)) `Zlib` `PHP/deb`
 - [Shiori](https://github.com/go-shiori/shiori) - 使用 Go 构建的简单书签管理器。 `MIT` `Go/Docker`
 - [Slash](https://github.com/yourselfhosted/slash) - 开源自托管的书签与链接分享平台。 `GPL-3.0` `Docker`
 - [SyncMarks](https://codeberg.org/Offerel/SyncMarks-Webapp) - 从 Edge、Firefox 和 Chromium 同步和管理您的浏览器书签。 ([客户端](https://codeberg.org/Offerel/SyncMarks-Extension)) `AGPL-3.0` `PHP`
-- [Ties](https://github.com/raffomania/ties) - 书签收藏和链接管理工具。 电子书和阅读管理平台。 `GPL-3.0` `Docker`
+- [Ties](https://github.com/raffomania/ties) - 联邦式网站聚合器。 `GPL-3.0` `Docker`
 
 
 ### 人力资源管理（HRM）
@@ -638,9 +638,10 @@ _相关: [Web 服务器](#web-服务器)_
 - [Caddy Proxy Manager](https://host.yt) - 基于 Caddy 的自托管反向代理管理器，Nginx Proxy Manager 的平替方案。支持自动 HTTPS、WAF、GeoIP 过滤和多租户。 ([源代码](https://github.com/host-yt/caddy-proxy-manager)) `MIT` `Go/Docker`
 - [CaddyManager](https://github.com/caddymanager/caddymanager) - 自动 HTTPS 的现代化 Web 服务器。 `Apache-2.0` `Docker`
 - [Cloudflared](https://github.com/cloudflare/cloudflared) - Cloudflare Tunnel 客户端，用于建立安全隧道。 `GPL-3.0` `Docker`
-- [Docker Socket Proxy](https://github.com/Tecnativa/docker-socket-proxy) - HTTP 反向代理和流量管理工具。 容器化部署和管理工具。 `GPL-3.0` `Docker`
+- [Docker Socket Proxy](https://github.com/Tecnativa/docker-socket-proxy) - 限制 Docker Socket 请求权限的访问代理。 `GPL-3.0` `Docker`
 - [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) - 用于绕过 Cloudflare 保护的代理服务器。 `GPL-3.0` `Docker`
 - [g3proxy](https://g3-project.readthedocs.io/projects/g3proxy/en/latest/) - 支持代理链、协议检查、MITM 拦截、ICAP 适配和透明代理的前向代理服务器。 ([源代码](https://github.com/bytedance/g3/tree/master/g3proxy)) `Apache-2.0` `Rust/deb`
+- [Getsomecats](https://github.com/getsomecat/GetSomeCats) - 收集 Surge 配置、教程与脚本的资料仓库。 `MIT` `Docker`
 - [GitProxy](https://git-proxy.finos.org/) - Git 代理，为所有出站 git push 操作应用规则和工作流并确保合规。支持 HTTP/HTTPS 和 SSH 协议，并提供安全扫描与验证。 ([源代码](https://github.com/finos/git-proxy)) `Apache-2.0` `Node.js/Docker`
 - [HAProxy](https://www.haproxy.org/) - 高性能 TCP/HTTP 负载均衡器和反向代理，广泛应用于高可用和流量分发场景。 ([源代码](https://git.haproxy.org/?p=haproxy.git;a=tree)) `GPL-2.0` `C/deb/Docker`
 - [imagor](https://github.com/cshum/imagor) - 基于 libvips 的快速、安全的图像处理服务器和 Go 库，支持按需缩放、裁剪、滤镜、格式转换和图像合成，具备签名 URL 和流式管道，适用于高并发吞吐。 `Apache-2.0` `Docker`
@@ -648,8 +649,8 @@ _相关: [Web 服务器](#web-服务器)_
 - [Immich Public Proxy](https://github.com/alangrainger/immich-public-proxy) - HTTP 反向代理和流量管理工具。 `GPL-3.0` `Docker`
 - [KrakenD](https://www.krakend.io) - HTTP 反向代理和流量管理工具。 ([源代码](https://github.com/krakend/krakend-ce)) `GPL-3.0` `Docker`
 - [Mantrae](https://mantrae.pages.dev) - HTTP 反向代理和流量管理工具。 ([源代码](https://github.com/MizuchiLabs/mantrae)) `GPL-3.0` `Docker`
-- [Metacubexd](https://github.com/MetaCubeX/metacubexd) - Metacubexd 是一个自托管的  应用。 `MIT` `Docker`
-- [Miaomiaowu](https://github.com/iluobei/miaomiaowu) - Miaomiaowu 是一个自托管的  应用。 `MIT` `Docker`
+- [Metacubexd](https://github.com/MetaCubeX/metacubexd) - Mihomo 的官方 Web 仪表板。 `MIT` `Docker`
+- [Miaomiaowu](https://github.com/iluobei/miaomiaowu) - Clash 配置订阅管理工具，支持节点管理、订阅生成与外部订阅导入。 `MIT` `Docker`
 - [Middleware Manager](https://github.com/hhftechnology/middleware-manager) - HTTP 反向代理和流量管理工具。 `GPL-3.0` `Docker`
 - [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) - Docker 容器的自动化反向代理，自动生成 Nginx 配置。 `GPL-3.0` `Docker`
 - [Nginx UI](https://nginxui.com) - 基于 Web 的 Nginx 管理界面，支持配置和监控。 ([源代码](https://github.com/0xJacky/nginx-ui)) `GPL-3.0` `Docker`
@@ -659,18 +660,18 @@ _相关: [Web 服务器](#web-服务器)_
 - [OAuth2 Proxy](https://oauth2-proxy.github.io/oauth2-proxy) - 为 HTTP 请求提供 OAuth 2.0 认证的反向代理。 ([源代码](https://github.com/oauth2-proxy/oauth2-proxy)) `GPL-3.0` `Docker`
 - [Outline Server](https://getoutline.org/) - 代理服务器，为每个访问密钥运行一个Shadowsocks实例，并提供一个REST API来管理访问密钥。 ([源代码](https://github.com/OutlineFoundation/outline-server)) `Apache-2.0` `Docker/Node.js`
 - [Privoxy](https://www.privoxy.org) - 一款非缓存的Web代理，具有先进的过滤功能，用于增强隐私、修改网页数据和HTTP头部、控制访问，并去除广告和其他令人讨厌的互联网垃圾。 `GPL-2.0` `C/deb`
-- [Remnawave](https://docs.rw) - 基于 Xray-core 的强大代理管理面板，注重简洁易用。提供用户管理、流量统计和订阅链接生成等功能。 ([源代码](https://github.com/remnawave/panel)) `AGPL-3.0` `TypeScript/Docker`
+- [Remnawave](https://docs.rw) - 基于 Xray-core 的强大代理管理工具，注重简洁易用。 ([源代码](https://github.com/remnawave/panel)) `AGPL-3.0` `TypeScript/Docker`
 - [Requestly](https://requestly.com/) - HTTP 请求拦截和修改工具，用于调试和测试。 ([源代码](https://github.com/requestly/requestly)) `GPL-3.0` `Docker`
-- [Self-Hosted Gateway](https://gethomerun.app) - HTTP 反向代理和流量管理工具。 VPN 和网络安全连接工具。 容器化部署和管理工具。 ([源代码](https://github.com/hintjen/selfhosted-gateway)) `MIT` `Docker`
+- [Self-Hosted Gateway](https://gethomerun.app) - 原生 Docker 隧道方案，通过 Docker Compose 将本地容器暴露到公网。 ([源代码](https://github.com/hintjen/selfhosted-gateway)) `MIT` `Docker`
 - [sish](https://github.com/antoniomika/sish) - 通过仅使用SSH实现到本地主机的HTTP(S)/WS(S)/TCP隧道（Serveo/ngrok的替代品）。 `MIT` `Go/Docker`
 - [socks5-proxy-server](https://github.com/nskondratev/socks5-proxy-server) - 带有内置身份验证和Telegram机器人的SOCKS5代理服务器，用于用户管理和用户数据使用统计（在按数据量支付时非常方便）。已经Docker化，安装简便。 `Apache-2.0` `Docker`
 - [Squid](http://www.squid-cache.org/) - Web缓存代理，支持HTTP、HTTPS、FTP等。通过缓存和重复使用频繁请求的网页，减少带宽并提高响应时间。 ([源代码](https://code.launchpad.net/squid)) `GPL-2.0` `C/deb`
-- [Sub Store](https://github.com/sub-store-org/Sub-Store) - Sub Store 是一个自托管的  应用。 `MIT` `Docker`
-- [Subs Check Pro](https://github.com/sinspired/subs-check-pro) - Subs Check Pro 是一个自托管的  应用。 `MIT` `Docker`
-- [Subs Check](https://github.com/beck-8/subs-check) - Subs Check 是一个自托管的  应用。 `MIT` `Docker`
+- [Sub Store](https://github.com/sub-store-org/Sub-Store) - 面向 QX、Loon、Surge、Stash、Egern、Shadowrocket 的高级订阅管理工具。 `MIT` `Docker`
+- [Subs Check Pro](https://github.com/sinspired/subs-check-pro) - 高性能代理检测命令行工具，支持并发检测、WebUI 与订阅管理。 `MIT` `Docker`
+- [Subs Check](https://github.com/beck-8/subs-check) - 代理订阅转换、测速、测活与流媒体检测工具。 `MIT` `Docker`
 - [Tinyproxy](https://tinyproxy.github.io/) - 轻量级的 HTTP/HTTPS 代理守护程序。 ([源代码](https://github.com/tinyproxy/tinyproxy)) `GPL-2.0` `C/deb`
 - [Traefik Manager](https://traefik-manager.xyzlab.dev/) - 现代化反向代理和负载均衡器。 ([源代码](https://github.com/chr0nzz/traefik-manager)) `GPL-3.0` `Docker`
-- [Z-Wave JS UI](https://zwave-js.github.io/zwave-js-ui) - HTTP 反向代理和流量管理工具。 物联网设备和智能家居管理平台。 ([源代码](https://github.com/zwave-js/zwave-js-ui)) `GPL-3.0` `Docker`
+- [Z-Wave JS UI](https://zwave-js.github.io/zwave-js-ui) - 功能完整的 Z-Wave 控制面板与 MQTT 网关。 ([源代码](https://github.com/zwave-js/zwave-js-ui)) `GPL-3.0` `Docker`
 
 
 ### 代码粘贴工具
@@ -695,7 +696,7 @@ _相关: [Web 服务器](#web-服务器)_
 - [PrivateBin](https://privatebin.info/) - 极简的 Pastebin/讨论板，服务器对托管数据零知情。 ([演示](https://privatebin.net/), [源代码](https://github.com/PrivateBin/PrivateBin)) `Zlib` `PHP`
 - [rustypaste](https://github.com/orhun/rustypaste) - 极简的文件上传/粘贴板服务。 `MIT` `Rust`
 - [Snipo](https://github.com/MohamedElashri/snipo) - 轻量级的代码片段管理器，支持文件夹、标签、API 和 GitHub Gist 同步，用于保存和组织代码与文本片段。 ([演示](https://snipo.melashri.dev/)) `AGPL-3.0` `Go/Docker`
-- [Snippets Library](https://snippetslibrary.com/) - 代码片段和文本分享工具。 电子书和阅读管理平台。 ([源代码](https://github.com/cojocaru-david/snippetslibrary.com)) `Apache-2.0` `Docker`
+- [Snippets Library](https://snippetslibrary.com/) - 安全快速的代码片段管理器，支持语法高亮与分享。 ([源代码](https://github.com/cojocaru-david/snippetslibrary.com)) `Apache-2.0` `Docker`
 - [SnyPy](https://snypy.com) - 开源的本地代码片段管理器。 ([演示](https://app.snypy.com), [源代码](https://github.com/snypy)) `MIT` `Docker`
 - [Spacebin](https://spaceb.in) - Pastebin 服务器，支持服务端语法高亮、无 JavaScript 界面、密码加密的粘贴、集合和可选用户账户。 ([演示](https://spaceb.in), [源代码](https://github.com/lukewhrit/spacebin)) `Apache-2.0` `Go/Docker`
 - [Sup3rS3cretMes5age](https://github.com/algolia/sup3rS3cretMes5age) - 使用 HashiCorp Vault 作为秘密存储的非常简单（部署和使用）的秘密消息服务。 `MIT` `Go`
@@ -733,19 +734,19 @@ _相关: [Web 服务器](#web-服务器)_
 _相关: [软件开发 - 项目管理](#软件开发---项目管理), [工单](#工单)_
 
 - [4ga Boards](https://4gaboards.com) - 简单直观的实时看板管理，用于直观的任务跟踪。提供优雅的暗色模式、可折叠的待办事项列表和多任务工具，以大幅提升团队生产力。 ([演示](https://demo.4gaboards.com), [源代码](https://github.com/RARgames/4gaBoards)) `MIT` `Node.js/Docker/K8S`
-- [Actionview](https://github.com/lxerxa/actionview) - An issue tracking 工具 based on laravel+reactjs for small and medium-sized enterprises, 开源 and free, similar to Jira. `MIT` `PHP`
+- [Actionview](https://github.com/lxerxa/actionview) - 基于 Laravel 与 React 的中小企业开源问题追踪工具，类似 Jira。 `MIT` `PHP`
 - [AppFlowy](https://appflowy.io/) - 为不同项目构建详细的待办事项列表，并跟踪每项状态（Notion 的替代品）。 ([源代码](https://github.com/AppFlowy-IO/appflowy)) `AGPL-3.0` `Rust/Dart/Docker`
 - [Banban](https://github.com/m0g/banban) - 自托管 Kanban board 工具。 `MIT` `TypeScript`
 - [dayGLANCE](https://dayglance.app) - 支持拖放时间块、收件箱、重复任务、习惯、例程、目标和项目以及番茄钟专注模式的日程规划工具，并支持 iCal 和 CalDAV 日历同步。数据保存在浏览器中，可选 WebDAV 或 GLANCEvault 同步。 ([源代码](https://github.com/krelltunez/dayGLANCE), [客户端](https://github.com/glance-apps/glance-vault)) `MIT` `JavaScript/Docker`
 - [Donetick](https://donetick.com) - 个人和家庭使用的任务和琐事管理工具，具有先进的调度、灵活的分配和群组共享功能，详细的历史记录，通过 API 实现自动化，简洁现代的设计。 ([演示](https://app.donetick.com/), [源代码](https://github.com/donetick/donetick)) `AGPL-3.0` `Go/Docker`
-- [Dopplertask](https://github.com/dopplertask/dopplertask) - Dopplertask 是一个自托管的  应用。 `MIT` `Docker`
-- [DumbAssets](https://dumbassets.dumbware.io) - DumbAssets 是一个自托管的  应用。 ([源代码](https://github.com/DumbWareio/DumbAssets)) `Apache-2.0` `Docker`
-- [DumbDo](https://github.com/DumbWareio/DumbDo) - DumbDo 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [DumbKan](https://github.com/DumbWareio/DumbKan) - DumbKan 是一个自托管的  应用。 `MIT` `Docker`
+- [Dopplertask](https://github.com/dopplertask/dopplertask) - 开源自动化工具。 `MIT` `Docker`
+- [DumbAssets](https://dumbassets.dumbware.io) - 极简的资产追踪工具。 ([源代码](https://github.com/DumbWareio/DumbAssets)) `Apache-2.0` `Docker`
+- [DumbDo](https://github.com/DumbWareio/DumbDo) - 极简待办清单应用。 `Apache-2.0` `Docker`
+- [DumbKan](https://github.com/DumbWareio/DumbKan) - 简单的看板工具。 `MIT` `Docker`
 - [Geeftlist](https://codeberg.org/nanawel/geeftlist) - 供朋友和家人之间管理、共享和预定礼物的协作平台。 `GPL-3.0` `Docker`
 - [HamsterBase Tasks](https://tasks.hamsterbase.com) - 帮助整理创意和规划项目的工具，支持计划、组织、构建和发布。 ([演示](https://tasks-app.hamsterbase.com), [源代码](https://github.com/hamsterbase/tasks)) `AGPL-3.0` `Docker`
 - [Jpress](https://github.com/JPressProjects/jpress) - JPress，一个使用 Java 开发的建站神器，目前已经有 10w+ 网站使用 JPress 进行驱动，其中包括多个政府机构，200+上市公司，中科院、红+字会等。 `MIT` `JavaScript`
-- [Jw Community](https://github.com/jogetworkflow/jw-community) - Joget is an 开源 no-code/low-code application platform that combines the best of rapid application development, 商业 process 自动化 and 工作流 管理. This Joget 开源 repository is licensed under GPLv3. For commercial licensing, please visit www.joget.org. `MIT` `JavaScript`
+- [Jw Community](https://github.com/jogetworkflow/jw-community) - Joget 低代码/无代码应用开发平台。 `MIT` `JavaScript`
 - [Kan](https://kan.bn/) - 灵活的看板应用，帮助组织工作、跟踪进度并交付成果（Trello 的替代品）。 ([源代码](https://github.com/kanbn/kan)) `AGPL-3.0` `Docker`
 - [Kanba](https://kanba.co) - Kanba is an 开源 项目管理 工具 for 现代化 团队. ([源代码](https://github.com/Kanba-co/kanba)) `GPL-3.0` `TypeScript`
 - [Kanboard](https://kanboard.org/) - 简洁的可视化任务看板。 ([源代码](https://github.com/kanboard/kanboard)) `MIT` `PHP`
@@ -755,35 +756,35 @@ _相关: [软件开发 - 项目管理](#软件开发---项目管理), [工单](#
 - [Nullboard](https://github.com/apankrat/nullboard) - 单页极简看板；紧凑、易读且使用快捷。 ([演示](https://nullboard.io/preview)) `BSD-2-Clause` `JavaScript`
 - [NutriTrace](https://traceapps.github.io/docs/) - 营养与饮食追踪工具，支持条码扫描、可穿戴设备集成（Fitbit、Withings、Garmin、Health Connect）、自适应卡路里目标、多用户共享和内置 AI 助手（MyFitnessPal、Cronometer 的替代品）。 ([源代码](https://github.com/TraceApps/nutritrace)) `AGPL-3.0` `Docker`
 - [OpenHabitTracker](https://openhabittracker.net) - 追踪习惯、任务和笔记，具有时间追踪、日历视图和完成统计功能。 ([演示](https://pwa.openhabittracker.net), [源代码](https://github.com/Jinjinov/OpenHabitTracker)) `GPL-3.0` `Docker`
-- [Operately](https://operately.com) - Operately 是一个自托管的  应用。 ([源代码](https://github.com/operately/operately)) `GPL-3.0` `Docker`
+- [Operately](https://operately.com) - 将目标、项目与 KPI 汇聚一体的开源公司运营系统。 ([源代码](https://github.com/operately/operately)) `GPL-3.0` `Docker`
 - [Our Shopping List](https://codeberg.org/nanawel/our-shopping-list) - 简单的共享列表应用，包括购物清单及其他需要协作使用的小型待办清单。 ([演示](https://osl.lanterne-rouge.info/)) `AGPL-3.0` `Docker`
-- [Project Management](https://github.com/devaslanphp/project-management) - Project Management 是一个自托管的  应用。 `MIT` `Docker`
-- [qBit Manage](https://github.com/StuffAnThings/qbit_manage) - qBit Manage 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Roundup](https://www.roundup-tracker.org/) - Roundup 是一个自托管的  应用。 ([源代码](https://github.com/roundup-tracker/roundup)) `GPL-3.0` `Docker`
-- [Sidequests](https://github.com/need4swede/SideQuests) - Sidequests 是一个自托管的  应用。 `MIT` `Docker`
-- [SpendSpentSpent](https://lamarios.github.io/SpendSpentSpent/) - SpendSpentSpent 是一个自托管的  应用。 ([源代码](https://github.com/lamarios/SpendSpentSpent)) `GPL-3.0` `Docker`
+- [Project Management](https://github.com/devaslanphp/project-management) - 基于 Laravel 与 Filament 的开源项目管理工具。 `MIT` `Docker`
+- [qBit Manage](https://github.com/StuffAnThings/qbit_manage) - 帮助管理 qBittorrent 中繁琐任务并自动化的工具。 `GPL-3.0` `Docker`
+- [Roundup](https://www.roundup-tracker.org/) - Roundup 问题追踪系统的镜像仓库。 ([源代码](https://github.com/roundup-tracker/roundup)) `GPL-3.0` `Docker`
+- [Sidequests](https://github.com/need4swede/SideQuests) - 待办事项应用。 `MIT` `Docker`
+- [SpendSpentSpent](https://lamarios.github.io/SpendSpentSpent/) - 简洁易用的个人支出追踪 Web 应用。 ([源代码](https://github.com/lamarios/SpendSpentSpent)) `GPL-3.0` `Docker`
 - [Super Productivity](https://super-productivity.com) - 高级待办清单应用，集成时间盒与时间追踪功能，并可与 Jira、GitHub、GitLab、Redmine 和 OpenProject 集成。 ([源代码](https://github.com/super-productivity/super-productivity)) `MIT` `Docker`
 - [Task Keeper](https://github.com/nymanjens/piga) - 面向高级用户的列表编辑器，由自托管服务器支持。 `Apache-2.0` `Scala`
-- [Taskcafe](https://github.com/JordanKnott/taskcafe) - Taskcafe 是一个自托管的  应用。 `MIT` `Docker`
-- [Taskrr](https://github.com/unmaykr-a/taskrr) - Taskrr 是一个自托管的  应用。 `MIT` `Docker`
+- [Taskcafe](https://github.com/JordanKnott/taskcafe) - 支持看板视图的开源项目管理工具。 `MIT` `Docker`
+- [Taskrr](https://github.com/unmaykr-a/taskrr) - 轻量级任务追踪工具。 `MIT` `Docker`
 - [Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) - 基于文件、支持 Markdown 语法的任务管理看板。 `MIT` `Docker`
-- [TaskTrove](https://tasktrove.io) - TaskTrove 是一个自托管的  应用。 ([源代码](https://github.com/dohsimpson/TaskTrove)) `Apache-2.0` `Docker`
-- [TaskView](https://taskview.tech/) - TaskView 是一个自托管的  应用。 ([源代码](https://github.com/Gimanh/taskview-community)) `GPL-3.0` `Docker`
+- [TaskTrove](https://tasktrove.io) - 现代且可完全自托管的待办管理工具。 ([源代码](https://github.com/dohsimpson/TaskTrove)) `Apache-2.0` `Docker`
+- [TaskView](https://taskview.tech/) - 专注清晰、归属与掌控的自托管项目与任务管理平台。 ([源代码](https://github.com/Gimanh/taskview-community)) `GPL-3.0` `Docker`
 - [Taskwarrior](https://taskwarrior.org/) - 通过命令行管理待办事项的工具。灵活、快速、高效且不打扰。完成工作后便退出你的视线。 ([源代码](https://taskwarrior.org/download/#git)) `MIT` `C++`
-- [Teemii](https://github.com/dokkaner/teemii) - Teemii 是一个自托管的  应用。 `MIT` `Docker`
-- [Tenzu](https://http://tenzu.net) - Tenzu 是一个自托管的  应用。 ([源代码](https://github.com/BIRU-Scop/tenzu-back)) `GPL-3.0` `Docker`
-- [Thrifty](https://buymeacoffee.com/tiehfood) - Thrifty 是一个自托管的  应用。 ([源代码](https://github.com/tiehfood/thrifty)) `GPL-3.0` `Docker`
-- [Ticky](https://github.com/dkorecko/Ticky) - Ticky 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Teemii](https://github.com/dokkaner/teemii) - 支持基于智能体的元数据抓取的自托管漫画阅读与管理器。 `MIT` `Docker`
+- [Tenzu](https://http://tenzu.net) - Tenzu 项目管理软件的后端服务。 ([源代码](https://github.com/BIRU-Scop/tenzu-back)) `GPL-3.0` `Docker`
+- [Thrifty](https://buymeacoffee.com/tiehfood) - 简单的月度收入与支出追踪工具。 ([源代码](https://github.com/tiehfood/thrifty)) `GPL-3.0` `Docker`
+- [Ticky](https://github.com/dkorecko/Ticky) - 现代免费看板应用。 `GPL-3.0` `Docker`
 - [Tracks](https://www.getontracks.org/) - 基于Web的应用，帮助您实施David Allen的[Getting Things Done™](https://en.wikipedia.org/wiki/Getting_Things_Done)方法论。 ([源代码](https://github.com/TracksApp/tracks)) `GPL-2.0` `Ruby`
 - [TREK](https://github.com/liketrek/TREK) - 协作式旅行规划工具，支持交互式地图、逐日行程、预算、行李清单、预订、旅途日志和 PWA。 ([演示](https://demo.liketrek.com/)) `AGPL-3.0` `Docker/K8S`
 - [tududi](https://tududi.com/) - 具备分层结构、智能重复任务和无缝 Telegram 集成的任务管理工具。 ([源代码](https://github.com/chrisvel/tududi)) `MIT` `Docker`
-- [Unlocker](https://github.com/paolo-projects/unlocker) - Unlocker 是一个自托管的  应用。 `MIT` `Docker`
+- [Unlocker](https://github.com/paolo-projects/unlocker) - 在 VMware Workstation 上运行 macOS 的工具。 `MIT` `Docker`
 - [Vikunja](https://vikunja.io/) - 用于组织生活的待办事项应用。 ([演示](https://try.vikunja.io/login), [源代码](https://github.com/go-vikunja/vikunja)) `AGPL-3.0/GPL-3.0` `Go`
-- [Weektodo](https://github.com/manuelernestog/weektodo) - Weektodo 是一个自托管的  应用。 `MIT` `Docker`
+- [Weektodo](https://github.com/manuelernestog/weektodo) - 免费开源极简的周计划与待办事项应用。 `MIT` `Docker`
 - [Wekan](https://wekan.github.io/) - 类似Trello的开源看板（kanban）。 ([源代码](https://github.com/wekan/wekan)) `MIT` `Node.js`
 - [Will Be Done](https://will-be-done.app/) - 离线优先的任务管理器，支持每周规划、项目看板、实时同步、Vim 键位、桌面快速添加，并可从常用任务管理器导入（TickTick、Todoist 的替代品）。 ([演示](https://demo.will-be-done.app/), [源代码](https://github.com/will-be-done/will-be-done)) `AGPL-3.0` `Docker/Node.js`
 - [Wishlist](https://github.com/cmintey/wishlist) - 可与亲友分享的愿望清单应用。 `MIT` `Docker/K8S`
-- [Xteve](https://github.com/xteve-project/xTeVe) - Xteve 是一个自托管的  应用。 `MIT` `Docker`
+- [Xteve](https://github.com/xteve-project/xTeVe) - 为 Plex DVR 与 Emby Live TV 提供 M3U 代理的工具。 `MIT` `Docker`
 
 
 ### 企业资源规划（ERP）
@@ -837,20 +838,20 @@ _相关: [通信 - 视频会议](#通信---视频会议)_
 - [eddrit](https://eddrit.com) - 健康数据和健身活动追踪工具。 ([源代码](https://github.com/corenting/eddrit)) `GPL-3.0` `Docker`
 - [Endurain](https://docs.endurain.com/) - 健身追踪服务，旨在让用户完全控制他们的数据和托管环境。 ([源代码](https://codeberg.org/endurain-project/endurain)) `AGPL-3.0` `Docker`
 - [Exercise Diary](https://github.com/aceberg/ExerciseDiary) - 健康和健身追踪管理工具。 `MIT` `Docker`
-- [Fasttrack](https://github.com/theqldcoalminer/fasttrack) - Fasttrack 是一个自托管的  应用。 `MIT` `Docker`
+- [Fasttrack](https://github.com/theqldcoalminer/fasttrack) - 用于记录禁食与体重变化的自托管应用。 `MIT` `Docker`
 - [FitTrackee](https://docs.fittrackee.org/) - 简单的锻炼/活动跟踪器。 ([源代码](https://github.com/SamR1/FitTrackee)) `AGPL-3.0` `Python/Docker`
 - [Flint](https://github.com/0xchasercat/flint) - 健康数据和健身活动追踪工具。 `GPL-3.0` `Docker`
 - [Garmin Grafana](https://github.com/arpanghosh8453/garmin-grafana) - Garmin 健康数据的 Grafana 可视化仪表板。 `GPL-3.0` `Docker`
 - [Habitica](https://habitica.com/) - 将你的目标变成角色扮演游戏的习惯追踪应用。 ([源代码](https://github.com/HabitRPG/habitica)) `GPL-3.0/CC-BY-SA-3.0` `Node.js/Docker`
 - [MediKeep](https://github.com/afairgiant/MediKeep) - 健康和健身追踪管理工具。 `GPL-3.0` `Docker`
 - [Mere Medical](https://meremedical.co/) `⚠` - 在一处统一管理来自 Epic MyChart、Cerner 和 OnPatient 患者门户的所有医疗记录。注重隐私、支持自托管且优先支持离线使用。 ([演示](https://demo.meremedical.co), [源代码](https://github.com/cfu288/mere-medical)) `GPL-3.0` `Docker/Node.js`
-- [Openclinica](https://github.com/OpenClinica/OpenClinica) - Openclinica 是一个自托管的  应用。 `MIT` `Docker`
+- [Openclinica](https://github.com/OpenClinica/OpenClinica) - 开源临床试验软件，支持电子数据采集（EDC）与临床数据管理。 `MIT` `Docker`
 - [OpenELIS Global](https://openelis-global.org) - 面向临床、公共卫生、环境和病媒监测实验室的实验室信息系统（LIS/LIMS）。原生支持 FHIR，可集成分析仪（ASTM/HL7），具备质量控制和全国规模报告能力。 ([演示](https://openelis-global.org/getting-started/demo/), [源代码](https://github.com/DIGI-UW/OpenELIS-Global-2)) `MPL-2.0` `Java/Docker`
 - [OpenEMR](https://www.open-emr.org/) - 电子健康记录和医疗实践管理解决方案。 ([演示](https://www.open-emr.org/demo/), [源代码](https://github.com/openemr/openemr)) `GPL-3.0` `PHP/Docker`
 - [WeeWX](https://weewx.com/) - 用于您的气象站的开源软件。 ([演示](https://weewx.com/showcase.html), [源代码](https://github.com/weewx/weewx)) `GPL-3.0` `Python/deb`
 - [wger](https://wger.de/) - 基于Web的个人锻炼、健身和体重记录/跟踪工具。还可以用作简单的健身房管理实用工具，并提供完整的REST API。 ([演示](https://wger.de/en/dashboard), [源代码](https://github.com/wger-project/wger)) `AGPL-3.0` `Python/Docker`
 - [Workout Challenge](https://github.com/vanalmsick/workout_challenge) - 健康和健身追踪管理工具。 `GPL-3.0` `Docker`
-- [Workout Tracker](https://github.com/jovandeginste/workout-tracker) - 网站统计和数据分析平台。 健康和健身追踪管理工具。 `GPL-3.0` `Docker`
+- [Workout Tracker](https://github.com/jovandeginste/workout-tracker) - 面向跑步与 GPX 运动数据的个人健身记录 Web 应用。 `GPL-3.0` `Docker`
 - [Workout.cool](https://workout.cool) - 健康和健身追踪管理工具。 ([源代码](https://github.com/Snouzy/workout-cool)) `GPL-3.0` `Docker`
 
 
@@ -892,7 +893,7 @@ _相关: [博客平台](#博客平台), [静态网站生成器](#静态网站生
 - [MODX](https://modx.com/) - 高级内容管理与发布平台，当前版本名为"Revolution"。 ([源代码](https://github.com/modxcms/revolution)) `GPL-2.0` `PHP`
 - [Neos](https://www.neos.io) - 现代 CMS。Neos 或 TYPO3 Neos（适用于版本 1）。 ([源代码](https://github.com/neos)) `GPL-3.0` `PHP`
 - [Noosfero](https://gitlab.com/noosfero/noosfero) - 社会与团结经济网络平台，在同一系统中集成了博客、电子作品集、CMS、RSS、主题讨论、活动日程和团结经济的集体智慧。 `AGPL-3.0` `Ruby`
-- [Novel Plus](https://github.com/201206030/novel-plus) - Novel Plus 是一个自托管的  应用。 `MIT` `Docker`
+- [Novel Plus](https://github.com/201206030/novel-plus) - 多端（PC、WAP、APP、小程序）小说 CMS 系统。 `MIT` `Docker`
 - [Omeka](https://omeka.org) - 在您的服务器上使用Omeka创建复杂的叙述并共享丰富的收藏，遵循Dublin Core标准，专为学者、博物馆、图书馆、档案馆和爱好者设计。 ([演示](https://omeka.org/classic/showcase/), [源代码](https://github.com/omeka/Omeka)) `GPL-3.0` `PHP`
 - [Payload CMS](https://payloadcms.com/) - 面向开发者的无头CMS和应用程序框架。 ([源代码](https://github.com/payloadcms/payload)) `MIT` `Node.js`
 - [Pimcore](http://www.pimcore.com/) - 多渠道体验与互动管理平台。 ([源代码](https://github.com/pimcore/pimcore)) `GPL-3.0` `PHP/Docker`
@@ -912,13 +913,13 @@ _相关: [博客平台](#博客平台), [静态网站生成器](#静态网站生
 - [TYPO3](https://typo3.org/) - 强大而先进的CMS，拥有庞大的社区。 ([源代码](https://github.com/TYPO3/typo3)) `GPL-2.0` `PHP`
 - [Umbraco](https://umbraco.com/) - 友好的 CMS，拥有出色的社区。 ([源代码](https://github.com/umbraco/Umbraco-CMS)) `MIT` `.NET`
 - [Vanblog](https://github.com/Mereithhh/vanblog) - 内容管理和网站建设平台。 `MIT` `Docker`
-- [Vrite](https://github.com/vriteio/vrite) - Vrite 是一个自托管的  应用。 `MIT` `Docker`
+- [Vrite](https://github.com/vriteio/vrite) - 集知识库、无头 CMS 与文档平台于一体的多功能内容工作空间。 `MIT` `Docker`
 - [Vvveb CMS](https://www.vvveb.com) - 强大且易用的 CMS，用于构建网站、博客或电子商务商店。 ([演示](https://demo.vvveb.com), [源代码](https://github.com/givanz/Vvveb)) `AGPL-3.0` `PHP/Docker`
 - [Wagtail](https://wagtail.io/) - 基于Django的内容管理系统，注重灵活性和用户体验。 ([源代码](https://github.com/wagtail/wagtail)) `BSD-3-Clause` `Python`
 - [WinterCMS](https://wintercms.com/) - 基于Laravel PHP框架构建的快速且安全的内容管理系统。 ([源代码](https://github.com/wintercms/winter)) `MIT` `PHP`
 - [WonderCMS](https://www.wondercms.com) - 自 2008 年以来最小的平面文件 CMS。 ([演示](https://www.wondercms.com/demo), [源代码](https://github.com/WonderCMS/wondercms)) `MIT` `PHP`
 - [WordPress](https://wordpress.org/) - 全球最常用的博客和内容管理系统引擎。 ([源代码](https://github.com/WordPress/WordPress)) `GPL-2.0` `PHP`
-- [Xibo](https://xibosignage.com) - Xibo 是一个自托管的  应用。 ([源代码](https://github.com/xibosignage/xibo)) `GPL-3.0` `Docker`
+- [Xibo](https://xibosignage.com) - 开源数字标牌内容管理系统。 ([源代码](https://github.com/xibosignage/xibo)) `GPL-3.0` `Docker`
 
 
 ### 分布式文件系统
@@ -954,23 +955,23 @@ _相关: [数据库管理](#数据库管理), [个人仪表板](#个人仪表板
 - [ANALOG](https://github.com/orangecoloured/analog) - 一个极简分析工具。追踪 10-30 天内的事件。 `MIT` `Node.js/Docker`
 - [Apache Superset](https://superset.apache.org/) - 面向可视化和商业智能的现代数据探索平台。 ([源代码](https://github.com/apache/superset)) `Apache-2.0` `Python/K8S/Docker`
 - [Aptabase](https://aptabase.com/) - 面向隐私且简单的移动和桌面应用分析工具。 ([源代码](https://github.com/aptabase/aptabase)) `AGPL-3.0` `Docker`
-- [Calorific](https://github.com/xdpirate/calorific) - Dead 简单 自托管 calorie tracker。 `Apache-2.0` `PHP`
+- [Calorific](https://github.com/xdpirate/calorific) - 极简的自托管卡路里追踪工具。 `Apache-2.0` `PHP`
 - [Clean Slate](https://cleanslate.sh) - ☀️ 不设评判地记录饮食。 ([源代码](https://github.com/successible/cleanslate)) `GPL-3.0` `TypeScript`
-- [Community Edition](https://github.com/plausible/community-edition) - 示例 Docker Compose 设置 for hosting Plausible 社区 Edition。 `MIT` `Docker`
+- [Community Edition](https://github.com/plausible/community-edition) - 托管 Plausible Community Edition 的 Docker Compose 示例配置。 `MIT` `Docker`
 - [Countly Community Edition](https://count.ly) - 实时移动和网页分析、崩溃报告和推送通知平台。 ([源代码](https://github.com/Countly/countly-server)) `AGPL-3.0` `Node.js/Docker`
 - [Cube](https://cube.dev) - 开源语义层（Headless BI），为下游工具提供一致的指标定义和 SQL/REST/GraphQL API。 ([源代码](https://github.com/cube-js/cube)) `Apache-2.0` `Rust/TypeScript/Docker`
 - [d8a.tech](https://d8a.tech) - 一项数据收集服务，与您现有的 Google Analytics 设置协同工作，以捕获用户活动并将其直接发送到您自己的私有数据库。 ([演示](https://lookerstudio.google.com/u/0/reporting/0e4102b6-c38b-4f55-aa25-c1fe91d1c1e9), [源代码](https://github.com/d8a-tech/d8a)) `MIT` `Go/Docker`
 - [Daily Stars Explorer](https://emanuelef.github.io/daily-stars-explorer) `⚠` - 通过每日星标见解跟踪 GitHub 仓库趋势，查看增长和社区兴趣随时间的变化。 ([演示](https://emanuelef.github.io/daily-stars-explorer), [源代码](https://github.com/emanuelef/daily-stars-explorer)) `MIT` `Go/Node.js/Docker`
-- [DataEase](https://dataease.io) - 开源 BI 分析平台（Tableau 替代品）。支持拖拽式可视化、多数据源连接和大屏展示。 ([源代码](https://github.com/dataease/dataease)) `GPL-3.0` `Java/Docker`
-- [DollarDollar Bill Y'all](https://github.com/harung1993/dollardollar) - DollarDollar Bill Y'all 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [DataEase](https://dataease.io) - 人人可用的开源 BI 与数据可视化工具。 ([源代码](https://github.com/dataease/dataease)) `GPL-3.0` `Java/Docker`
+- [DollarDollar Bill Y'all](https://github.com/harung1993/dollardollar) - 本地部署的个人记账与共同支出分摊服务。 `GPL-3.0` `Docker`
 - [Dreeve](https://dreeve.app/) `⚠` - 根据 Strava 数据生成的统计仪表板。 ([演示](https://statistics-for-strava.robiningelbrecht.be/), [源代码](https://github.com/dreeveapp/dreeve)) `AGPL-3.0` `Docker/K8S`
 - [Druid](https://druid.apache.org) - 分布式、面向列、实时分析数据存储。 ([源代码](https://github.com/apache/druid)) `Apache-2.0` `Java/Docker`
 - [EDA](https://github.com/jortilles/EDA) - 用于数据分析和可视化的Web应用程序。 `AGPL-3.0` `Node.js/Docker`
-- [Flowsint](https://github.com/reconurge/flowsint) - Flowsint 是一个自托管的  应用。 `MIT` `Docker`
+- [Flowsint](https://github.com/reconurge/flowsint) - 面向网络安全分析人员的可视化、可扩展图分析调查平台。 `MIT` `Docker`
 - [ghstats](https://github.com/vladkens/ghstats) `⚠` - 自己的 GitHub 分析。GitHub 会在 14 天后忘记你的流量数据，ghstats 则永久保留。跟踪星标、浏览量和克隆量，并通过卡片和徽章展示。 `MIT` `Docker`
 - [GoAccess](http://goaccess.io/) - 实时 Web 日志分析器和交互式查看器，可在终端或浏览器中运行。 ([源代码](https://github.com/allinurl/goaccess)) `GPL-2.0` `C`
 - [GoatCounter](https://www.goatcounter.com) - 无需跟踪个人数据的简易网络统计工具。 ([源代码](https://github.com/arp242/goatcounter)) `EUPL-1.2` `Go`
-- [HabitTrove](https://demo.habittrove.com/) - HabitTrove 是一个自托管的  应用。 ([源代码](https://github.com/dohsimpson/HabitTrove)) `GPL-3.0` `Docker`
+- [HabitTrove](https://demo.habittrove.com/) - 游戏化习惯追踪应用。 ([源代码](https://github.com/dohsimpson/HabitTrove)) `GPL-3.0` `Docker`
 - [HitKeep](https://hitkeep.com/) - 隐私优先的网页分析工具，集成目标、漏斗、电子商务跟踪和团队管理于一个二进制文件中，内嵌 DuckDB（Google Analytics、Plausible、Umami 的替代方案）。 ([源代码](https://github.com/HitKeep/hitkeep)) `MIT` `Go/Docker`
 - [Litlyx](https://litlyx.com) - 一体化分析解决方案。30秒内完成设置。在 AI 驱动的仪表板上展示所有数据。完全可自托管，并符合 GDPR 要求。 ([源代码](https://github.com/Litlyx/litlyx)) `Apache-2.0` `Docker`
 - [Liwan](https://liwan.dev/) - 隐私优先的网站分析工具。 ([演示](https://demo.liwan.dev/p/liwan.dev), [源代码](https://github.com/explodingcamera/liwan)) `Apache-2.0` `Rust/Docker`
@@ -985,13 +986,13 @@ _相关: [数据库管理](#数据库管理), [个人仪表板](#个人仪表板
 - [Postiz](https://postiz.com) `⚠` - 安排帖子发布，跟踪内容的表现，并在一个平台上管理所有社交媒体账户（Buffer、Hootsuite、Sprout Social 的替代品）。 ([源代码](https://github.com/gitroomhq/postiz-app)) `AGPL-3.0` `Docker`
 - [Prisme Analytics](https://www.prismeanalytics.com) - 基于 Grafana、以隐私为核心的渐进式分析服务。 ([源代码](https://github.com/prismelabs/analytics)) `AGPL-3.0/MIT` `Docker`
 - [Redash](http://redash.io) - 连接和查询您的数据源，构建可视化数据的仪表板，并与您的团队共享。 ([源代码](https://github.com/getredash/redash)) `BSD-2-Clause` `Docker`
-- [Rotki](https://rotki.com) - Rotki 是一个自托管的  应用。 ([源代码](https://github.com/rotki/rotki)) `GPL-3.0` `Docker`
+- [Rotki](https://rotki.com) - 注重隐私的投资组合追踪、分析与会计管理工具。 ([源代码](https://github.com/rotki/rotki)) `GPL-3.0` `Docker`
 - [Rybbit](https://rybbit.com/) - 易于部署且更直观的 Web 与产品分析工具（Google Analytics 的替代方案）。 ([演示](https://demo.rybbit.com/1), [源代码](https://github.com/rybbit-io/rybbit)) `AGPL-3.0` `Docker`
-- [SerpBear](https://docs.serpbear.com/) - SerpBear 是一个自托管的  应用。 ([源代码](https://github.com/towfiqi/serpbear)) `GPL-3.0` `Docker`
+- [SerpBear](https://docs.serpbear.com/) - 搜索引擎关键词排名追踪工具。 ([源代码](https://github.com/towfiqi/serpbear)) `GPL-3.0` `Docker`
 - [Shaper](https://taleshape.com/shaper/docs) - 纯用 SQL 构建数据仪表盘，由 DuckDB 驱动。 ([演示](https://demo.taleshape.com/view/pvggvdpiwb9wlyppuqbyx0nt), [源代码](https://github.com/taleshape-com/shaper)) `MPL-2.0` `Docker/Node.js/Python/Go`
 - [Socioboard](https://github.com/Socioboard-developers/Socioboard-5.0) `⚠` - 支持九个社交媒体网络的社交媒体管理、分析和报告平台。 `GPL-3.0` `Node.js`
 - [Swetrix](https://swetrix.com/) - 跟踪网站流量、监控网站速度、分析用户会话和页面流、查看用户流向等（Google Analytics 的替代品）。 ([演示](https://swetrix.com/projects/STEzHcB1rALV), [源代码](https://github.com/Swetrix/selfhosting)) `AGPL-3.0` `Docker`
-- [TradeTally](https://tradetally.io) - TradeTally 是一个自托管的  应用。 ([源代码](https://github.com/GeneBO98/tradetally)) `GPL-3.0` `Docker`
+- [TradeTally](https://tradetally.io) - 交易记录与绩效分析的交易日志工具。 ([源代码](https://github.com/GeneBO98/tradetally)) `GPL-3.0` `Docker`
 - [Umami](https://umami.is/) - 简单、快速、注重隐私的Google Analytics替代方案。 ([演示](https://cloud.umami.is/share/LGazGOecbDtaIwDr), [源代码](https://github.com/umami-software/umami)) `MIT` `Node.js/Docker`
 
 
@@ -1019,13 +1020,13 @@ _相关: [数据库管理](#数据库管理), [个人仪表板](#个人仪表板
 - [Collabora Online Development Edition](https://www.collaboraoffice.com/code) - Collabora Online Development Edition (CODE) 是一个基于LibreOffice的强大的在线办公套件，支持所有主要的文档、电子表格和演示文件格式，可以集成到您自己的基础设施中。 ([源代码](https://gerrit.collaboraoffice.com/plugins/gitiles/online)) `MPL-2.0` `C++`
 - [CryptPad](https://cryptpad.org) - 一个协作套件，支持实时同步文档更改。 ([源代码](https://github.com/cryptpad/cryptpad)) `AGPL-3.0` `Node.js/Docker`
 - [Digislides](https://ladigitale.dev/digislides/) - 快速轻松地创建多媒体演示文稿（文档为法语）。 ([演示](https://ladigitale.dev/digislides/), [源代码](https://codeberg.org/ladigitale/Digislides)) `AGPL-3.0` `Node.js/PHP`
-- [Eidos](https://github.com/mayneyao/eidos) - Eidos 是一个自托管的  应用。 `MIT` `Docker`
+- [Eidos](https://github.com/mayneyao/eidos) - 面向个人与智能体的单文件关系型电子表格。 `MIT` `Docker`
 - [Etherpad](https://etherpad.org/) - 高度可定制的在线编辑器，支持实时协作编辑。 ([演示](https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60), [源代码](https://github.com/ether/etherpad)) `Apache-2.0` `Node.js/Docker`
 - [Grist](https://getgrist.com/) - 新一代电子表格，具有关系型结构、基于公式的访问控制和可移植的自包含格式（Airtable 的替代品）。 ([演示](https://docs.getgrist.com), [源代码](https://github.com/gristlabs/grist-core)) `Apache-2.0` `Node.js/Python/Docker`
 - [ONLYOFFICE](https://helpcenter.onlyoffice.com/faq/server-opensource.aspx) - 办公套件，使您能够在一个地方管理文档、项目、团队和客户关系。 ([源代码](https://github.com/ONLYOFFICE/DocumentServer)) `AGPL-3.0` `Node.js/Docker`
-- [Pptist](https://github.com/pipipi-pikachu/PPTist) - Pptist 是一个自托管的  应用。 `MIT` `Docker`
-- [Slidev](https://github.com/slidevjs/slidev) - Slidev 是一个自托管的  应用。 `MIT` `Docker`
-- [Weekly Report](https://github.com/guaguaguaxia/weekly_report) - Weekly Report 是一个自托管的  应用。 `MIT` `Docker`
+- [Pptist](https://github.com/pipipi-pikachu/PPTist) - 在线演示文稿应用，复刻了 MS PowerPoint 的大部分常用功能。 `MIT` `Docker`
+- [Slidev](https://github.com/slidevjs/slidev) - 面向开发者的演示文稿制作工具。 `MIT` `Docker`
+- [Weekly Report](https://github.com/guaguaguaxia/weekly_report) - 简单描述工作内容即可生成完整周报。 `MIT` `Docker`
 
 
 ### 包管理
@@ -1057,13 +1058,13 @@ _相关: [预约与日程管理](#预约与日程管理)_
 - [egroupware](https://www.egroupware.org/) - 软件套件包括日历、通讯录、记事本、项目管理工具、客户关系管理工具（CRM）、知识管理工具、维基和内容管理系统（CMS）。 ([源代码](https://github.com/EGroupware/egroupware)) `GPL-2.0` `PHP`
 - [Group Office](https://www.group-office.com) - 企业级CRM和群件工具。与同事和客户在线共享项目、日历、文件和电子邮件。 ([源代码](https://github.com/Intermesh/groupoffice/)) `AGPL-3.0` `PHP`
 - [HymnoScribe](https://hymnoscribe.de) - 在线办公文档和表格协作工具。 ([源代码](https://github.com/Revisor01/HymnoScribe)) `Apache-2.0` `Docker`
-- [Oikos](https://github.com/ulsklyc/oikos) - Oikos 是一个自托管的  应用。 `MIT` `Docker`
+- [Oikos](https://github.com/ulsklyc/oikos) - 自托管的家庭规划中心，整合任务、日历、预算、餐食与健康管理。 `MIT` `Docker`
 - [Openmeetings](https://openmeetings.apache.org/index.html) - 使用 Red5 流媒体服务器的 API 功能实现视频会议、即时消息、白板、协作文档编辑及其他群组协作工具。 ([源代码](https://github.com/apache/openmeetings)) `Apache-2.0` `Java`
 - [Skyoffice](https://github.com/kevinshen56714/SkyOffice) - 在线办公文档和表格协作工具。 `MIT` `Docker`
 - [SOGo](https://www.sogo.nu/) - SOGo提供多种访问日历和消息数据的方式。支持CalDAV、CardDAV、GroupDAV，以及ActiveSync，包括原生Outlook兼容性和Web界面。 ([演示](https://demo.sogo.nu/SOGo/), [源代码](https://github.com/Alinto/sogo)) `LGPL-2.1` `Objective-C`
 - [Tine](https://www.tine-groupware.de/) - 用于公司和组织的数字协作软件。从强大的团队协作功能到巧妙的附加组件，Tine集成了一切，以使日常团队协作更加轻松。 ([源代码](https://github.com/tine-groupware/tine)) `AGPL-3.0` `Docker`
 - [Tracim](https://github.com/tracim/tracim) - 团队协作的协作平台：文件、讨论、笔记、日程等。 `AGPL-3.0/LGPL-3.0/MIT` `Python`
-- [Twake](https://github.com/linagora/Twake) - Twake 是一个自托管的  应用。 `MIT` `Docker`
+- [Twake](https://github.com/linagora/Twake) - 开源数字化工作场所平台。 `MIT` `Docker`
 - [Zimbra Collaboration](https://www.zimbra.com/) - 具有Web界面和许多集成的电子邮件、日历、协作服务器。 ([源代码](https://github.com/zimbra)) `GPL-2.0/CPAL-1.0` `Java`
 
 
@@ -1102,12 +1103,11 @@ _另见: [WeblogMatrix](https://www.weblogmatrix.org/)_
 - [Diagrams.net](https://app.diagrams.net/) - 又名 [Draw.io](https://app.diagrams.net/)。易用的图表 UI，内置丰富模板。 ([源代码](https://github.com/jgraph/drawio)) `Apache-2.0` `JavaScript/Docker`
 - [Digiwords](https://ladigitale.dev/digiwords/) - 用于创建词云的简单在线应用程序（文档以法语提供）。 ([源代码](https://codeberg.org/ladigitale/digiwords)) `AGPL-3.0` `Node.js/PHP`
 - [Excalidraw Cn](https://github.com/korbinzhao/excalidraw-cn) - 图表、流程图和白板绘制工具。 `MIT` `Docker`
-- [Excalidraw](https://excalidraw.com) - 开源虚拟白板工具，可用于绘制手绘风格图表、线框图和思维导图。支持端到端加密协作。 ([源代码](https://github.com/excalidraw/excalidraw)) `MIT` `TypeScript/Docker`
-- [Fossflow](https://github.com/stan-smith/FossFLOW) - Fossflow 是一个自托管的  应用。 `MIT` `Docker`
+- [Excalidraw](https://excalidraw.com) - 绘制手绘风格图表的虚拟白板。 ([源代码](https://github.com/excalidraw/excalidraw)) `MIT` `TypeScript/Docker`
 - [Kroki](https://kroki.io) - 基于文本描述生成图表的 API。 ([源代码](https://github.com/yuzutech/kroki)) `MIT` `Java`
 - [Mermaid](https://mermaid-js.github.io/mermaid-live-editor/) - 具有独特简洁语法的 JavaScript 绘图模块，可集成到 Grafana 等多种工具。 ([源代码](https://github.com/mermaid-js/mermaid-live-editor)) `MIT` `Node.js/Docker`
 - [penpot](https://penpot.app/) - 面向跨领域团队的基于 Web 的设计和原型制作平台。 ([源代码](https://github.com/penpot/penpot)) `MPL-2.0` `Docker`
-- [Plantuml Server](https://github.com/plantuml/plantuml-server) - Plantuml Server 是一个自托管的  应用。 `MIT` `Docker`
+- [Plantuml Server](https://github.com/plantuml/plantuml-server) - PlantUML 在线服务器。 `MIT` `Docker`
 - [Smart Excalidraw Next](https://github.com/liujuntao123/smart-excalidraw-next) - 图表、流程图和白板绘制工具。 `MIT` `Docker`
 - [Tldraw](https://github.com/tldraw/tldraw) - 图表、流程图和白板绘制工具。 `MIT` `Docker`
 
@@ -1120,13 +1120,13 @@ _另见: [WeblogMatrix](https://www.weblogmatrix.org/)_
 
 - [Canvas LMS](https://www.instructure.com/canvas/) - 革命性地改变教育方式的学习管理系统（LMS）。 ([源代码](https://github.com/instructure/canvas-lms)) `AGPL-3.0` `Ruby`
 - [Chamilo LMS](https://chamilo.org/) - 创建一个虚拟校园，用于提供在线或半在线培训。 ([源代码](https://github.com/chamilo/chamilo-lms)) `GPL-3.0` `PHP`
-- [Deeptutor](https://github.com/HKUDS/DeepTutor) - Deeptutor 是一个自托管的  应用。 `MIT` `Docker`
+- [Deeptutor](https://github.com/HKUDS/DeepTutor) - 开源个性化终身学习辅导平台。 `MIT` `Docker`
 - [Digiflashcards](https://ladigitale.dev/digiflashcards/) - 一个在线应用程序，用于创建抽认卡（文档为法语）。 ([源代码](https://codeberg.org/ladigitale/digiflashcards)) `AGPL-3.0` `Node.js/PHP`
 - [Digiquiz](https://ladigitale.dev/digiquiz/) - 一个在线应用程序，用于发布使用 H5P 创建的内容（文档为法语）。 ([源代码](https://codeberg.org/ladigitale/digiquiz)) `AGPL-3.0` `Node.js`
 - [Digiscreen](https://ladigitale.dev/digiscreen/) - 课堂交互式白板/墙纸，支持远程和面对面教学（法语文档）。 ([演示](https://ladigitale.dev/digiscreen/), [源代码](https://codeberg.org/ladigitale/digiscreen)) `AGPL-3.0` `Node.js/PHP`
 - [Digisteps](https://ladigitale.dev/digisteps/) - 一个简单的应用程序，用于创建在线教育路径（文档为法语）。 ([源代码](https://codeberg.org/ladigitale/digisteps)) `AGPL-3.0` `Node.js/PHP`
 - [Digitools](https://ladigitale.dev/digitools) - 一套简单的工具，用于支持远程或面对面课程的动画教学（法语文档）. ([演示](https://ladigitale.dev/digitools/), [源代码](https://codeberg.org/ladigitale/digitools)) `AGPL-3.0` `PHP`
-- [Edrys](https://github.com/edrys-org/edrys) - Edrys 是一个自托管的  应用。 `MIT` `Docker`
+- [Edrys](https://github.com/edrys-org/edrys) - 开放且模块化的远程教学平台。 `MIT` `Docker`
 - [edX](https://www.edx.org/) - 支撑 edX.org 网站的在线学习平台。 ([源代码](https://github.com/edx/)) `AGPL-3.0` `Python`
 - [Gibbon](https://gibbonedu.org/) - 灵活的学校管理平台，旨在让教师、学生、家长和管理者的生活更美好。 ([源代码](https://github.com/GibbonEdu/core)) `GPL-3.0` `PHP`
 - [Helium](https://www.heliumedu.com) - 学生课程规划工具，支持彩色编码的作业、成绩和笔记管理，带智能通知和多设备同步。 ([演示](https://app.heliumedu.com), [源代码](https://github.com/inertlabs/platform)) `MIT` `Python/Docker`
@@ -1155,7 +1155,7 @@ _另见: [awesome-openstreetmap](https://github.com/osmlab/awesome-openstreetmap
 - [Bicimon](https://github.com/knrdl/bicimon) - 自行车速度计作为渐进式Web应用。 ([演示](https://knrdl.github.io/bicimon/)) `MIT` `JavaScript`
 - [Dawarich](https://dawarich.app/) - 可视化您的位置历史，跟踪您的移动轨迹，并在完全隐私和控制下分析您的旅行模式（Google Timeline 或 Google 位置历史的替代方案）。 ([源代码](https://github.com/Freika/dawarich)) `AGPL-3.0` `Docker`
 - [Geo2tz](https://github.com/noandrea/geo2tz) - 通过地理坐标（纬度、经度）获取时区。 `MIT` `Go/Docker`
-- [GeoPulse](https://tess1o.github.io/geopulse/) - 网站统计和数据分析平台。 地图和地理位置服务平台。 ([源代码](https://github.com/tess1o/geopulse)) `GPL-3.0` `Docker`
+- [GeoPulse](https://tess1o.github.io/geopulse/) - 自托管位置时间线平台，支持自动行程识别与位置分析。 ([源代码](https://github.com/tess1o/geopulse)) `GPL-3.0` `Docker`
 - [Global Threat Map](https://github.com/unicodeveloper/globalthreatmap) - 地图和地理位置服务平台。 `GPL-3.0` `Docker`
 - [GraphHopper](https://graphhopper.com/) - 使用OpenStreetMap的快速路由库和服务器。 ([源代码](https://github.com/graphhopper/graphhopper)) `Apache-2.0` `Java`
 - [Mind Map](https://github.com/wanglin2/mind-map) - 地图和地理信息服务平台。 `MIT` `Docker`
@@ -1167,8 +1167,8 @@ _另见: [awesome-openstreetmap](https://github.com/osmlab/awesome-openstreetmap
 - [OpenTripPlanner](https://www.opentripplanner.org/) - 基于OpenStreetMap数据的多模式旅行规划软件，使用发布的GTFS格式数据来建议使用本地公共交通系统的路线。 ([源代码](https://github.com/opentripplanner/OpenTripPlanner)) `LGPL-3.0` `Java/JavaScript`
 - [OwnTracks Frontend](https://github.com/owntracks/frontend) - 地图和地理信息服务平台。 `MIT` `Docker`
 - [OwnTracks Recorder](https://github.com/owntracks/recorder) `⚠` - 存储并访问由[OwnTracks](https://owntracks.org/)位置跟踪应用发布的数据。 `GPL-2.0` `C/Lua/deb/Docker`
-- [Reitti](https://www.dedicatedcode.com/projects/reitti/) - 网站统计和数据分析平台。 地图和地理位置服务平台。 ([源代码](https://github.com/dedicatedcode/reitti)) `GPL-3.0` `Docker`
-- [Scratch Map](https://github.com/ad3m3r5/scratch-map) - 网站统计和数据分析平台。 地图和地理位置服务平台。 `MIT` `Docker`
+- [Reitti](https://www.dedicatedcode.com/projects/reitti/) - 个人位置轨迹追踪与分析应用，帮助你了解自己的移动规律。 ([源代码](https://github.com/dedicatedcode/reitti)) `GPL-3.0` `Docker`
+- [Scratch Map](https://github.com/ad3m3r5/scratch-map) - 开源的刮刮乐风格旅行足迹地图。 `MIT` `Docker`
 - [Seatable Plugin Map](https://github.com/seatable/seatable-plugin-map) - 地图和地理信息服务平台。 `MIT` `Docker`
 - [Swing Client](https://github.com/geoffrey45/swing-client) - 地图和地理信息服务平台。 `MIT` `Docker`
 - [TeslaMate](https://github.com/teslamate-org/teslamate) - 一款强大的特斯拉车辆数据记录器。 `MIT` `Elixir/Docker`
@@ -1199,11 +1199,11 @@ _相关: [档案和数字保存](#档案和数字保存)_
 - [Clonezilla](https://clonezilla.org/) - 分区和磁盘镜像/克隆程序。 ([源代码](https://clonezilla.org/downloads/src/)) `GPL-2.0` `Perl/Shell/Other`
 - [Dar](http://dar.linux.free.fr/) - Disk ARchive，功能丰富、健壮的归档和备份软件，类似 tar。 ([源代码](https://github.com/Edrusb/DAR)) `GPL-2.0` `C++`
 - [Databasus](https://databasus.com/) - 支持 PostgreSQL、MySQL、MariaDB 和 MongoDB 的备份工具，提供 Web UI、外部存储（本地、S3、FTP、Google Drive 等）、通知（webhook、Discord、Slack 等）及团队管理功能。 ([源代码](https://github.com/databasus/databasus)) `Apache-2.0` `Docker`
-- [Docker Volume Backup](https://offen.github.io/docker-volume-backup/) - 数据备份和恢复工具。 容器化部署和管理工具。 ([源代码](https://github.com/offen/docker-volume-backup)) `GPL-3.0` `Docker`
+- [Docker Volume Backup](https://offen.github.io/docker-volume-backup/) - 将 Docker 数据卷备份到本地或 S3、WebDAV、Azure Blob、Dropbox、Google Drive、SSH 等存储。 ([源代码](https://github.com/offen/docker-volume-backup)) `GPL-3.0` `Docker`
 - [Duplicacy](https://duplicacy.com) - 跨平台加密备份工具，支持多种云端存储后端。 ([源代码](https://github.com/gilbertchen/duplicacy)) `MIT` `Docker`
 - [Duplicati](https://www.duplicati.com) - 备份客户端，可将加密、增量、压缩的备份安全地存储到云存储服务和远程文件服务器。 ([源代码](https://github.com/duplicati/duplicati)) `LGPL-2.1` `C#`
 - [Duplicity](https://duplicity.gitlab.io/) - 使用 rsync 算法的加密高效带宽备份工具。 ([源代码](https://gitlab.com/duplicity/duplicity)) `GPL-2.0` `Python`
-- [Elysian](https://github.com/Aadityajoshi151/Elysian) - 数据备份和恢复工具。 书签收藏和链接管理工具。 电子书和阅读管理平台。 `MIT` `Docker`
+- [Elysian](https://github.com/Aadityajoshi151/Elysian) - 将浏览器书签定期备份到自托管服务器的工具。 `MIT` `Docker`
 - [Fog](https://www.fogproject.org/) - 克隆/镜像解决方案与救援套件。 ([源代码](https://github.com/FOGProject/fogproject)) `GPL-3.0` `PHP/Shell`
 - [Git-Sync](https://github.com/AkashRajpurohit/git-sync/wiki) - 数据备份和恢复工具。 ([源代码](https://github.com/AkashRajpurohit/git-sync)) `GPL-3.0` `Docker`
 - [Harborguard](https://github.com/HarborGuard/HarborGuard) - 数据备份和恢复管理工具。 `MIT` `Docker`
@@ -1213,13 +1213,13 @@ _相关: [档案和数字保存](#档案和数字保存)_
 - [Proxmox Backup Server](https://www.proxmox.com/en/proxmox-backup-server) - 企业级、客户端-服务器架构的备份解决方案，可备份虚拟机、容器和物理主机。 ([源代码](https://git.proxmox.com/?p=proxmox-backup.git;a=tree)) `GPL-3.0` `Rust`
 - [rclone](https://rclone.org/) - 命令行程序，用于在不同云存储提供商之间同步文件和目录。 ([源代码](https://github.com/rclone/rclone)) `MIT` `Go`
 - [Rdiff-backup](https://rdiff-backup.net/) - 反向增量备份工具，可通过网络或本地使用。 ([源代码](https://github.com/rdiff-backup/rdiff-backup)) `GPL-2.0` `Python`
-- [Repliqate](https://lminlone.github.io/repliqate/) - 数据备份和恢复工具。 容器化部署和管理工具。 ([源代码](https://github.com/lminlone/repliqate)) `Apache-2.0` `Docker`
+- [Repliqate](https://lminlone.github.io/repliqate/) - 模块化的 Docker 容器与数据卷备份方案。 ([源代码](https://github.com/lminlone/repliqate)) `Apache-2.0` `Docker`
 - [Restic](https://restic.net/) - 简单、快速、可验证、安全且高效的远程备份工具。 ([源代码](https://github.com/restic/restic)) `BSD-2-Clause` `Go`
 - [Rsnapshot](https://rsnapshot.org/) - 基于 rsync 的文件系统快照工具。 ([源代码](https://github.com/rsnapshot/rsnapshot)) `GPL-2.0` `Perl`
 - [Shield](https://github.com/shieldproject/shield) - 数据库系统备份与恢复的可插拔架构。 `MIT` `Go`
 - [Uncloud](https://uncloud.run) - 服务器备份和管理平台。 ([源代码](https://github.com/psviderski/uncloud)) `GPL-3.0` `Docker`
 - [UrBackup](https://www.urbackup.org/) - 面向 Windows、MacOS 和 Linux 的开源客户端/服务器网络备份。 ([源代码](https://github.com/uroni/urbackup_backend)) `AGPL-3.0` `C/C++`
-- [Velld](https://velld.vercel.app) - 数据备份和恢复工具。 数据库管理和查询工具。 ([源代码](https://github.com/dendianugerah/velld)) `GPL-3.0` `Docker`
+- [Velld](https://velld.vercel.app) - 数据库备份管理与自动化工具。 ([源代码](https://github.com/dendianugerah/velld)) `GPL-3.0` `Docker`
 - [Vykar](https://vykar.borgbase.com) - 数据备份和恢复工具。 ([源代码](https://github.com/borgbase/vykar)) `GPL-3.0` `Docker`
 
 
@@ -1231,83 +1231,82 @@ _相关: [档案和数字保存](#档案和数字保存)_
 
 _相关: [自动化](#自动化), [流媒体](#流媒体), [流媒体 - 音频流媒体](#流媒体---音频流媒体), [流媒体 - 多媒体流媒体](#流媒体---多媒体流媒体), [流媒体 - 视频流媒体](#流媒体---视频流媒体)_
 
-- [Autoredact](https://github.com/karant-dev/AutoRedact) - 🛡️ 客户端-side, 隐私-first 图片 redaction 工具. Automatically detects and blurs PII (Emails, IPs, 密钥) using local OCR. No 服务器, no 数据 leaks. `MIT` `TypeScript`
-- [Avataaars Generator](https://github.com/fangpenlin/avataaars-generator) - 简单 generator React app for avataaars。 `MIT` `TypeScript`
+- [Autoredact](https://github.com/karant-dev/AutoRedact) - 客户端本地 OCR 自动检测并模糊图片中敏感信息的隐私脱敏工具。 `MIT` `TypeScript`
+- [Avataaars Generator](https://github.com/fangpenlin/avataaars-generator) - 生成 Avataaars 头像的简易 React 应用。 `MIT` `TypeScript`
 - [Bazarr](https://www.bazarr.media) - 字幕自动下载和管理工具。 ([源代码](https://github.com/morpheus65535/bazarr)) `GPL-3.0` `Docker`
 - [Bgmi](https://github.com/BGmi/BGmi) - 自动追番工具，提供 CLI 和 Web UI 管理订阅的番剧（寻找维护者中）。 `MIT` `Python`
 - [ChannelTube](https://github.com/TheWicklowWolf/ChannelTube) `⚠` - 使用 yt-dlp 定期从 YouTube 频道下载视频或音频。 `AGPL-3.0` `Docker`
 - [Cobalt](https://cobalt.tools) - 快速便捷的在线媒体下载工具，支持多种平台。 ([源代码](https://github.com/imputnet/cobalt)) `GPL-3.0` `Docker`
-- [Composing.studio](https://github.com/ekzhang/composing.studio) - 协作 音乐 composition for everyone. `MIT` `TypeScript`
-- [Configarr](https://configarr.de/) - 同步 TRaSH 指南 + custom configs with Sonarr/Radarr。 ([源代码](https://github.com/raydak-labs/configarr)) `GPL-3.0` `TypeScript`
+- [Composing.studio](https://github.com/ekzhang/composing.studio) - 面向所有人的协作式音乐创作工具。 `MIT` `TypeScript`
+- [Configarr](https://configarr.de/) - 将 TRaSH Guides 与自定义配置同步到 Sonarr/Radarr 的工具。 ([源代码](https://github.com/raydak-labs/configarr)) `GPL-3.0` `TypeScript`
 - [Deleterr](https://github.com/rfsbraz/deleterr) - 自动化媒体清理工具，根据可配置的规则从 Plex、Sonarr 和 Radarr 中删除已看过和陈旧的内容。 `MIT` `Docker`
 - [Downtify](https://downtify.henriquesebastiao.com) `⚠` - 下载 Spotify 音乐并保留专辑封面和元数据。 ([源代码](https://github.com/henriquesebastiao/downtify)) `GPL-3.0` `Docker`
 - [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) - 将电子书自动转换为有声书的工具。 `GPL-3.0` `Docker`
 - [Elengrab](https://github.com/neosy/elengrab) - 快速跨平台视频和音频下载器与媒体查看器，提供灵活的格式与质量选项。支持 YouTube、Instagram、TikTok、Twitch 等 1000 多个网站。 ([演示](https://elengrab.n-hub.ru)) `AGPL-3.0` `Go/Docker`
-- [Fast Poster](https://github.com/psoho/fast-poster) - Fast Poster 是一个自托管的  应用。 `MIT` `Docker`
-- [Font Ttf](https://github.com/Fangyh09/font-ttf) - Font Ttf 是一个自托管的  应用。 `MIT` `Docker`
+- [Fast Poster](https://github.com/psoho/fast-poster) - 快速生成海报与电商图片的在线海报设计工具。 `MIT` `Docker`
+- [Font Ttf](https://github.com/Fangyh09/font-ttf) - 常用字体 TTF 文件的集合。 `MIT` `Docker`
 - [Houndarr](https://av1155.github.io/houndarr/) - 为 Radarr、Sonarr、Lidarr、Readarr 和 Whisparr 定期搜索积压内容。以小批量、限速的方式处理缺失和未达截断值的项目，并为每个项目设置冷却时间和每小时上限，避免压垮索引器。 ([源代码](https://github.com/av1155/houndarr)) `AGPL-3.0` `Python/Docker`
 - [Iptv M3u Maker](https://github.com/EvilCult/iptv-m3u-maker) - IPTV 国内+国外 电视台直播源m3u文件, 收集&汇总&本地源脚本。 `MIT` `HTML`
 - [Iptv Sources](https://github.com/HerbertHe/iptv-sources) - 自动更新 IPTV 源。 `MIT` `TypeScript/Docker`
-- [Iptv Speed Tester](https://github.com/evecus/IPTV-Speed-Tester) - Iptv Speed Tester 是一个自托管的  应用。 `MIT` `Docker`
-- [Iptv](https://github.com/rebeliptv/iptv) - Automatic M3U playlist and XML 指南 updater for IPTV clients with interactive web 界面. `MIT` `Go/Docker`
+- [Iptv Speed Tester](https://github.com/evecus/IPTV-Speed-Tester) - 自动聚合、测速、过滤 IPTV 源并输出 M3U8/TXT 播放列表的工具。 `MIT` `Docker`
+- [Iptv](https://github.com/rebeliptv/iptv) - 为 IPTV 客户端自动更新 M3U 播放列表与 XML 节目单的 Web 工具。 `MIT` `Go/Docker`
 - [Iptvnator](https://github.com/4gray/iptvnator) - 跨平台 IPTV 播放器，支持 m3u/m3u8 播放列表、收藏夹、节目指南和回看功能。 `MIT` `TypeScript`
 - [Jackett](https://github.com/Jackett/Jackett) - 为多个 BitTorrent 追踪站提供统一 API 查询接口。 `GPL-3.0` `Docker`
 - [Kaloscope](https://kaloscope.org) - 工作流驱动的本地媒体管理器，支持番剧、漫画、小说、电影等多种媒体类型的自动化管理。 ([源代码](https://github.com/kaloscope/kaloscope)) `GPL-3.0` `Python/Docker`
-- [Katelyatv](https://github.com/katelya77/KatelyaTV) - 一个基于MoonTV(LunaTV)二次开发的项目。新项目：https://GitHub.com/Decohererk/DecoTV。 `MIT` `TypeScript`
+- [Katelyatv](https://github.com/katelya77/KatelyaTV) - 基于 MoonTV（LunaTV）二次开发的影视聚合播放平台。 `MIT` `TypeScript`
 - [Kometa](https://kometa.wiki) - Plex 媒体库的元数据管理和自定义工具。 ([源代码](https://github.com/Kometa-Team/Kometa)) `GPL-3.0` `Docker`
 - [Kvideo](https://github.com/KuekHaoYang/KVideo) - 一个基于 Next.js 16 构建的现代化视频聚合播放平台。采用独特的 "Liquid Glass" 设计语言，提供流畅的视觉体验和强大的视频搜索功能。 `MIT` `TypeScript`
 - [Libretv](https://github.com/bestZwei/LibreTV) - 不要fork此仓库，去fork上游：。 `MIT` `JavaScript`
-- [Libva](https://github.com/intel/libva) - Libva is an implementation for VA-API (视频 Acceleration API)。 `MIT` `C`
+- [Libva](https://github.com/intel/libva) - VA-API 视频硬件加速接口的实现库。 `MIT` `C`
 - [Lidarr](https://lidarr.audio/) - 面向 Usenet 和 BitTorrent 用户的音乐收藏管理器。 ([源代码](https://github.com/Lidarr/Lidarr)) `GPL-3.0` `C#/Docker`
 - [LidaTube](https://github.com/TheWicklowWolf/LidaTube) `⚠` - 通过 yt-dlp 查找和获取缺失的 Lidarr 专辑。 `GPL-3.0` `Docker`
 - [Lidify](https://github.com/TheWicklowWolf/Lidify) `⚠` - 一款基于选定的 Lidarr 艺术家提供推荐的音乐发现工具，使用 Spotify 或 LastFM。 `MIT` `Docker`
-- [Managarr](https://github.com/Dark-Alex-17/managarr) - Managarr 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Media Manager](https://github.com/laravel-admin-extensions/media-manager) - Media Manager 是一个自托管的  应用。 `MIT` `Docker`
-- [Mediatracker](https://github.com/bonukai/MediaTracker) - Mediatracker 是一个自托管的  应用。 `MIT` `Docker`
+- [Managarr](https://github.com/Dark-Alex-17/managarr) - 使用 Rust 编写、管理 *arr 服务器的 TUI 与 CLI 工具。 `GPL-3.0` `Docker`
+- [Media Manager](https://github.com/laravel-admin-extensions/media-manager) - 用于管理本地文件的 Web 界面。 `MIT` `Docker`
+- [Mediatracker](https://github.com/bonukai/MediaTracker) - 自托管的电影、剧集、游戏、书籍与有声书媒体记录工具。 `MIT` `Docker`
 - [Medusa](https://github.com/pymedusa/Medusa) - 自动化的视频库管理器，专为电视剧集设计。它会监控你喜欢的剧集的新剧集发布，并在发布时自动处理相关任务。 ([客户端](https://github.com/medusajs/nextjs-starter-medusa)) `GPL-3.0` `Python`
 - [MeTube](https://github.com/alexta69/metube) - 用于 youtube-dl 的 Web 图形用户界面，支持播放列表。允许从数十个网站下载视频。 `AGPL-3.0` `Python/Node.js/Docker`
-- [Migu Video](https://github.com/develop202/migu_video) - Migu Video 是一个自托管的  应用。 `MIT` `Docker`
+- [Migu Video](https://github.com/develop202/migu_video) - 咪咕视频源采集与播放地址提取工具。 `MIT` `Docker`
 - [MKVPriority](https://github.com/kennethsible/mkvpriority) - 使用可配置的优先级评分选择首选音频和字幕轨道，并设置相应的默认和强制标志。 `MIT` `Python/Docker`
-- [Moontvplus](https://github.com/mtvpls/MoonTVPlus) - Moontvplus 是一个自托管的  应用。 `MIT` `Docker`
+- [Moontvplus](https://github.com/mtvpls/MoonTVPlus) - 基于 MoonTV 二次开发的影视聚合播放器，新增外部播放器支持等功能。 `MIT` `Docker`
 - [Movary](https://github.com/leepeuker/movary) `⚠` - 用于追踪和评分已观看电影的 Web 应用。 ([演示](https://github.com/leepeuker/movary?tab=readme-ov-file#demo)) `MIT` `Docker/PHP`
 - [MyTube](https://github.com/franklioxygen/MyTube) `⚠` - 支持 yt-dlp 的视频下载器和播放器，带有频道订阅、云端上传支持和本地媒体库管理功能。 ([演示](https://mytube-demo.vercel.app)) `MIT` `Node.js/Docker`
-- [Nas Tools](https://github.com/jxxghp/nas-tools) - Nas Tools 是一个自托管的  应用。 `MIT` `Docker`
 - [nefarious](https://lardbit.github.io/nefarious/) - 自动下载电影和电视剧。 ([源代码](https://github.com/lardbit/nefarious)) `GPL-3.0` `Python`
 - [Ombi](https://ombi.io/) - 适用于 Plex/Emby 的内容请求系统，可连接 SickRage、CouchPotato、Sonarr，功能不断增长。 ([演示](https://app.ombi.io/), [源代码](https://github.com/Ombi-app/Ombi)) `GPL-2.0` `C#/deb`
-- [Onelist](https://github.com/msterzhang/onelist) - Onelist 是一个自托管的  应用。 `MIT` `Docker`
+- [Onelist](https://github.com/msterzhang/onelist) - 类似 Emby 的媒体库程序，聚合 Alist 挂载的网盘并刮削影视信息。 `MIT` `Docker`
 - [Pinchflat](https://github.com/kieraneglin/pinchflat) `⚠` - 使用 yt-dlp 构建的 YouTube 内容下载工具。 `AGPL-3.0` `Docker`
 - [PodFetch](https://samtv12345.github.io/PodFetch) - 简洁高效的播客下载器。 ([源代码](https://github.com/SamTV12345/PodFetch)) `Apache-2.0` `Docker/Rust`
-- [Posterizarr](https://github.com/fscorrupt/posterizarr) - Posterizarr 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Posterizarr](https://github.com/fscorrupt/posterizarr) - 为 Plex、Jellyfin、Emby 自动生成海报与动态覆盖图的工具。 `GPL-3.0` `Docker`
 - [Prowlarr](https://prowlarr.com) - 索引器管理工具，为 Starr 应用提供统一的索引器管理。 ([源代码](https://github.com/Prowlarr/Prowlarr)) `GPL-3.0` `Docker`
 - [Radarr](https://radarr.video/) - 通过 Usenet 和 BitTorrent 自动下载电影（Sonarr 的分支）。 ([源代码](https://github.com/Radarr/Radarr)) `GPL-3.0` `C#/Docker`
 - [Ratelog](https://ratelog.org) - 电影追踪与评分应用（Letterboxd 的替代品）。 ([源代码](https://github.com/golmenero/ratelog)) `AGPL-3.0` `Docker`
-- [Rawtherapee](https://github.com/Beep6581/RawTherapee) - Rawtherapee 是一个自托管的  应用。 `MIT` `Docker`
+- [Rawtherapee](https://github.com/Beep6581/RawTherapee) - 强大的跨平台 RAW 照片处理软件。 `MIT` `Docker`
 - [Reaparr](https://www.reaparr.rocks/) `⚠` - 跨平台 Plex 媒体下载器，可将其他 Plex 服务器的媒体无缝添加到你的服务器中。 ([源代码](https://github.com/Reaparr/Reaparr)) `GPL-3.0` `Docker`
-- [Recyclarr](https://recyclarr.dev) - Recyclarr 是一个自托管的  应用。 ([源代码](https://github.com/recyclarr/recyclarr)) `GPL-3.0` `Docker`
-- [Reubah](https://github.com/dendianugerah/reubah) - Reubah 是一个自托管的  应用。 `MIT` `Docker`
+- [Recyclarr](https://recyclarr.dev) - 自动将 TRaSH 指南同步到 Sonarr 与 Radarr 实例的工具。 ([源代码](https://github.com/recyclarr/recyclarr)) `GPL-3.0` `Docker`
+- [Reubah](https://github.com/dendianugerah/reubah) - 简洁的在线图片处理与文档转换工具。 `MIT` `Docker`
 - [Seerr](https://github.com/seerr-team/seerr) - 管理你的媒体库请求，支持 Plex、Jellyfin 和 Emby 媒体服务器（Overseerr 的分支）。 `MIT` `Docker/Node.js`
-- [Sharex](https://github.com/ShareX/ShareX) - Sharex 是一个自托管的  应用。 `MIT` `Docker`
-- [Signal](https://github.com/ryohey/signal) - Signal 是一个自托管的  应用。 `MIT` `Docker`
+- [Sharex](https://github.com/ShareX/ShareX) - 免费开源截图与录屏工具，一键捕获屏幕任意区域。 `MIT` `Docker`
+- [Signal](https://github.com/ryohey/signal) - 在线 MIDI 音乐编辑器。 `MIT` `Docker`
 - [Sonarr](https://sonarr.tv/) - 自动化的电视剧下载和管理工具，适用于Usenet和BitTorrent。它能够获取、排序和重命名新的剧集，并在更高质量的格式可用时自动提升已下载文件的质量。 ([源代码](https://github.com/Sonarr/Sonarr)) `GPL-3.0` `C#/Docker`
-- [SonaShow](https://github.com/TheWicklowWolf/SonaShow) - SonaShow 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [SonaShow](https://github.com/TheWicklowWolf/SonaShow) - 基于已选 Sonarr 剧集并通过 TMDB 提供推荐的剧集发现工具。 `GPL-3.0` `Docker`
 - [Tautulli](https://tautulli.com) - Plex 媒体服务器的监控和统计分析工具。 ([源代码](https://github.com/Tautulli/Tautulli)) `GPL-3.0` `Docker`
-- [Tdarr](https://github.com/HaveAGitGat/Tdarr) - Tdarr 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Tracktor](https://tracktor.bytedge.in) - Tracktor 是一个自托管的  应用。 ([源代码](https://github.com/javedh-dev/tracktor)) `GPL-3.0` `Docker`
+- [Tdarr](https://github.com/HaveAGitGat/Tdarr) - 基于 FFmpeg/HandBrake 的分布式转码自动化工具，附带音视频库统计与健康检查。 `GPL-3.0` `Docker`
+- [Tracktor](https://tracktor.bytedge.in) - 车辆追踪管理系统。 ([源代码](https://github.com/javedh-dev/tracktor)) `GPL-3.0` `Docker`
 - [TrackWatch](https://trackwatch.emlopezr.com) `⚠` - Spotify 自动音乐发行追踪器，支持邮件通知、唱片集生成和无效曲目清理（Release Radar 替代品）。 ([源代码](https://github.com/emlopezr/trackwatch)) `MIT` `Docker`
 - [tubesync](https://github.com/meeb/tubesync) `⚠` - 将YouTube频道和播放列表同步到本地托管的媒体服务器。 `AGPL-3.0` `Docker/Python`
-- [Vertd](https://github.com/VERT-sh/vertd) - Vertd 是一个自托管的  应用。 `MIT` `Docker`
-- [Videotogether](https://github.com/VideoTogether/VideoTogether) - Videotogether 是一个自托管的  应用。 `MIT` `Docker`
-- [Vtracer](https://github.com/visioncortex/vtracer) - Vtracer 是一个自托管的  应用。 `MIT` `Docker`
+- [Vertd](https://github.com/VERT-sh/vertd) - 自托管的在线视频格式转换服务。 `MIT` `Docker`
+- [Videotogether](https://github.com/VideoTogether/VideoTogether) - 在所有视频平台上同步播放进度的浏览器扩展。 `MIT` `Docker`
+- [Vtracer](https://github.com/visioncortex/vtracer) - 将位图转换为矢量图形的工具。 `MIT` `Docker`
 - [Watcharr](https://github.com/sbondCo/Watcharr) - 添加并跟踪你正在观看的所有剧集和电影。支持用户认证，拥有现代简洁的界面，并且设置非常简单。 `MIT` `Docker`
-- [Webp Server Go](https://github.com/webp-sh/webp_server_go) - Webp Server Go 是一个自托管的  应用。 `MIT` `Docker`
-- [Webp2jpg Online](https://github.com/renzhezhilu/webp2jpg-online) - Webp2jpg Online 是一个自托管的  应用。 `MIT` `Docker`
+- [Webp Server Go](https://github.com/webp-sh/webp_server_go) - Go 版 WebP Server，可实时将 JPG/PNG/BMP/SVG 压缩并转换为 WebP/AVIF 格式。 `MIT` `Docker`
+- [Webp2jpg Online](https://github.com/renzhezhilu/webp2jpg-online) - 浏览器端在线图片格式转换器，无需上传文件。 `MIT` `Docker`
 - [Wizarr](https://wizarr.dev) - 自托管的媒体服务器用户邀请和管理系统，专为 Jellyfin、Plex 和 Emby 设计。 ([源代码](https://github.com/wizarrrr/wizarr)) `MIT` `Python/Docker`
 - [Yamtrack](https://github.com/FuzzyGrim/Yamtrack) `⚠` - 媒体追踪器，可用于电影、电视剧、动漫、漫画、电子游戏和书籍。 ([演示](https://github.com/FuzzyGrim/Yamtrack?tab=readme-ov-file#demo)) `AGPL-3.0` `Docker/Python`
 - [ydl_api_ng](https://github.com/Totonyus/ydl_api_ng) - 简单的youtube-dl REST API，用于在远程服务器上启动下载。 `GPL-3.0` `Python`
 - [Youtarr](https://github.com/DialmasterOrg/Youtarr) `⚠` - 通过 yt-dlp 按计划从 YouTube 频道下载视频，带有 Web UI 供浏览和选择性下载，支持 Plex 集成和 Jellyfin/Kodi/Emby 的 NFO 元数据生成。 `ISC` `Docker`
 - [youtube-dl-nas](https://hyeonsangjeon.github.io/youtube-dl-nas/) `⚠` - 带身份验证的 yt-dlp 下载队列，支持视频、音频和字幕，具备历史记录、移动端分享和 NAS 文件管理（youtube-dl-server 的分支）。 ([源代码](https://github.com/hyeonsangjeon/youtube-dl-nas)) `MIT` `Python/Docker`
 - [YoutubeDL-Server](https://github.com/nbr23/youtube-dl-server) - Youtube-DL 的 Web 和 REST 接口，用于将视频下载到服务器上。 `MIT` `Python/Docker`
-- [YTPTube](https://github.com/arabcoders/ytptube) - YTPTube 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [YTPTube](https://github.com/arabcoders/ytptube) - 基于 yt-dlp 的媒体下载、自动化与媒体库管理工具。 `GPL-3.0` `Docker`
 
 
 ### 客户关系管理（CRM）
@@ -1350,37 +1349,37 @@ _相关: [通信 - 电子邮件 - 邮件列表和通讯](#通信---电子邮件-
 [操作系统级](https://en.wikipedia.org/wiki/OS-level_virtualization)虚拟化。
 
 - [AnyAppStart](https://github.com/aceberg/AnyAppStart) - 容器化部署和管理工具。 `Apache-2.0` `Docker`
-- [Atheos Docker](https://github.com/Atheos/Atheos-Docker) - 基于 Web 云 IDE and code editor with minimal footprint and requirements. `MIT` `Docker`
+- [Atheos Docker](https://github.com/Atheos/Atheos-Docker) - 轻量的浏览器端云 IDE 与代码编辑器。 `MIT` `Docker`
 - [Container Hub](https://github.com/eznix86/docker-registry-ui) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 `GPL-3.0` `Docker`
 - [Containers](https://github.com/bitnami/containers) - Bitnami 容器镜像。 `MIT` `Shell/Docker`
 - [Cup](https://cup.sergi0g.dev) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/sergi0g/cup)) `GPL-3.0` `Docker`
-- [Davical Docker](https://github.com/fintechstudios/davical-docker) - Standalone DAViCal Docker 图片 (based on official PHP 图片)。 `MIT` `PHP/Docker`
+- [Davical Docker](https://github.com/fintechstudios/davical-docker) - 独立的 DAViCal Docker 镜像，支持 CalDAV 与 iCal。 `MIT` `PHP/Docker`
 - [Dockcheck](https://github.com/mag37/dockcheck) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 `GPL-3.0` `Docker`
-- [Docker 1panel](https://github.com/okxlin/docker-1panel) - Docker 1panel 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Chromium](https://github.com/linuxserver/docker-chromium) - Docker Chromium 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Code Server](https://github.com/linuxserver/docker-code-server) - Docker Code Server 是一个自托管的  应用。 `MIT` `Docker`
+- [Docker 1panel](https://github.com/okxlin/docker-1panel) - 以 Docker 方式运行的 1Panel 运维面板。 `MIT` `Docker`
+- [Docker Chromium](https://github.com/linuxserver/docker-chromium) - 在 Debian 容器中运行可通过 Web 访问的 Chromium。 `MIT` `Docker`
+- [Docker Code Server](https://github.com/linuxserver/docker-code-server) - LinuxServer 维护的 code-server 容器镜像，在浏览器中使用 VS Code。 `MIT` `Docker`
 - [Docker Compose](https://docs.docker.com/compose/) - 定义和运行多容器 Docker 应用。 ([源代码](https://github.com/docker/compose)) `Apache-2.0` `Go`
-- [Docker Filezilla](https://github.com/jlesage/docker-filezilla) - Docker Filezilla 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Flare](https://github.com/soulteary/docker-flare) - Docker Flare 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Flarum](https://github.com/mondediefr/docker-flarum) - Docker Flarum 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Handbrake](https://github.com/jlesage/docker-handbrake) - Docker Handbrake 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Hexo](https://github.com/spurin/docker-hexo) - Docker Hexo 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Image Pusher](https://github.com/tech-shrimp/docker_image_pusher) - Docker Image Pusher 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Jitsi Meet](https://github.com/jitsi/docker-jitsi-meet) - Docker Jitsi Meet 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Kspeeder](https://github.com/linkease/docker_kspeeder) - Docker Kspeeder 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Mkvtoolnix](https://github.com/jlesage/docker-mkvtoolnix) - Docker Mkvtoolnix 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Modem](https://github.com/apocas/docker-modem) - Docker Modem 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Port Viewer](https://github.com/hollowpnt92/docker-port-viewer) - Docker Port Viewer 是一个自托管的  应用。 `MIT` `Docker`
+- [Docker Filezilla](https://github.com/jlesage/docker-filezilla) - FileZilla 的 Docker 容器。 `MIT` `Docker`
+- [Docker Flare](https://github.com/soulteary/docker-flare) - 轻量高性能的自托管导航页，资源占用极低。 `MIT` `Docker`
+- [Docker Flarum](https://github.com/mondediefr/docker-flarum) - Flarum 论坛的 Docker 镜像。 `MIT` `Docker`
+- [Docker Handbrake](https://github.com/jlesage/docker-handbrake) - 封装 HandBrake 视频转码工具的 Docker 镜像。 `MIT` `Docker`
+- [Docker Hexo](https://github.com/spurin/docker-hexo) - 带 Hexo Admin 管理界面的 Hexo 博客 Docker 容器。 `MIT` `Docker`
+- [Docker Image Pusher](https://github.com/tech-shrimp/docker_image_pusher) - 使用 GitHub Action 将国外 Docker 镜像转存到阿里云私有仓库，供国内服务器使用。 `MIT` `Docker`
+- [Docker Jitsi Meet](https://github.com/jitsi/docker-jitsi-meet) - 在 Docker 中部署 Jitsi Meet 视频会议。 `MIT` `Docker`
+- [Docker Kspeeder](https://github.com/linkease/docker_kspeeder) - Docker 镜像加速工具，支持多镜像并发下载、动态负载均衡与断点续传。 `MIT` `Docker`
+- [Docker Mkvtoolnix](https://github.com/jlesage/docker-mkvtoolnix) - MKVToolNix 的 Docker 容器。 `MIT` `Docker`
+- [Docker Modem](https://github.com/apocas/docker-modem) - Docker Remote API 的网络协议驱动。 `MIT` `Docker`
+- [Docker Port Viewer](https://github.com/hollowpnt92/docker-port-viewer) - 查看和访问 Docker 容器端口的现代 Web 应用。 `MIT` `Docker`
 - [Docker Registry Browser](https://github.com/klausmeyer/docker-registry-browser) - 容器化部署和管理工具。 `GPL-3.0` `Docker`
-- [Docker Rss](https://github.com/thebigbone/docker-rss) - Docker Rss 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Superset](https://github.com/amancevice/docker-superset) - Docker Superset 是一个自托管的  应用。 `MIT` `Docker`
+- [Docker Rss](https://github.com/thebigbone/docker-rss) - 提供 Docker 镜像更新提示的 RSS 订阅源。 `MIT` `Docker`
+- [Docker Superset](https://github.com/amancevice/docker-superset) - Airbnb Superset 的 Docker 镜像。 `MIT` `Docker`
 - [Docker Swarm](https://docs.docker.com/engine/swarm/) - 管理 Docker 引擎集群。 ([源代码](https://github.com/moby/swarmkit)) `Apache-2.0` `Go`
-- [Docker Switchboard](https://github.com/cfstcyr/docker-switchboard) - Docker Switchboard 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Updater](https://github.com/liquidguru/docker-updater) - Docker Updater 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker Wechat](https://github.com/RICwang/docker-wechat) - Docker Wechat 是一个自托管的  应用。 `MIT` `Docker`
-- [Docker.ui](https://github.com/gohutool/docker.ui) - Docker.ui 是一个自托管的  应用。 `MIT` `Docker`
+- [Docker Switchboard](https://github.com/cfstcyr/docker-switchboard) - 通过简洁 Web 界面启动、停止与监控 Docker 容器的轻量应用。 `MIT` `Docker`
+- [Docker Updater](https://github.com/liquidguru/docker-updater) - 手动确认更新的自托管 Docker 容器更新管理器。 `MIT` `Docker`
+- [Docker Wechat](https://github.com/RICwang/docker-wechat) - 在 Docker 中运行微信，可通过 Web 或 VNC 访问。 `MIT` `Docker`
+- [Docker.ui](https://github.com/gohutool/docker.ui) - 可视化管理和维护 Docker 容器与 Swarm 集群的工具。 `MIT` `Docker`
 - [Docker](https://www.docker.com/) - 为开发者和系统管理员构建、发布和运行分布式应用的平台。 ([源代码](https://www.docker.com/community/open-source/)) `Apache-2.0` `Go`
-- [Dockerfile](https://github.com/typecho/Dockerfile) - Dockerfile 是一个自托管的  应用。 `MIT` `Docker`
+- [Dockerfile](https://github.com/typecho/Dockerfile) - Typecho 博客系统的 Docker 镜像打包。 `MIT` `Docker`
 - [Dockerizalo](https://github.com/undernightcore/dockerizalo) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 `GPL-3.0` `Docker`
 - [Dockhand](https://dockhand.pro) - 容器化部署和管理工具。 ([源代码](https://github.com/Finsys/dockhand)) `GPL-3.0` `Docker`
 - [Docking Station](https://github.com/LooLzzz/docking-station) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 `GPL-3.0` `Docker`
@@ -1390,33 +1389,33 @@ _相关: [通信 - 电子邮件 - 邮件列表和通讯](#通信---电子邮件-
 - [Doku](https://github.com/amerkurev/doku) - 容器化部署和管理工具。 `Apache-2.0` `Docker`
 - [DweebUI](https://www.dweebui.com/) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/lllllllillllllillll/DweebUI)) `MIT` `Docker`
 - [ImgCompress](https://imgcompress.karimzouine.com) - 完全运行于 Docker 的图像处理工具，支持压缩、格式转换、调整尺寸、批量处理，以及使用本地 AI 去除背景。 ([源代码](https://github.com/karimz1/imgcompress)) `GPL-3.0` `Docker`
-- [Lazydocker](https://github.com/jesseduffield/lazydocker) - The lazier way to 管理 everything Docker。 `MIT` `Go`
-- [LoggiFly](https://clemcer.github.io/LoggiFly/) - 服务器和服务的监控与告警平台。 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/clemcer/LoggiFly)) `GPL-3.0` `Docker`
+- [Lazydocker](https://github.com/jesseduffield/lazydocker) - 在终端中管理 Docker 容器与镜像的图形化工具。 `MIT` `Go`
+- [LoggiFly](https://clemcer.github.io/LoggiFly/) - 监控 Docker 容器日志并发送告警的工具。 ([源代码](https://github.com/clemcer/LoggiFly)) `GPL-3.0` `Docker`
 - [LXC](https://linuxcontainers.org/lxc/) - Linux 内核容器特性的用户空间接口。 ([源代码](https://github.com/lxc/lxc)) `GPL-2.0` `C`
 - [LXD](https://linuxcontainers.org/lxd/) - 容器“管理器”，为 LXC 提供更好的用户体验。 ([源代码](https://github.com/canonical/lxd)) `Apache-2.0` `Go`
 - [Neko](https://neko.m1k1o.net) - 在 Docker 中运行并使用 WebRTC 的虚拟浏览器。 ([源代码](https://github.com/m1k1o/neko)) `Apache-2.0` `Docker/Go`
 - [OpenVZ](https://github.com/OpenVZ) - Linux 的基于容器的虚拟化。 ([源代码](https://src.openvz.org/projects/OVZ)) `GPL-2.0` `C`
 - [Oxker](https://github.com/mrjackwills/oxker) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 `GPL-3.0` `Docker`
 - [PatchPanda](https://github.com/dkorecko/PatchPanda) - 容器化部署和管理工具。 `GPL-3.0` `Docker`
-- [Pms Docker](https://github.com/plexinc/pms-docker) - Pms Docker 是一个自托管的  应用。 `MIT` `Docker`
+- [Pms Docker](https://github.com/plexinc/pms-docker) - Plex Media Server 的 Docker 镜像仓库。 `MIT` `Docker`
 - [Podman](https://podman.io) - 无守护进程的容器引擎，支持以 root 或 rootless 模式运行。可直接 `alias docker=podman`。 ([源代码](https://github.com/containers/podman)) `Apache-2.0` `Go`
 - [Portainer Community Edition](https://www.portainer.io/) - 简单易用的 Docker 管理界面。 ([源代码](https://github.com/portainer/portainer)) `Zlib` `Go`
 - [Portall](https://github.com/need4swede/Portall) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 `MIT` `Docker`
-- [ProxCenter](https://www.proxcenter.io) - ProxCenter 是一个自托管的  应用。 ([源代码](https://github.com/adminsyspro/proxcenter-ui)) `GPL-3.0` `Docker`
-- [Quant Ux Docker](https://github.com/bmcgonag/quant-ux-docker) - Quant Ux Docker 是一个自托管的  应用。 `MIT` `Docker`
-- [Rclonebrowser Docker](https://github.com/romancin/rclonebrowser-docker) - Rclonebrowser Docker 是一个自托管的  应用。 `MIT` `Docker`
-- [Rocker Versioned2](https://github.com/rocker-org/rocker-versioned2) - Rocker Versioned2 是一个自托管的  应用。 `MIT` `Docker`
+- [ProxCenter](https://www.proxcenter.io) - Proxmox 环境下的 VMware vCenter 替代品，提供现代 Web 管理界面。 ([源代码](https://github.com/adminsyspro/proxcenter-ui)) `GPL-3.0` `Docker`
+- [Quant Ux Docker](https://github.com/bmcgonag/quant-ux-docker) - Docker 化封装的 Quant-UX 原型设计工具。 `MIT` `Docker`
+- [Rclonebrowser Docker](https://github.com/romancin/rclonebrowser-docker) - 在 Docker 中运行图形界面版 RClone Browser 的镜像。 `MIT` `Docker`
+- [Rocker Versioned2](https://github.com/rocker-org/rocker-versioned2) - 在 Docker 中运行当前及历史版本 R 的镜像。 `MIT` `Docker`
 - [Sablier](https://sablierapp.dev/) - 按需启动和停止 Docker 容器的反向代理。 ([源代码](https://github.com/sablierapp/sablier)) `GPL-3.0` `Docker`
-- [Servedash](https://github.com/DestinyJazz/servedash) - Servedash 是一个自托管的  应用。 `MIT` `Docker`
+- [Servedash](https://github.com/DestinyJazz/servedash) - 简洁的 Docker 仪表板，自动发现容器并展示 CPU/内存使用情况。 `MIT` `Docker`
 - [systemd-nspawn](https://www.freedesktop.org/software/systemd/man/systemd-nspawn.html) - 轻量级、类似 chroot 的环境，可直接在 systemd 下运行操作系统或命令。 ([源代码](https://github.com/systemd/systemd)) `GPL-2.0` `C`
-- [Taiga Docker](https://github.com/taigaio/taiga-docker) - Taiga Docker 是一个自托管的  应用。 `MIT` `Docker`
+- [Taiga Docker](https://github.com/taigaio/taiga-docker) - Taiga 项目管理平台的 Docker 部署配置。 `MIT` `Docker`
 - [Teleport](https://goteleport.com/) - 用于 SSH、Kubernetes、Web 应用和数据库的证书颁发机构和访问平面。 ([源代码](https://github.com/gravitational/teleport)) `Apache-2.0` `Go/Docker/K8S`
-- [Tini](https://github.com/krallin/tini) - Tini 是一个自托管的  应用。 `MIT` `Docker`
-- [Traccar Docker](https://github.com/traccar/traccar-docker) - Traccar Docker 是一个自托管的  应用。 `MIT` `Docker`
-- [Tugtainer](https://github.com/Quenary/tugtainer) - 数据备份和恢复工具。 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 `GPL-3.0` `Docker`
-- [Vcompose](https://github.com/zbrave/vcompose) - Vcompose 是一个自托管的  应用。 `MIT` `Docker`
+- [Tini](https://github.com/krallin/tini) - 面向容器的最小合法 init 进程。 `MIT` `Docker`
+- [Traccar Docker](https://github.com/traccar/traccar-docker) - Traccar 的 Docker 镜像。 `MIT` `Docker`
+- [Tugtainer](https://github.com/Quenary/tugtainer) - 带 Web 界面的 Docker 容器自动更新工具。 `GPL-3.0` `Docker`
+- [Vcompose](https://github.com/zbrave/vcompose) - 在浏览器中拖拽构建 Docker Compose 文件的可视化编辑器。 `MIT` `Docker`
 - [Vnstat Docker](https://github.com/vergoh/vnstat-docker) - 网络流量监控工具。 `MIT` `Docker`
-- [Webtop](https://github.com/linuxserver/docker-webtop) - Webtop 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Webtop](https://github.com/linuxserver/docker-webtop) - 在浏览器中运行带桌面环境的 Linux 容器镜像。 `GPL-3.0` `Docker`
 - [Yacht](https://github.com/SelfhostedPro/Yacht) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 `MIT` `Docker`
 
 
@@ -1505,10 +1504,10 @@ _相关: [财务与预算管理](#财务与预算管理), [企业资源规划（
 
 _另见: [awesome-sysadmin/IT资产管理](https://github.com/awesome-foss/awesome-sysadmin#it-asset-management)_
 
-- [Bar Keep](https://github.com/nckslvrmn/bar_keep) - A 简单 inventory 管理器 for your home bar。 `MIT` `HTML/Docker`
+- [Bar Keep](https://github.com/nckslvrmn/bar_keep) - 家庭吧台简易库存管理器。 `MIT` `HTML/Docker`
 - [Cannery](https://cannery.app) - 枪支和弹药追踪应用。 ([源代码](https://gitlab.com/shibaobun/cannery)) `AGPL-3.0` `Docker`
 - [CellarBoss](https://cellarboss.org) - 葡萄酒库存管理系统。 ([源代码](https://github.com/CellarBoss/cellarboss)) `GPL-3.0` `Docker/Node.js`
-- [Greaterwms](https://github.com/GreaterWMS/GreaterWMS) - Greaterwms 是一个自托管的  应用。 `MIT` `Docker`
+- [Greaterwms](https://github.com/GreaterWMS/GreaterWMS) - 开源仓储与供应链库存管理系统。 `MIT` `Docker`
 - [HomeBox (SysAdminsMedia)](https://homebox.software/) - 为家庭用户打造的库存和组织管理系统。 ([演示](https://demo.homebox.software/), [源代码](https://github.com/sysadminsmedia/homebox)) `AGPL-3.0` `Docker/Go`
 - [Inventaire](https://inventaire.io/welcome) - 协作资源映射项目，目前仅专注于使用Wikidata和ISBN探索图书映射。 ([源代码](https://codeberg.org/inventaire/inventaire)) `AGPL-3.0` `Node.js`
 - [Inventree](https://docs.inventree.org/en/latest/) - 提供直观零件管理和库存控制的库存管理系统。 ([演示](https://inventree.org/demo), [源代码](https://github.com/inventree/InvenTree)) `MIT` `Python`
@@ -1536,31 +1535,31 @@ _相关: [预约与日程管理](#预约与日程管理)_
 - [EventSchedule](https://eventschedule.com/) - 分享活动、销售门票，把社区聚在一起。 ([源代码](https://github.com/eventschedule/eventschedule)) `AAL` `PHP/Docker`
 - [Fider](https://fider.io) - 开放平台，用于收集和优先处理反馈（与UserVoice的替代方案）。 ([演示](https://demo.fider.io), [源代码](https://github.com/getfider/fider)) `MIT` `Docker`
 - [Formbricks](https://formbricks.com) - 建立在全球最大开源调查堆栈上的体验管理套件。在客户旅程的每一步优雅地收集反馈，了解您的客户需求。 ([演示](https://app.formbricks.com), [源代码](https://github.com/formbricks/formbricks)) `AGPL-3.0` `Node.js/Docker`
-- [Forms.md](https://forms.md) - Forms.md 是一个自托管的  应用。 ([源代码](https://github.com/formsmd/formsmd)) `MIT` `Docker`
-- [Foundry Virtual Tabletop](https://foundryvtt.com/) - Foundry Virtual Tabletop 是一个自托管的  应用。 ([源代码](https://github.com/foundryvtt/foundryvtt)) `GPL-3.0` `Docker`
+- [Forms.md](https://forms.md) - 面向开发者的开源在线表单构建工具。 ([源代码](https://github.com/formsmd/formsmd)) `MIT` `Docker`
+- [Foundry Virtual Tabletop](https://foundryvtt.com/) - Foundry Virtual Tabletop 的问题追踪与文档仓库，用于连接在线跑团的 RPG 玩家。 ([源代码](https://github.com/foundryvtt/foundryvtt)) `GPL-3.0` `Docker`
 - [Framadate](https://framadate.org/abc/) - 在线服务，快速轻松地安排约会或做决定：创建投票，定义选择的日期或主题，将投票链接发送给您的朋友或同事，讨论并做出决定。 ([演示](https://framadate.org/aqg259dth55iuhwm), [源代码](https://framagit.org/framasoft/framadate?)) `CECILL-B` `PHP`
 - [Gancio](https://gancio.org/) - 本地社区活动和日程分享。 ([演示](https://demo.gancio.org/), [源代码](https://framagit.org/les/gancio)) `AGPL-3.0` `Node.js`
 - [gathio](https://docs.gath.io/) - 自毁、可分享、无需注册的事件页面。 ([演示](https://gath.io/), [源代码](https://github.com/lowercasename/gathio)) `GPL-3.0` `Node.js/Docker`
 - [HeyForm](https://heyform.net) - 表单构建器，允许任何人创建引人入胜的对话式表单，用于调查、问卷、测验和投票。 ([源代码](https://github.com/heyform/heyform)) `AGPL-3.0` `Docker`
 - [hitobito](https://hitobito.com) - 管理复杂的群组层级、成员、活动等功能。 ([演示](https://demo.hitobito.com/en/users/sign_in), [源代码](https://github.com/hitobito/hitobito)) `AGPL-3.0` `Ruby`
-- [Investbrain](https://investbra.in) - Investbrain 是一个自托管的  应用。 ([源代码](https://github.com/investbrainapp/investbrain)) `GPL-3.0` `Docker`
-- [Kitsu](https://kitsu.cg-wire.com) - 协作 Platform for Animation and VFX Productions。 ([源代码](https://github.com/cgwire/kitsu)) `GPL-3.0` `Python`
+- [Investbrain](https://investbra.in) - 集成大模型的智能投资追踪工具，汇总并监控各券商的市场表现。 ([源代码](https://github.com/investbrainapp/investbrain)) `GPL-3.0` `Docker`
+- [Kitsu](https://kitsu.cg-wire.com) - 面向动画与 VFX 制作的协作管理平台。 ([源代码](https://github.com/cgwire/kitsu)) `GPL-3.0` `Python`
 - [LimeSurvey](https://www.limesurvey.org) - 功能丰富的 Web 问卷调查软件，支持复杂的调查逻辑。 ([演示](https://demo.limesurvey.org), [源代码](https://github.com/LimeSurvey/LimeSurvey)) `GPL-2.0` `PHP`
-- [Lunar](https://lunarphp.com) - Lunar 是一个自托管的  应用。 ([源代码](https://github.com/lunarphp/lunar)) `GPL-3.0` `Docker`
+- [Lunar](https://lunarphp.com) - 为 Laravel 带来现代无头电商能力的开源包。 ([源代码](https://github.com/lunarphp/lunar)) `GPL-3.0` `Docker`
 - [Meetable](https://events.indieweb.org) - 极简活动聚合器。 ([源代码](https://github.com/aaronpk/Meetable)) `MIT` `PHP`
 - [Mobilizon](https://mobilizon.org) - 联邦化工具，帮助你发现、创建和组织活动与群组。 ([源代码](https://framagit.org/framasoft/mobilizon/)) `AGPL-3.0` `Elixir/Docker`
-- [Obico](https://obico.io) - Obico 是一个自托管的  应用。 ([源代码](https://github.com/TheSpaghettiDetective/obico-server)) `GPL-3.0` `Docker`
-- [Octelium](https://octelium.com/docs) - Octelium 是一个自托管的  应用。 ([源代码](https://github.com/octelium/octelium)) `GPL-3.0` `Docker`
+- [Obico](https://obico.io) - 面向 OctoPrint 与 Klipper 3D 打印机的开源 AI 故障检测与远程监控工具。 ([源代码](https://github.com/TheSpaghettiDetective/obico-server)) `GPL-3.0` `Docker`
+- [Octelium](https://octelium.com/docs) - 新一代自托管零信任安全访问平台，可充当远程访问 VPN、ZTNA 与 API/AI 网关。 ([源代码](https://github.com/octelium/octelium)) `GPL-3.0` `Docker`
 - [OpnForm](https://opnform.com) - 美观的开源表单构建器。 ([演示](https://opnform.com/forms/create/guest), [源代码](https://github.com/OpnForm/OpnForm)) `AGPL-3.0` `PHP/Node.js/Docker`
-- [Pollinations](https://github.com/pollinations/pollinations) - Pollinations 是一个自托管的  应用。 `MIT` `Docker`
+- [Pollinations](https://github.com/pollinations/pollinations) - 开源的生成式 AI 平台，提供文本与图像生成 API。 `MIT` `Docker`
 - [Revel](https://www.letsrevel.io) `⚠` - 面向社区的活动管理与票务平台。 ([演示](https://demo.letsrevel.io), [源代码](https://github.com/letsrevel/revel-backend), [客户端](https://github.com/letsrevel)) `MIT` `Python/Docker`
-- [Sharkord](https://sharkord.com) - Sharkord 是一个自托管的  应用。 ([源代码](https://github.com/Sharkord/sharkord)) `GPL-3.0` `Docker`
-- [SurveyJS](https://surveyjs.io/form-library) - SurveyJS 是一个自托管的  应用。 ([源代码](https://github.com/surveyjs/survey-library)) `GPL-3.0` `Docker`
-- [Surveyking](https://github.com/javahuang/SurveyKing) - Surveyking 是一个自托管的  应用。 `MIT` `Docker`
-- [TasmoAdmin](https://github.com/TasmoAdmin/TasmoAdmin) - TasmoAdmin 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Timeful](https://timeful.app) - Timeful 是一个自托管的  应用。 ([源代码](https://github.com/schej-it/timeful.app)) `GPL-3.0` `Docker`
-- [Tymeslot](https://tymeslot.app) - Tymeslot 是一个自托管的  应用。 ([源代码](https://github.com/Tymeslot/tymeslot)) `GPL-3.0` `Docker`
-- [Wapy.dev](https://www.wapy.dev) - Wapy.dev 是一个自托管的  应用。 ([源代码](https://github.com/meceware/wapy.dev)) `GPL-3.0` `Docker`
+- [Sharkord](https://sharkord.com) - 轻量级自托管开源聊天服务器，支持语音、视频、文字与屏幕共享。 ([源代码](https://github.com/Sharkord/sharkord)) `GPL-3.0` `Docker`
+- [SurveyJS](https://surveyjs.io/form-library) - 开源 JavaScript 表单库，支持 React、Angular、Vue 等框架。 ([源代码](https://github.com/surveyjs/survey-library)) `GPL-3.0` `Docker`
+- [Surveyking](https://github.com/javahuang/SurveyKing) - 一条命令即可部署的强大自托管问卷系统，可替代 SurveyMonkey。 `MIT` `Docker`
+- [TasmoAdmin](https://github.com/TasmoAdmin/TasmoAdmin) - 管理刷有 Tasmota 固件的智能设备的 Web 平台。 `GPL-3.0` `Docker`
+- [Timeful](https://timeful.app) - 帮助团队找到最佳会议时间的日程协调平台。 ([源代码](https://github.com/schej-it/timeful.app)) `GPL-3.0` `Docker`
+- [Tymeslot](https://tymeslot.app) - 基于 Elixir/Phoenix 的开源会议预约调度平台。 ([源代码](https://github.com/Tymeslot/tymeslot)) `GPL-3.0` `Docker`
+- [Wapy.dev](https://www.wapy.dev) - 追踪订阅、监控周期性支出并提供付款提醒的个人财务仪表板。 ([源代码](https://github.com/meceware/wapy.dev)) `GPL-3.0` `Docker`
 
 
 ### 持续集成和持续部署
@@ -1582,7 +1581,7 @@ _相关: [预约与日程管理](#预约与日程管理)_
 - [Komodo](https://komo.do) - 多服务器构建和部署管理平台。 ([源代码](https://github.com/moghtech/komodo)) `GPL-3.0` `Docker`
 - [Laminar](https://laminar.ohwg.net) - 快速、轻量、简单且灵活的持续集成。 ([源代码](https://github.com/ohwgiles/laminar)) `GPL-3.0` `C++`
 - [PHP Censor](https://github.com/php-censor/php-censor) - 面向 PHP 项目的自托管持续集成服务器。 `BSD-2-Clause` `PHP`
-- [RunsOn](https://runs-on.com) - RunsOn 是一个自托管的  应用。 ([源代码](https://github.com/runs-on/runs-on)) `GPL-3.0` `Docker`
+- [RunsOn](https://runs-on.com) - 为 AWS 简化的自托管 GitHub Actions 运行器方案。 ([源代码](https://github.com/runs-on/runs-on)) `GPL-3.0` `Docker`
 - [Strider](https://strider-cd.github.io/) - 开源持续部署/持续集成平台。 ([源代码](https://github.com/Strider-CD/strider)) `MIT` `Node.js`
 - [Terrateam](https://terrateam.io) - 针对 Terraform 和 OpenTofu 工作流的 GitOps 优先自动化平台，支持自托管运行器。 ([源代码](https://github.com/terrateamio/terrateam)) `MPL-2.0` `OCaml/Docker`
 - [werf](https://werf.io/) - 用于构建 Docker 镜像并通过 GitOps 部署到 Kubernetes 的开源 CI/CD 工具。 ([源代码](https://github.com/werf/werf)) `Apache-2.0` `Go`
@@ -1637,18 +1636,18 @@ Web 托管与服务器或服务控制面板。
 - [Deep Research](https://github.com/dzhng/deep-research) - 全文搜索引擎和索引管理服务。 `MIT` `Docker`
 - [degoog](https://github.com/degoog-org/degoog) - 全文搜索引擎和索引管理服务。 `GPL-3.0` `Docker`
 - [Diskover](https://diskoverdata.com) - 全文搜索引擎和索引管理服务。 ([源代码](https://github.com/diskoverdata/diskover-community)) `GPL-3.0` `Docker`
-- [Edit Mind](https://github.com/IliasHad/edit-mind) - Edit Mind 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Edit Mind](https://github.com/IliasHad/edit-mind) - 支持多模态视频分析与语义搜索的本地视频知识库。 `GPL-3.0` `Docker`
 - [Fess](https://fess.codelibs.org/) - 强大且易于部署的企业级搜索服务器。 ([演示](https://search.n2sm.co.jp/), [源代码](https://github.com/codelibs/fess)) `Apache-2.0` `Java/Docker`
 - [Manticore Search](https://github.com/manticoresoftware/manticoresearch/) - 全文搜索和数据分析，对于小、中、大数据具有快速的响应时间（替代Elasticsearch）。 `GPL-3.0` `Docker/deb/C++/K8S`
 - [MeiliSearch](https://www.meilisearch.com) - 极其相关、即时且容错的全文搜索API。 ([源代码](https://github.com/meilisearch/MeiliSearch)) `MIT` `Rust/Docker/deb`
 - [Meme Search](https://github.com/neonwatty/meme-search) - AI 驱动的表情包搜索引擎。使用视觉语言模型自动提取图像描述，再用向量嵌入进行索引，支持语义搜索和关键词搜索。 ([源代码](https://github.com/meme-search/meme-search)) `Apache-2.0` `Docker`
 - [Nogon](https://nogon.eu/) - 个人 Web 搜索引擎，可自动索引访问过的网站。支持离线本地结果预览、本地文件、多用户处理和可选的语义搜索。 ([演示](https://demo.nogon.eu/), [源代码](https://github.com/asciimoo/nogon)) `AGPL-3.0` `Go/Docker`
 - [OpenSearch](https://opensearch.org) - 分布式 RESTful 搜索引擎。 ([源代码](https://github.com/opensearch-project/OpenSearch)) `Apache-2.0` `Java/Docker/K8S/deb`
-- [Quickwit](https://quickwit.io) - 云原生日志和追踪搜索引擎，兼容 Elasticsearch API 和 Jaeger/OTEL 协议。 ([源代码](https://github.com/quickwit-oss/quickwit)) `Apache-2.0` `Rust/Docker`
+- [Quickwit](https://quickwit.io) - 面向可观测性的云原生开源搜索引擎。 ([源代码](https://github.com/quickwit-oss/quickwit)) `Apache-2.0` `Rust/Docker`
 - [Search Plugins](https://github.com/qbittorrent/search-plugins) - 全文搜索引擎和索引管理服务。 `MIT` `Docker`
 - [Search4all](https://github.com/fatwang2/search4all) - 全文搜索引擎和索引管理服务。 `MIT` `Docker`
 - [SearXNG](https://docs.searxng.org/) `⚠` - 互联网元搜索引擎，汇总来自各种搜索服务和数据库的结果（Searx 的分支）。 ([源代码](https://github.com/searxng/searxng/)) `AGPL-3.0` `Python/Docker`
-- [Shelfmark](https://github.com/calibrain/shelfmark) - Shelfmark 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Shelfmark](https://github.com/calibrain/shelfmark) - 自托管图书与有声书搜索及请求工具，支持多来源与下载客户端。 `GPL-3.0` `Docker`
 - [Sosse](https://sosse.readthedocs.io/en/stable/) - 基于 Selenium 的搜索引擎与爬虫，支持离线归档。 ([源代码](https://gitlab.com/biolds1/sosse)) `AGPL-3.0` `Python/Docker`
 - [Typesense](https://typesense.org) - 高速、容错的开源搜索引擎，专为开发者的愉悦和易用性而优化。 ([源代码](https://github.com/typesense/typesense)) `GPL-3.0` `C++/Docker/K8S/deb`
 - [Websurfx](https://github.com/neon-mmd/websurfx) `⚠` - 在保护隐私和安全的前提下，汇总其他搜索引擎的结果（元搜索引擎），无广告。它速度极快，提供高度可定制性（SearX的替代品）。 `AGPL-3.0` `Rust/Docker`
@@ -1665,9 +1664,9 @@ Web 托管与服务器或服务控制面板。
 - [grml](https://grml.org) - 含强大 CLI 工具的可启动 Debian Live CD。 ([源代码](https://github.com/grml/)) `GPL-3.0` `Shell`
 - [mitmproxy](https://mitmproxy.org/) - 用于拦截、查看和修改网络流量的 Python 工具，排查网络问题非常有用。 ([源代码](https://github.com/mitmproxy/mitmproxy)) `MIT` `Python`
 - [mtr](https://www.bitwizard.nl/mtr/) - 集合 traceroute 和 ping 的网络工具。 ([源代码](https://github.com/traviscross/mtr)) `GPL-2.0` `C`
-- [Qdirstat](https://github.com/shundhammer/qdirstat) - Qdirstat 是一个自托管的  应用。 `MIT` `Docker`
+- [Qdirstat](https://github.com/shundhammer/qdirstat) - 基于 Qt 的目录磁盘占用统计与清理分析工具。 `MIT` `Docker`
 - [Sysdig](https://www.sysdig.com/) - 捕获 Linux 实例的系统状态和活动，并进行保存、过滤和分析。 ([源代码](https://github.com/draios/sysdig)) `Apache-2.0` `Docker/Lua/C`
-- [Whynotwin11](https://github.com/rcmaehl/WhyNotWin11) - Whynotwin11 是一个自托管的  应用。 `MIT` `Docker`
+- [Whynotwin11](https://github.com/rcmaehl/WhyNotWin11) - 检测电脑为何不满足 Windows 11 升级条件的脚本。 `MIT` `Docker`
 - [Wireshark](https://www.wireshark.org/) - 世界领先的网络协议分析器。 ([源代码](https://gitlab.com/wireshark/wireshark)) `GPL-2.0` `C`
 
 
@@ -1695,7 +1694,7 @@ _另见: [dbdb.io - 数据库之数据库](https://dbdb.io/)_
 - [datannur](https://datannur.com) - 用于记录和探索结构化数据文件与数据库的轻量级数据目录。 ([演示](https://dev.datannur.com/), [源代码](https://github.com/datannur/datannur)) `MIT` `Python`
 - [Datasette](https://datasette.io/) - 通过简单的导入导出和数据库管理，探索和发布数据。 ([源代码](https://github.com/simonw/datasette)) `Apache-2.0` `Python/Docker`
 - [Dbackup](https://github.com/Skyfay/DBackup) - 数据库管理和 Web 管理界面。 `MIT` `Docker`
-- [DbGate](https://www.dbgate.io) - 现代化数据库管理工具，支持 SQLite、MySQL、PostgreSQL 等。 ([源代码](https://github.com/dbgate/dbgate)) `GPL-3.0` `Docker`
+- [DbGate](https://www.dbgate.io) - 支持 MySQL、PostgreSQL、SQL Server、MongoDB、SQLite 等多种数据库的管理工具。 ([源代码](https://github.com/dbgate/dbgate)) `GPL-3.0` `Docker`
 - [Dbx](https://github.com/t8y2/dbx) - 数据库管理和 Web 管理界面。 `MIT` `Docker`
 - [drawDB](https://www.drawdb.app) - 基于浏览器的可视化和 DBML 数据库图编辑器及 SQL 生成器，支持 MySQL、PostgreSQL、SQLite、MariaDB、MSSQL 和 Oracle。 ([演示](https://www.drawdb.app/editor), [源代码](https://github.com/drawdb-io/drawdb)) `AGPL-3.0` `Node.js/Docker`
 - [Evidence](https://evidence.dev) - 基于代码的BI工具。使用SQL和Markdown编写报告，并以网站形式呈现。 ([源代码](https://github.com/evidence-dev/evidence)) `MIT` `Node.js`
@@ -1704,13 +1703,13 @@ _另见: [dbdb.io - 数据库之数据库](https://dbdb.io/)_
 - [Limbas](https://www.limbas.com/en/) - 用于创建数据库驱动业务应用的数据库框架。作为图形化数据库前端，支持高效处理数据存量并灵活开发便捷的数据库应用。 ([源代码](https://github.com/limbas/limbas)) `GPL-2.0` `PHP`
 - [MariaDB](https://mariadb.org) - MySQL 的社区分支关系型数据库，保持开源自由，广泛兼容并持续优化性能。 ([源代码](https://github.com/MariaDB/server)) `GPL-2.0` `Docker`
 - [Mathesar](https://mathesar.org/) - 直观的协作数据管理界面，适合各技术水平的用户使用。基于 Postgres 构建，可连接现有数据库或新建数据库。 ([源代码](https://github.com/mathesar-foundation/mathesar)) `GPL-3.0` `Docker/Python`
-- [NeoDB](https://neodb.net) - 数据库管理和查询工具。 网站统计和数据分析平台。 ([源代码](https://github.com/neodb-social/neodb)) `GPL-3.0` `Docker`
+- [NeoDB](https://neodb.net) - 记录你阅读、观看、收听内容的联邦式自托管书影音标记服务。 ([源代码](https://github.com/neodb-social/neodb)) `GPL-3.0` `Docker`
 - [Nimtable](https://github.com/nimtable/nimtable) - 数据库管理和 Web 管理界面。 `Apache-2.0` `Docker`
 - [OrcaQ](https://orca-q.com) - 现代数据库客户端和 IDE，可管理、查询和探索多种数据库，内置 AI 助手。 ([源代码](https://github.com/cin12211/orca-q)) `MIT` `Node.js/deb/Docker`
-- [PG Back Web](https://github.com/eduardolat/pgbackweb) - 数据备份和恢复工具。 数据库管理和查询工具。 `Apache-2.0` `Docker`
+- [PG Back Web](https://github.com/eduardolat/pgbackweb) - 带 Web 界面的 PostgreSQL 简易备份管理工具。 `Apache-2.0` `Docker`
 - [pgAdmin](https://www.pgadmin.org) - 数据库管理和查询工具。 ([源代码](https://github.com/pgadmin-org/pgadmin4)) `GPL-3.0` `Docker`
 - [pgweb](https://sosedoff.github.io/pgweb) - 基于 Web 的 PostgreSQL 数据库浏览器和管理界面。 ([源代码](https://github.com/sosedoff/pgweb)) `GPL-3.0` `Docker`
-- [phpMyAdmin](https://www.phpmyadmin.net/) - 通过 Web 界面管理 MySQL 和 MariaDB 数据库的经典工具。 ([源代码](https://github.com/phpmyadmin/phpmyadmin)) `GPL-3.0` `Docker`
+- [phpMyAdmin](https://www.phpmyadmin.net/) - MySQL 与 MariaDB 的 Web 管理界面。 ([源代码](https://github.com/phpmyadmin/phpmyadmin)) `GPL-3.0` `Docker`
 - [PostgreSQL](https://www.postgresql.org) - 先进的开源关系型数据库管理系统，支持 ACID 事务、扩展插件和丰富的数据类型。 ([源代码](https://github.com/postgres/postgres)) `PostgreSQL` `Docker`
 - [Redis Commander](https://http://joeferner.github.io/redis-commander/) - 数据库管理和 Web 管理界面。 ([源代码](https://github.com/joeferner/redis-commander)) `Apache-2.0` `Docker`
 - [Redis](https://redis.io) - 开源内存数据结构存储系统，用作数据库、缓存和消息代理，支持多种数据结构。 ([源代码](https://github.com/redis/redis)) `BSD-3-Clause` `Docker`
@@ -1718,7 +1717,7 @@ _另见: [dbdb.io - 数据库之数据库](https://dbdb.io/)_
 - [Sqlite Web](https://github.com/coleifer/sqlite-web) - 数据库管理和 Web 管理界面。 `MIT` `Docker`
 - [Sqliteviz](https://github.com/lana-k/sqliteviz) - 数据库管理和 Web 管理界面。 `MIT` `Docker`
 - [StackRender](https://stackrender.io/) - 数据库模式设计与 SQL 迁移生成器，支持 PostgreSQL、MySQL、MariaDB、SQLite、SQL Server 和 Oracle。 ([演示](https://app.stackrender.io/), [源代码](https://github.com/stackrender/stackrender)) `AGPL-3.0` `Node.js/Docker`
-- [Supabase](https://supabase.com) - 开源 Firebase 替代品。提供 Postgres 数据库、认证、实时订阅、存储和 Edge Functions。 ([源代码](https://github.com/supabase/supabase)) `Apache-2.0` `TypeScript/Docker`
+- [Supabase](https://supabase.com) - The Postgres 开发平台，提供专用 Postgres 数据库用于构建 Web、移动与 AI 应用。 ([源代码](https://github.com/supabase/supabase)) `Apache-2.0` `TypeScript/Docker`
 - [Teable](https://teable.ai) - 基于 PostgreSQL 的无代码数据库电子表格。 ([源代码](https://github.com/teableio/teable)) `GPL-3.0` `Docker`
 - [Valkey](https://valkey.io) - 开源内存键值数据库，兼容 Redis 协议。 ([源代码](https://github.com/valkey-io/valkey)) `GPL-3.0` `Docker`
 - [WhoDB](https://whodb.com) - 支持多种数据库的统一 Web 管理界面。 ([源代码](https://github.com/clidey/whodb)) `GPL-3.0` `Docker`
@@ -1760,7 +1759,7 @@ _另见: [dbdb.io - 数据库之数据库](https://dbdb.io/)_
 - [QuickShare](https://ihexxa.github.io/quickshare.site/) - 在不同设备间实现快速简便的文件共享。 ([源代码](https://github.com/ihexxa/quickshare)) `LGPL-3.0` `Docker/Go`
 - [Safebucket](https://docs.safebucket.io/) - 可插拔基础设施的文件分享平台，上传和下载直接在客户端与 S3 兼容存储之间进行。 ([源代码](https://github.com/safebucket/safebucket)) `Apache-2.0` `Go/Docker`
 - [sE2EEnd](https://github.com/sE2EEnd/sE2EEnd) - 端对端加密文件分享工具，支持密码保护、下载次数限制和自动过期，集成 Keycloak 进行身份认证。 `AGPL-3.0` `Docker`
-- [Share Me](https://github.com/Dan6erbond/share-me) - Share Me 是一个自托管的  应用。 `MIT` `Docker`
+- [Share Me](https://github.com/Dan6erbond/share-me) - 带丰富嵌入支持与 API 的自托管图片和视频托管平台。 `MIT` `Docker`
 - [Sharry](https://github.com/eikek/sharry) - 在经过身份验证和匿名用户之间轻松共享文件（双向共享），支持可恢复的上传和下载。 `GPL-3.0` `Scala/Java/deb/Docker`
 - [Shifter](https://github.com/TobySuch/Shifter) - 简单的文件共享 Web 应用。 `MIT` `Docker`
 - [Slink](https://docs.slinkapp.io/) - 一个旨在让用户完全掌控其媒体分享体验的图片分享平台。 ([源代码](https://github.com/andrii-kryvoviaz/slink)) `AGPL-3.0` `Docker`
@@ -1788,7 +1787,7 @@ _相关: [协同办公](#协同办公)_
 - [FileGator](https://filegator.io/) - 强大的多用户文件管理器，具有单页面前端。 ([演示](https://demo.filegator.io), [源代码](https://github.com/filegator/filegator)) `MIT` `PHP/Docker`
 - [FileRise](https://github.com/error311/FileRise) - 基于 Web 的文件管理器，支持上传、标签、分享链接、图库/表格视图以及内置编辑器。 ([演示](https://github.com/error311/FileRise?tab=readme-ov-file#live-demo)) `MIT` `Docker/PHP`
 - [Filestash](https://www.filestash.app/) - Web 文件管理器，可让您在任何位置管理您的数据：FTP、SFTP、WebDAV、Git、S3、Minio、Dropbox 或 Google Drive。 ([演示](https://demo.filestash.app/), [源代码](https://github.com/mickael-kerjean/filestash)) `AGPL-3.0` `Docker`
-- [Gohttpserver](https://github.com/codeskyblue/gohttpserver) - Gohttpserver 是一个自托管的  应用。 `MIT` `Docker`
+- [Gohttpserver](https://github.com/codeskyblue/gohttpserver) - 使用 Go 与 Vue 编写的 HTTP 静态文件服务器。 `MIT` `Docker`
 - [IFM](https://github.com/misterunknown/ifm) - 单脚本文件管理器。 `MIT` `PHP`
 - [mikochi](https://github.com/zer0tonin/Mikochi) - 浏览远程文件夹，上传文件，删除、重命名、下载并流式传输文件到 VLC/mpv。 `MIT` `Go/Docker/K8S`
 - [miniserve](https://github.com/svenstaro/miniserve) - 用于通过 HTTP 提供文件和目录的命令行工具。 `MIT` `Rust`
@@ -1798,7 +1797,7 @@ _相关: [协同办公](#协同办公)_
 - [Surfer](https://git.cloudron.io/cloudron/surfer) - 带有 Web 用户界面的简单静态文件服务器，用于管理文件。 `MIT` `Node.js`
 - [TagSpaces](https://www.tagspaces.org/) - 离线、跨平台的文件管理器和组织工具，也可作为笔记应用。其 WebDAV 版本可安装在 Nextcloud 或 ownCloud 等 WebDAV 服务器上。 ([演示](https://demo.tagspaces.com), [源代码](https://github.com/tagspaces/tagspaces)) `AGPL-3.0` `Node.js`
 - [Tiny File Manager](https://tinyfilemanager.github.io) - PHP 编写的基于 Web 的文件管理器，简单、快速且体积小，只有一个文件。 ([演示](https://tinyfilemanager.github.io/demo/), [源代码](https://github.com/prasathmani/tinyfilemanager)) `GPL-3.0` `PHP`
-- [Webos](https://github.com/fs185085781/webos) - Webos 是一个自托管的  应用。 `MIT` `Docker`
+- [Webos](https://github.com/fs185085781/webos) - 专注于浏览器端 Win11 体验的 Web 桌面，支持挂载多种云盘。 `MIT` `Docker`
 - [Zerobyte](https://zerobyte.app) - 基于 Web 的文件分享和管理平台。 ([源代码](https://github.com/nicotsx/zerobyte)) `GPL-3.0` `Docker`
 
 
@@ -1812,74 +1811,71 @@ _相关: [协同办公](#协同办公)_
 - [AirPipe](https://airpipe.sanyamgarg.com) - 文件传输和共享工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/Sanyam-G/Airpipe)) `GPL-3.0` `Docker`
 - [Alist](https://github.com/Xhofe/alist) - 支持多种存储后端的文件列表程序。 `MIT` `Docker`
 - [Aliyunpan](https://github.com/tickstep/aliyunpan) - 阿里云盘命令行客户端，支持JavaScript插件，支持同步备份功能。 `MIT` `Go`
-- [All In One](https://github.com/nextcloud/all-in-one) - 📦 The official Nextcloud 安装 method. Provides 简单 部署 and maintenance with most features included in this one Nextcloud instance. `MIT` `PHP/Docker`
-- [Cloud Commander](https://cloudcmd.io) - ✨☁️📁✨ 云 Commander 文件 管理器 for the web with console and editor. ([源代码](https://github.com/coderaiser/cloudcmd)) `GPL-3.0` `JavaScript/Docker`
+- [All In One](https://github.com/nextcloud/all-in-one) - Nextcloud 官方一体化安装镜像，内置大部分功能组件。 `MIT` `PHP/Docker`
+- [Cloud Commander](https://cloudcmd.io) - 带有终端与编辑器的 Web 端文件管理器。 ([源代码](https://github.com/coderaiser/cloudcmd)) `GPL-3.0` `JavaScript/Docker`
 - [Cloud189](https://github.com/Aruelius/cloud189) - 天翼云盘 CLI Python。 `MIT` `Python`
 - [Cloud189checkin](https://github.com/hetaoos/Cloud189Checkin) - 天翼云盘自动签到服务。 `MIT` `C#`
 - [Cloudsaver](https://github.com/jiangrui1994/CloudSaver) - 一个基于 Vue 3 + Express 的网盘资源搜索与转存工具。 `MIT` `TypeScript`
 - [Compose Craft](https://composecraft.com) - 容器化部署和管理工具。 ([源代码](https://github.com/composecraft/composecraft)) `Apache-2.0` `Docker`
-- [Convert to it!](https://github.com/p2r3/convert) - Truly universal online 文件 converter。 `GPL-3.0` `TypeScript`
+- [Convert to it!](https://github.com/p2r3/convert) - 通用在线文件转换工具。 `GPL-3.0` `TypeScript`
 - [Dock-Dploy](https://docker-compose.hhf.technology) - 容器化部署和管理工具。 ([源代码](https://github.com/hhftechnology/Dock-Dploy)) `GPL-3.0` `Docker`
 - [Dockman](https://dockman.radn.dev/) - 容器化部署和管理工具。 ([源代码](https://github.com/RA341/dockman)) `GPL-3.0` `Docker`
-- [Dpanel](https://github.com/donknap/dpanel) - Dpanel 是一个自托管的  应用。 `MIT` `Docker`
-- [Drivebase](https://drivebase.io) - Drivebase 是一个自托管的  应用。 ([源代码](https://github.com/drivebase/drivebase)) `GPL-3.0` `Docker`
-- [Erugo](https://erugo.app) - Erugo 是一个自托管的  应用。 ([源代码](https://github.com/ErugoOSS/Erugo)) `GPL-3.0` `Docker`
-- [FerriShare](https://github.com/TobiasMarschner/ferrishare) - FerriShare 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [File Wizard](https://github.com/LoredCast/filewizard) - File Wizard 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [Filecodebox](https://github.com/vastsa/FileCodeBox) - Filecodebox 是一个自托管的  应用。 `MIT` `Docker`
-- [Fileflows](https://github.com/revenz/FileFlows) - Fileflows 是一个自托管的  应用。 `MIT` `Docker`
-- [Filegogo](https://github.com/a-wing/filegogo) - Filegogo 是一个自托管的  应用。 `MIT` `Docker`
-- [FileSync](https://filesync.app) - FileSync 是一个自托管的  应用。 ([源代码](https://github.com/polius/FileSync)) `GPL-3.0` `Docker`
-- [FolderHost](https://folderhost.org) - FolderHost 是一个自托管的  应用。 ([源代码](https://github.com/MertJSX/folderhost)) `GPL-3.0` `Docker`
-- [FTPGrab](https://crazymax.dev/ftpgrab/) - FTPGrab 是一个自托管的  应用。 ([源代码](https://github.com/crazy-max/ftpgrab)) `GPL-3.0` `Docker`
+- [Dpanel](https://github.com/donknap/dpanel) - 轻量化的 Docker 可视化管理面板。 `MIT` `Docker`
+- [Drivebase](https://drivebase.io) - 云无关的多存储提供商文件管理平台，面向个人与团队。 ([源代码](https://github.com/drivebase/drivebase)) `GPL-3.0` `Docker`
+- [Erugo](https://erugo.app) - 基于 PHP/Laravel 与 Vue.js 的自托管文件分享平台。 ([源代码](https://github.com/ErugoOSS/Erugo)) `GPL-3.0` `Docker`
+- [FerriShare](https://github.com/TobiasMarschner/ferrishare) - 内置端到端加密的简易自托管文件分享应用。 `Apache-2.0` `Docker`
+- [File Wizard](https://github.com/LoredCast/filewizard) - 集文件转换、OCR、转录与文本转语音于一体的 Web 界面。 `Apache-2.0` `Docker`
+- [Filecodebox](https://github.com/vastsa/FileCodeBox) - 文件快递柜，支持文本与文件的匿名口令分享。 `MIT` `Docker`
+- [Filegogo](https://github.com/a-wing/filegogo) - 基于 WebRTC P2P 的浏览器文件传输工具。 `MIT` `Docker`
+- [FileSync](https://filesync.app) - 实时将文件从一台设备发送到多台设备。 ([源代码](https://github.com/polius/FileSync)) `GPL-3.0` `Docker`
+- [FolderHost](https://folderhost.org) - 单可执行文件的私有云，支持文件分享、代码协作与用户管理。 ([源代码](https://github.com/MertJSX/folderhost)) `GPL-3.0` `Docker`
+- [FTPGrab](https://crazymax.dev/ftpgrab/) - 定时从远程 FTP 或 SFTP 服务器抓取文件的工具。 ([源代码](https://github.com/crazy-max/ftpgrab)) `GPL-3.0` `Docker`
 - [Garage](https://garagehq.deuxfleurs.fr) - 轻量级分布式对象存储。 ([源代码](https://github.com/deuxfleurs-org/garage)) `GPL-3.0` `Docker`
 - [GarageHQ](https://garagehq.deuxfleurs.fr/) - 地理分布式、兼容 S3 的存储服务，可满足多种需求。 ([源代码](https://git.deuxfleurs.fr/Deuxfleurs/garage)) `AGPL-3.0` `Docker/Rust`
-- [GhostFile](https://github.com/jon6fingrs/ghostfile) - GhostFile 是一个自托管的  应用。 `MIT` `Docker`
-- [Go Drive](https://github.com/devld/go-drive) - Go Drive 是一个自托管的  应用。 `MIT` `Docker`
+- [GhostFile](https://github.com/jon6fingrs/ghostfile) - 用于接收文件的命令行工具。 `MIT` `Docker`
+- [Go Drive](https://github.com/devld/go-drive) - 支持本地、FTP/SFTP、S3、OneDrive、WebDAV 与 Google Drive 的网盘映射 Web 应用。 `MIT` `Docker`
 - [Harbor](https://goharbor.io/) - 云原生镜像仓库，存储、签名和扫描内容。 ([源代码](https://github.com/goharbor/harbor)) `Apache-2.0` `Docker/K8S`
 - [Kasm Workspaces](https://kasmweb.com/) - 将容器化的应用程序和桌面流式传输给终端用户。示例包括在浏览器中运行的Ubuntu，或者仅运行Chrome、OpenOffice、Gimp、Filezilla等单个应用程序。 ([演示](https://www.kasmweb.com/#demo), [源代码](https://github.com/kasmtech)) `GPL-3.0` `Docker`
-- [Kkfileview](https://github.com/kekingcn/kkFileView) - Universal 文件 Online Preview 项目 based on Spring-Boot。 `MIT` `Java`
+- [Kkfileview](https://github.com/kekingcn/kkFileView) - 基于 Spring-Boot 的通用文件在线预览项目。 `MIT` `Java`
 - [Kodexplorer](https://github.com/kalcaddle/KodExplorer) - 私有云盘和文档管理系统。 `MIT` `Docker`
-- [Kodiwebportal](https://github.com/yanncam/KodiWebPortal) - The Web Portal for Kodi to display, 搜索 and 下载 your personal multimedia content. `MIT` `PHP`
+- [Kodiwebportal](https://github.com/yanncam/KodiWebPortal) - Kodi 的 Web 门户，用于展示、搜索和下载个人媒体内容。 `MIT` `PHP`
 - [Lingarr](https://lingarr.com) - 自动翻译 Radarr 和 Sonarr 媒体库中的字幕文件，可使用 LibreTranslate、本地 AI 模型或 SaaS 翻译服务。 ([源代码](https://github.com/lingarr-translate/lingarr)) `AGPL-3.0` `Docker`
-- [Litepan](https://github.com/Ponphil/LitePan) - LitePan - 多网盘聚合与管理工具，支持 WebDAV、STRM、媒体整理。 `MIT` `Python`
-- [Lufin](https://github.com/VityaSchel/lufin) - Lufin 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [Markopolis](https://markopolis.app) - Markopolis 是一个自托管的  应用。 ([源代码](https://github.com/rishikanthc/markopolis)) `MIT` `Docker`
-- [Maxkb](https://github.com/1Panel-dev/MaxKB) - Maxkb 是一个自托管的  应用。 `MIT` `Docker`
+- [Litepan](https://github.com/Ponphil/LitePan) - 聚合挂载多个网盘并支持 WebDAV、STRM 与媒体整理的工具。 `MIT` `Python`
+- [Lufin](https://github.com/VityaSchel/lufin) - 基于 Bun 的轻量级自托管文件存储与共享服务。 `Apache-2.0` `Docker`
+- [Markopolis](https://markopolis.app) - 可编程的 Markdown 内容接口与管理工具。 ([源代码](https://github.com/rishikanthc/markopolis)) `MIT` `Docker`
+- [Maxkb](https://github.com/1Panel-dev/MaxKB) - 基于大模型的企业级开源知识库问答与智能体平台。 `MIT` `Docker`
 - [Nextcloud Deck](https://apps.nextcloud.com/apps/deck) - 自托管私有云存储和协作平台，支持文件同步和共享。 ([源代码](https://github.com/nextcloud/deck)) `GPL-3.0` `Docker`
 - [Nextcloud Forms](https://apps.nextcloud.com/apps/forms) - 自托管私有云存储和协作平台，支持文件同步和共享。 ([源代码](https://github.com/nextcloud/forms)) `GPL-3.0` `Docker`
-- [Nextcloud Mail](https://apps.nextcloud.com/apps/mail) - Nextcloud Mail 是一个自托管的  应用。 ([源代码](https://github.com/nextcloud/mail)) `GPL-3.0` `Docker`
-- [Nextcloud Notes](https://apps.nextcloud.com/apps/notes) - Nextcloud Notes 是一个自托管的  应用。 ([源代码](https://github.com/nextcloud/notes)) `GPL-3.0` `Docker`
+- [Nextcloud Mail](https://apps.nextcloud.com/apps/mail) - Nextcloud 的邮件应用。 ([源代码](https://github.com/nextcloud/mail)) `GPL-3.0` `Docker`
+- [Nextcloud Notes](https://apps.nextcloud.com/apps/notes) - Nextcloud 的专注笔记与写作应用。 ([源代码](https://github.com/nextcloud/notes)) `GPL-3.0` `Docker`
 - [Nextcloud Office](https://nextcloud.com/collaboraonline) - 自托管私有云存储和协作平台，支持文件同步和共享。 ([源代码](https://github.com/nextcloud/richdocuments)) `GPL-3.0` `Docker`
 - [Nextcloud Social](https://apps.nextcloud.com/apps/social) - VPN 和网络安全连接工具。 ([源代码](https://github.com/nextcloud/social)) `GPL-3.0` `Docker`
 - [Nextcloud Tables](https://apps.nextcloud.com/apps/tables) - 自托管私有云存储和协作平台，支持文件同步和共享。 ([源代码](https://github.com/nextcloud/tables)) `GPL-3.0` `Docker`
 - [Nextcloud Talk](https://nextcloud.com/talk) - 即时通讯和社交平台。 ([源代码](https://github.com/nextcloud/spreed)) `GPL-3.0` `Docker`
 - [Nextcloud Tasks](https://apps.nextcloud.com/apps/tasks) - 自托管私有云存储和协作平台，支持文件同步和共享。 ([源代码](https://github.com/nextcloud/tasks)) `GPL-3.0` `Docker`
-- [NextExplorer](https://explorer.nxz.ai) - NextExplorer 是一个自托管的  应用。 ([源代码](https://github.com/nxzai/NextExplorer)) `GPL-3.0` `Docker`
+- [NextExplorer](https://explorer.nxz.ai) - 基于 Web 的文件浏览器。 ([源代码](https://github.com/nxzai/NextExplorer)) `GPL-3.0` `Docker`
 - [OpenList](https://doc.oplist.org) - 支持多种存储后端的文件管理器。 ([源代码](https://github.com/OpenListTeam/OpenList)) `GPL-3.0` `Docker`
 - [ownCloud Infinite Scale](https://doc.owncloud.com/ocis/) - 自托管文件同步和共享平台。 ([源代码](https://github.com/owncloud/ocis)) `GPL-3.0` `Docker`
-- [OxiCloud](https://atalayalabs.github.io/OxiCloud/) - OxiCloud 是一个自托管的  应用。 ([源代码](https://github.com/AtalayaLabs/OxiCloud)) `GPL-3.0` `Docker`
-- [Palmr](https://github.com/kyantech/Palmr) - Palmr 是一个自托管的  应用。 `MIT` `Docker`
-- [Pancheck](https://github.com/Lampon/PanCheck) - Pancheck 是一个自托管的  应用。 `MIT` `Docker`
-- [Panhub.shenzjd.com](https://github.com/wu529778790/panhub.shenzjd.com) - Panhub.shenzjd.com 是一个自托管的  应用。 `MIT` `Docker`
-- [Panindex](https://github.com/libsgh/PanIndex) - Panindex 是一个自托管的  应用。 `MIT` `Docker`
-- [Pansou](https://github.com/fish2018/pansou) - Pansou 是一个自托管的  应用。 `MIT` `Docker`
-- [PlikShare](https://plikshare.com) - PlikShare 是一个自托管的  应用。 ([源代码](https://github.com/damian-krychowski/plikshare)) `GPL-3.0` `Docker`
+- [OxiCloud](https://atalayalabs.github.io/OxiCloud/) - 使用 Rust 构建的快速安全的轻量自托管云存储，整合文件、照片、日历与联系人。 ([源代码](https://github.com/AtalayaLabs/OxiCloud)) `GPL-3.0` `Docker`
+- [Palmr](https://github.com/kyantech/Palmr) - 注重隐私与安全的开源文件分享平台，支持上传、管理与分享文件。 `MIT` `Docker`
+- [Pancheck](https://github.com/Lampon/PanCheck) - 支持九种主流网盘的分享链接有效性批量检测系统。 `MIT` `Docker`
+- [Panhub.shenzjd.com](https://github.com/wu529778790/panhub.shenzjd.com) - 聚合夸克、阿里云盘、百度网盘、115、迅雷等网盘资源的搜索工具。 `MIT` `Docker`
+- [Panindex](https://github.com/libsgh/PanIndex) - 网盘目录索引与列表服务。 `MIT` `Docker`
+- [Pansou](https://github.com/fish2018/pansou) - 高性能网盘资源搜索 API 服务，支持 Telegram 频道与插件搜索。 `MIT` `Docker`
+- [PlikShare](https://plikshare.com) - 自托管文件分享平台，支持无限用户、本地磁盘或 S3 存储与外部协作。 ([源代码](https://github.com/damian-krychowski/plikshare)) `GPL-3.0` `Docker`
 - [Pluton](https://usepluton.com) - 数据备份和恢复工具。 ([源代码](https://github.com/plutonhq/pluton)) `GPL-3.0` `Docker`
-- [Profilarr](https://dictionarry.dev) - Profilarr 是一个自托管的  应用。 ([源代码](https://github.com/Dictionarry-Hub/profilarr)) `GPL-3.0` `Docker`
-- [QuickDrop](https://github.com/RoastSlav/quickdrop) - QuickDrop 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Profilarr](https://dictionarry.dev) - 针对 Radarr 与 Sonarr 的配置管理平台。 ([源代码](https://github.com/Dictionarry-Hub/profilarr)) `GPL-3.0` `Docker`
+- [QuickDrop](https://github.com/RoastSlav/quickdrop) - 易用的文件分享应用，无需账号即可上传文件并生成下载链接。 `GPL-3.0` `Docker`
 - [RustFS](https://github.com/rustfs/rustfs) - 高性能分布式对象存储系统。 `GPL-3.0` `Docker`
 - [s3-orchestrator](https://s3-orchestrator.munchbox.cc) - 存储编排层，将多个云服务商呈现为单个 S3 端点，在其中保留 N 份副本并支持读取故障转移，可选按后端限制字节数、请求数、入站和出站流量，支持 zstd 压缩和信封加密。 ([源代码](https://github.com/afreidah/s3-orchestrator)) `MIT` `Go/Docker/deb/K8S`
 - [SeaweedFS](https://github.com/seaweedfs/seaweedfs) - 支持 WebDAV、S3 API、FUSE 挂载、HDFS 等的分布式文件系统，针对大量小文件优化，易于扩展容量。 `Apache-2.0` `Go`
-- [Sun Panel](https://github.com/hslr-s/sun-panel) - Sun Panel 是一个自托管的  应用。 `MIT` `Docker`
+- [Sun Panel](https://github.com/hslr-s/sun-panel) - 服务器与 NAS 导航面板，也可作为浏览器主页。 `MIT` `Docker`
 - [The One File](https://therecanonlybe.one/The-One-File/) - 地图和地理位置服务平台。 ([源代码](https://github.com/gelatinescreams/The-One-File)) `GPL-3.0` `Docker`
-- [Tl Rtc File](https://github.com/tl-open-source/tl-rtc-file) - Tl Rtc File 是一个自托管的  应用。 `MIT` `Docker`
-- [Transfer.zip](https://transfer.zip) - Transfer.zip 是一个自托管的  应用。 ([源代码](https://github.com/robinkarlberg/transfer.zip-web)) `GPL-3.0` `Docker`
-- [Translations](https://github.com/filerun/translations) - Translations 是一个自托管的  应用。 `MIT` `Docker`
+- [Tl Rtc File](https://github.com/tl-open-source/tl-rtc-file) - 基于 WebRTC P2P 的在线文件、视频与屏幕共享及直播工具。 `MIT` `Docker`
+- [Transfer.zip](https://transfer.zip) - 注重可靠性、安全性与易用性的自托管文件分享方案。 ([源代码](https://github.com/robinkarlberg/transfer.zip-web)) `GPL-3.0` `Docker`
 - [Transmute](https://transmute.sh) - 支持图片、视频、音频、JSON、Excel 等格式的文件转换工具，提供超过 2000 种转换方案。 ([源代码](https://github.com/transmute-app/transmute)) `MIT` `Docker`
 - [URL-to-PNG](https://github.com/jasonraimondi/url-to-png) - 使用 Playwright 进行并行渲染的 URL 到 PNG 实用工具，支持通过本地、S3 或 CouchDB 进行存储缓存。 `MIT` `Node.js/Docker`
-- [VersityGW](https://www.versity.com/products/versitygw/) - VersityGW 是一个自托管的  应用。 ([源代码](https://github.com/versity/versitygw)) `GPL-3.0` `Docker`
-- [Webdav Aliyundriver](https://github.com/zxbu/webdav-aliyundriver) - Webdav Aliyundriver 是一个自托管的  应用。 `MIT` `Docker`
+- [VersityGW](https://www.versity.com/products/versitygw/) - 简单易部署、功能丰富的文件系统 S3 对象存储网关。 ([源代码](https://github.com/versity/versitygw)) `GPL-3.0` `Docker`
 - [Xiaoya Alist](https://github.com/DDS-Derek/xiaoya-alist) - 支持多种存储后端的文件列表程序。 `MIT` `Docker`
 - [Zenko CloudServer](https://www.zenko.io/cloudserver) - 在前端实现 Amazon S3 协议，并具备面向 Azure、Google 等多个云的后端存储能力。 ([源代码](https://github.com/scality/cloudserver)) `Apache-2.0` `Docker/Node.js`
 - [Zfile](https://github.com/zhaojun1998/zfile) - 在线文件目录和云存储管理工具。 `MIT` `Docker`
@@ -1901,7 +1897,7 @@ _相关: [协同办公](#协同办公)_
 - [Fastsend](https://github.com/ShouChenICU/FastSend) - 点对点文件传输和共享工具。 `MIT` `Docker`
 - [FilePizza](https://github.com/kern/filepizza) - 基于 WebRTC 的浏览器端点对点文件传输工具。 `GPL-3.0` `Docker`
 - [Flood](https://flood.js.org) - 基于 Web 的 rTorrent 种子管理界面。 ([源代码](https://github.com/jesec/flood)) `GPL-3.0` `Docker`
-- [Gopeed](https://github.com/GopeedLab/gopeed) - Gopeed 是一个自托管的  应用。 `MIT` `Docker`
+- [Gopeed](https://github.com/GopeedLab/gopeed) - 基于 Golang 与 Flutter 的现代跨平台下载管理器，支持 HTTP、BitTorrent、磁力、m3u8、FTP 与 ed2k。 `MIT` `Docker`
 - [Notifuse](https://www.notifuse.com) - 文件传输和共享工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/Notifuse/notifuse)) `GPL-3.0` `Docker`
 - [NZBGet](https://nzbget.com) - 点对点文件传输和共享工具。 ([源代码](https://github.com/nzbgetcom/nzbget)) `GPL-3.0` `Docker`
 - [PrivyDrop](https://www.privydrop.app) - 基于 WebRTC 的简洁易用点对点文本、图片与文件传输工具，支持断点续传。 ([源代码](https://github.com/david-bai00/PrivyDrop)) `MIT` `Docker/Node.js`
@@ -1910,7 +1906,7 @@ _相关: [协同办公](#协同办公)_
 - [slskd](https://github.com/slskd/slskd) `⚠` - 一个现代化的客户端-服务器应用程序，适用于Soulseek文件共享网络。 `AGPL-3.0` `Docker/C#`
 - [torrra](https://torrra.readthedocs.io) - 点对点文件传输和共享工具。 ([源代码](https://github.com/stabldev/torrra)) `GPL-3.0` `Docker`
 - [Transmission](https://transmissionbt.com/) - 快速、简便、免费的BitTorrent客户端。 ([源代码](https://github.com/transmission/transmission)) `GPL-3.0` `C++/deb`
-- [VueTorrent](https://vuetorrent.github.io/demo) - 轻量级 qBittorrent Web 管理界面，基于 Vue.js。 ([源代码](https://github.com/VueTorrent/VueTorrent)) `GPL-3.0` `Docker`
+- [VueTorrent](https://vuetorrent.github.io/demo) - 使用 Vue.js 打造的 qBittorrent Web 界面。 ([源代码](https://github.com/VueTorrent/VueTorrent)) `GPL-3.0` `Docker`
 - [Webtor](https://github.com/webtor-io/self-hosted) - 基于 Web 的种子客户端，支持即时音视频流播放。 ([演示](https://webtor.io)) `MIT` `Docker`
 
 
@@ -1924,13 +1920,13 @@ _相关: [协同办公](#协同办公)_
 
 - [Atuin](https://atuin.sh) - 多设备文件同步和分发工具。 ([源代码](https://github.com/atuinsh/atuin)) `GPL-3.0` `Docker`
 - [bewCloud](https://bewcloud.com) - 文件共享与同步、笔记和照片（Nextcloud 和 ownCloud 的 RSS 阅读器替代品）。 ([源代码](https://github.com/bewcloud/bewcloud), [客户端](https://github.com/bewcloud)) `AGPL-3.0` `Docker`
-- [Bypy](https://github.com/houtianze/bypy) - Python 客户端 for Baidu Yun (Personal 云 存储) 百度云/百度网盘Python客户端。 `MIT` `Python`
+- [Bypy](https://github.com/houtianze/bypy) - 百度网盘的 Python 客户端。 `MIT` `Python`
 - [Cloudreve](https://cloudreve.org/) - 文件管理和共享系统，支持多个存储供应商。 ([演示](https://demo.cloudreve.org), [源代码](https://github.com/cloudreve/cloudreve)) `GPL-3.0` `Docker/Go`
-- [Gcopy](https://github.com/llaoj/gcopy) - Gcopy 是一个自托管的  应用。 `MIT` `Docker`
+- [Gcopy](https://github.com/llaoj/gcopy) - 跨设备同步文本、截图和文件的剪贴板同步服务。 `MIT` `Docker`
 - [Git Annex](https://git-annex.branchable.com/) - 在计算机、服务器和外部驱动器之间进行文件同步。 ([源代码](https://git.joeyh.name/index.cgi/git-annex.git/)) `GPL-3.0` `Haskell`
 - [Kinto](https://kinto.readthedocs.org) - 极简 JSON 存储服务，支持同步与共享功能。 ([源代码](https://github.com/Kinto/kinto)) `Apache-2.0` `Python`
 - [Nextcloud](https://nextcloud.com/) - 从任何设备按照您的方式访问和共享您的文件、日历、联系人、邮件以及[更多](https://apps.nextcloud.com/)。 ([演示](https://try.nextcloud.com/), [源代码](https://github.com/nextcloud/server), [客户端](https://apps.nextcloud.com)) `AGPL-3.0` `PHP/deb`
-- [Ntfstool](https://github.com/ntfstool/ntfstool) - Ntfstool 是一个自托管的  应用。 `MIT` `Docker`
+- [Ntfstool](https://github.com/ntfstool/ntfstool) - macOS 上的免费开源 NTFS 读写工具，基于 Apple FSKit。 `MIT` `Docker`
 - [OpenCloud](https://docs.opencloud.eu/) - 文件共享与协作平台。 ([源代码](https://github.com/opencloud-eu/opencloud)) `Apache-2.0` `Docker/Go/Node.js`
 - [OpenSSH SFTP server](https://www.openssh.com/) - 安全文件传输程序。 ([源代码](https://cvsweb.openbsd.org/src/usr.bin/ssh?sort=File)) `BSD-2-Clause` `C/deb`
 - [ownCloud](https://owncloud.org/) - 一体化解决方案，用于保存、同步、查看、编辑和共享文件、日历、通讯录等。 ([源代码](https://github.com/owncloud/core), [客户端](https://github.com/owncloud/core/wiki/Apps)) `AGPL-3.0` `PHP/Docker/deb`
@@ -1960,13 +1956,13 @@ _相关: [协同办公](#协同办公)_
 - [EveryDocs](https://github.com/jonashellmann/everydocs-core) - 简单的文档管理系统，适用于个人使用，具备基本的数字化文档整理功能。 `GPL-3.0` `Docker/Ruby`
 - [Gotenberg](https://gotenberg.dev) - 面向开发者的 API，可与强大的工具（如 Chromium 和 LibreOffice）交互，将多种文档格式（HTML、Markdown、Word、Excel 等）转换为 PDF 文件等。 ([源代码](https://github.com/gotenberg/gotenberg)) `MIT` `Docker`
 - [I, Librarian](https://i-librarian.net) - 组织 PDF 论文和办公文档。它为学生以及工业和学术界的研究团队提供了许多额外功能。 ([演示](https://eu1.i-librarian.net/demo), [源代码](https://github.com/mkucej/i-librarian-free)) `GPL-3.0` `PHP`
-- [Lookscanned.io](https://github.com/rwv/lookscanned.io) - Lookscanned.io 是一个自托管的  应用。 `MIT` `Docker`
+- [Lookscanned.io](https://github.com/rwv/lookscanned.io) - 让 PDF 看起来像扫描件的网页工具。 `MIT` `Docker`
 - [Mayan EDMS](https://www.mayan-edms.com) - 电子文档管理系统，提供预览生成、OCR 识别和自动分类等功能。 ([源代码](https://gitlab.com/mayan-edms/mayan-edms)) `GPL-2.0` `Docker/K8S`
 - [OmniTools](https://omnitools.app/) - 强大的基于 Web 的日常工具集合（编码、图像/视频处理、PDF 操作或数字运算等）。 ([源代码](https://github.com/iib0011/omni-tools)) `MIT` `Docker`
-- [Open Resume](https://github.com/xitanggg/open-resume) - Open Resume 是一个自托管的  应用。 `MIT` `Docker`
+- [Open Resume](https://github.com/xitanggg/open-resume) - 强大的开源简历生成与解析工具。 `MIT` `Docker`
 - [OpenSign](https://www.opensignlabs.com) `⚠` - 文档签署软件（DocuSign 的替代品）。 ([源代码](https://github.com/opensignlabs/opensign)) `AGPL-3.0` `Node.js/Docker`
 - [Paperless-ngx](https://docs.paperless-ngx.com/) - 使用改进的界面扫描、索引和存档所有纸质文档（Paperless的分支）。 ([演示](https://demo.paperless-ngx.com/), [源代码](https://github.com/paperless-ngx/paperless-ngx)) `GPL-3.0` `Python/Docker`
-- [Papermark](https://papermark.io) - 开源 DocSend 替代品。支持文档分享、访问跟踪、自定义域名和链接到期设置。 ([源代码](https://github.com/mfts/papermark)) `AGPL-3.0` `TypeScript/Docker`
+- [Papermark](https://papermark.io) - 开源 DocSend 替代品，提供带分析统计与自定义域名的安全数据室。 ([源代码](https://github.com/mfts/papermark)) `AGPL-3.0` `TypeScript/Docker`
 - [Papermerge](https://papermerge.com) - 以扫描文档（电子档案）为中心的文档管理系统。具有类似于Dropbox/Google Drive的文件浏览功能。支持OCR、全文搜索、文本覆盖/选择。 ([源代码](https://github.com/papermerge/papermerge-core)) `Apache-2.0` `Docker/K8S`
 - [Papra](https://papra.app) - 极简的文档存储、管理和归档平台，旨在简单易用，人人可用。 ([演示](https://demo.papra.app/), [源代码](https://github.com/papra-hq/papra/)) `AGPL-3.0` `Docker`
 - [Pdf3md](https://github.com/murtaza-nasir/pdf3md) - 文档管理和自动化处理平台。 `MIT` `Docker`
@@ -1978,8 +1974,8 @@ _相关: [协同办公](#协同办公)_
 - [SimpleDMS](https://simpledms.eu) - 面向小企业的易用元数据驱动型开源文档管理系统，可自动完成大部分文档分类工作。 ([源代码](https://github.com/simpledms/simpledms), [客户端](https://simpledms.eu/en/product/integrations)) `AGPL-3.0` `Docker`
 - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - 本地部署的 Web 应用，可对 PDF 文件进行多种操作，如合并、拆分、格式转换和 OCR。 `Apache-2.0` `Docker/Java`
 - [Trwebocr](https://github.com/alisen39/TrWebOCR) - 文档管理和自动化处理平台。 `MIT` `Docker`
-- [Wizard](https://github.com/mylxsw/wizard) - Wizard 是一个自托管的  应用。 `MIT` `Docker`
-- [YAMLResume](https://yamlresume.dev) - YAMLResume 是一个自托管的  应用。 ([源代码](https://github.com/yamlresume/yamlresume)) `GPL-3.0` `Docker`
+- [Wizard](https://github.com/mylxsw/wizard) - 开源的文档管理工具，支持 Markdown、Swagger 与表格类文档。 `MIT` `Docker`
+- [YAMLResume](https://yamlresume.dev) - 用 YAML 编写简历的「代码化简历」工具。 ([源代码](https://github.com/yamlresume/yamlresume)) `GPL-3.0` `Docker`
 
 
 ### 文档管理 - 图书馆自动化系统（ILS）
@@ -2016,10 +2012,10 @@ _相关: [内容管理系统（CMS）](#内容管理系统（cms）), [档案和
 [电子书](https://en.wikipedia.org/wiki/Ebook)图书馆管理软件。
 
 - [Atsumeru](https://atsumeru.xyz) - 支持 Windows、Linux、macOS 和 Android 客户端的漫画/轻小说媒体服务器。 ([源代码](https://github.com/Atsumeru-xyz/Atsumeru), [客户端](https://atsumeru.xyz/guides/#how-does-it-work)) `MIT` `Java/Docker`
-- [BiblioReads](https://biblioreads.eu.org) - An Alternative 私有 Goodreads Front-End. ([源代码](https://github.com/nesaku/BiblioReads)) `GPL-3.0` `JavaScript`
+- [BiblioReads](https://biblioreads.eu.org) - 注重隐私的 Goodreads 替代前端。 ([源代码](https://github.com/nesaku/BiblioReads)) `GPL-3.0` `JavaScript`
 - [Bindery](https://github.com/jarynclouatre/bindery) - 监视文件夹的电子书和漫画转换工具。通过 kepubify 将 EPUB 转为 Kobo KEPUB、通过 Kindle Comic Converter 处理 CBZ/CBR/PDF，支持按设备配置、ComicInfo.xml 命名、章节合并为卷以及 Web 界面。 `MIT` `Docker`
-- [BookHaven](https://github.com/HrBingR/BookHaven) - RSS 订阅和新闻阅读器。 电子书和阅读管理平台。 `Apache-2.0` `Docker`
-- [BookHeaven](https://bookheaven.ggarrido.dev/) - BookHeaven 服务器 is a web app to 管理 your ebook 库. Compatible with OPDS, Koreader 同步 and a custom API for the BookHeaven Reader android app. ([源代码](https://github.com/BookHeaven/BookHeaven.Server)) `GPL-3.0` `HTML/Docker`
+- [BookHaven](https://github.com/HrBingR/BookHaven) - 基于浏览器的 EPUB 电子书阅读器。 `Apache-2.0` `Docker`
+- [BookHeaven](https://bookheaven.ggarrido.dev/) - 管理电子书库的 Web 应用，兼容 OPDS 与 KOReader 同步。 ([源代码](https://github.com/BookHeaven/BookHeaven.Server)) `GPL-3.0` `HTML/Docker`
 - [BookLogr](https://github.com/Mozzo1000/booklogr) - 轻松管理您的个人图书馆。 ([演示](https://demo.booklogr.app/)) `Apache-2.0` `Docker`
 - [Bookmark Plugin](https://github.com/luchenqun/bookmark-plugin) - 电子书管理和阅读平台。 `MIT` `Docker`
 - [Bookologia](https://github.com/blankresearch/Bookologia) - 电子书管理和阅读平台。 `MIT` `Docker`
@@ -2029,8 +2025,8 @@ _相关: [内容管理系统（CMS）](#内容管理系统（cms）), [档案和
 - [Calibre Web](https://github.com/janeczku/calibre-web) - 使用已有的 Calibre 数据库浏览、阅读和下载电子书。 `GPL-3.0` `Python`
 - [Calibre](https://calibre-ebook.com/) - 电子书库管理器，可以查看、转换和编目大多数主要电子书格式的电子书，并提供用于远程客户端的内置Web服务器。 ([演示](https://calibre-ebook.com/demo), [源代码](https://github.com/kovidgoyal/calibre)) `GPL-3.0` `Python/deb`
 - [Cashbook](https://github.com/DingDangDog/cashbook) - 电子书管理和阅读平台。 `MIT` `Docker`
-- [Codexa](https://github.com/thehijacker/codexa) - A 自托管 EPUB web reader with multi-用户 支持, OPDS browsing, KOReader 同步, and a built-in dictionary lookup — all in a single 轻量级 Node.js container. `MIT` `JavaScript`
-- [Comic Library Utilities](https://clucomics.org) - Digital comic curation app to read, 管理, edit, and 更新 库 of any size. ([源代码](https://github.com/allaboutduncan/clu-comics)) `GPL-3.0` `Python`
+- [Codexa](https://github.com/thehijacker/codexa) - 支持多用户、OPDS 浏览与 KOReader 同步的 EPUB 在线阅读器。 `MIT` `JavaScript`
+- [Comic Library Utilities](https://clucomics.org) - 自托管漫画库管理器，支持 CBR 转 CBZ、元数据编辑与下载自动化。 ([源代码](https://github.com/allaboutduncan/clu-comics)) `GPL-3.0` `Python`
 - [Digiread](https://ladigitale.dev/digiread/) `⚠` - 使用 Mozilla 的 Readability 清理在线页面和文章（文档为法语）。 ([源代码](https://codeberg.org/ladigitale/digiread)) `AGPL-3.0` `Node.js/PHP`
 - [Inkheart](https://gitlab.com/Nystik/inkheart) - 轻量级 PDF 库和阅读器。 `Apache-2.0` `Docker`
 - [IronCalc](https://www.ironcalc.com) - IronCalc 生态的核心引擎。 ([源代码](https://github.com/ironcalc/IronCalc)) `GPL-3.0` `Rust`
@@ -2040,16 +2036,16 @@ _相关: [内容管理系统（CMS）](#内容管理系统（cms）), [档案和
 - [Komga](https://komga.org) - 用于漫画/漫画书/BD的媒体服务器，具有API和OPDS支持，现代的Web界面可用于浏览库，以及Web阅读器。 ([源代码](https://github.com/gotson/komga)) `MIT` `Java/Docker`
 - [Legado](https://github.com/gedoor/legado) - Legado 3.0 Book Reader with 强大 controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。 `MIT` `Java`
 - [Librislog](https://github.com/codebude/librislog) - 简单的书籍追踪工具。 `MIT` `Python`
-- [LinguaCafe](https://simjanos-dev.github.io/LinguaCafeHome/) - LinguaCafe is a 自托管 software that helps language learners read foreign languages. ([源代码](https://github.com/simjanos-dev/LinguaCafe)) `MIT` `TypeScript`
-- [lurker](https://github.com/oppiliappan/lurker) - lurker 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Lute](https://github.com/LuteOrg/lute-v3) - Lute 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [MyBibliotheca](https://github.com/pickles4evaaaa/mybibliotheca) - 电子书和阅读管理平台。 物联网设备和智能家居管理平台。 `GPL-3.0` `Docker`
+- [LinguaCafe](https://simjanos-dev.github.io/LinguaCafeHome/) - 帮助语言学习者阅读外语材料的自托管工具。 ([源代码](https://github.com/simjanos-dev/LinguaCafe)) `MIT` `TypeScript`
+- [lurker](https://github.com/oppiliappan/lurker) - 可自托管的只读 Reddit 客户端。 `GPL-3.0` `Docker`
+- [Lute](https://github.com/LuteOrg/lute-v3) - 通过阅读学习语言的工具。 `GPL-3.0` `Docker`
+- [MyBibliotheca](https://github.com/pickles4evaaaa/mybibliotheca) - 记录阅读习惯、登记书籍并可视化个人书库的工具。 `GPL-3.0` `Docker`
 - [MyMangaDB](https://github.com/FabianRolfMatthiasNoll/MyMangaDB) `⚠` - 漫画收藏管理器，支持自动获取元数据、MyAnimeList 导入及详细的收藏统计。 `GPL-3.0` `Docker`
-- [Obskurnee](https://github.com/zblesk/obskurnee) - Obskurnee 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [Openreads](https://github.com/mateusz-bak/openreads) - 网站统计和数据分析平台。 电子书和阅读管理平台。 `Apache-2.0` `Docker`
-- [Storybook](https://storybook.js.org) - Storybook 是一个自托管的  应用。 ([源代码](https://github.com/storybookjs/storybook)) `GPL-3.0` `Docker`
+- [Obskurnee](https://github.com/zblesk/obskurnee) - 为读书会打造的配套应用。 `Apache-2.0` `Docker`
+- [Openreads](https://github.com/mateusz-bak/openreads) - 注重隐私的 Flutter 跨平台图书阅读记录应用。 `Apache-2.0` `Docker`
+- [Storybook](https://storybook.js.org) - 用于独立构建、文档化和测试 UI 组件的工具。 ([源代码](https://github.com/storybookjs/storybook)) `GPL-3.0` `Docker`
 - [Stump](https://www.stumpapp.dev) - 快速、支持 OPDS 的漫画、日漫和数字书籍服务器。 ([源代码](https://github.com/stumpapp/stump)) `MIT` `Rust`
-- [Tachidesk Server](https://github.com/Suwayomi/Tachidesk-Server) - Tachidesk Server 是一个自托管的  应用。 `MIT` `Docker`
+- [Tachidesk Server](https://github.com/Suwayomi/Tachidesk-Server) - Tachiyomi 的桌面端重写版本。 `MIT` `Docker`
 - [Tome](https://tome.bndct.sh) - 电子书和漫画库服务器，带 Web 阅读器、OPDS 和元数据抓取。KOReader 插件会记录每次阅读会话并双向同步阅读位置，提供连续阅读、阅读速度、热力图和单书统计。 ([源代码](https://github.com/bndct-devops/tome), [客户端](https://github.com/bndct-devops/tome/blob/main/docs/koreader-plugin.md)) `AGPL-3.0` `Docker`
 
 
@@ -2098,7 +2094,7 @@ _相关: [协同办公](#协同办公)_
 - [Cloudlog](https://magicbug.co.uk/cloudlog/) - 随时随地记录你的业余无线电联络。 ([源代码](https://github.com/magicbug/cloudlog)) `MIT` `PHP/Docker`
 - [Dozzle](https://dozzle.dev/) - Docker 容器的实时日志查看器，轻量级 Web 界面。 ([源代码](https://github.com/amir20/dozzle)) `GPL-3.0` `Docker`
 - [Emoncms](https://emoncms.org) - 集中式日志采集、分析和可视化平台。 ([源代码](https://github.com/emoncms/emoncms)) `GPL-3.0` `Docker`
-- [Fail2Ban-Report](https://github.com/SubleXBle/Fail2Ban-Report) - Fail2Ban-Report 是一个自托管的  应用。 `Apache-2.0` `Docker`
+- [Fail2Ban-Report](https://github.com/SubleXBle/Fail2Ban-Report) - Fail2Ban 日志过滤与封禁列表控制的 Web 仪表板。 `Apache-2.0` `Docker`
 - [Fluentd](https://www.fluentd.org/) - 统一日志层的数据收集器。 ([源代码](https://github.com/fluent/fluentd)) `Apache-2.0` `Ruby`
 - [Flume](https://flume.apache.org/) - 高效收集、聚合和传输大量日志数据的分布式、可靠服务。 ([源代码](https://github.com/apache/flume)) `Apache-2.0` `Java`
 - [Graylog](https://www.graylog.org) - 集中式日志管理平台，支持实时日志采集、搜索、分析和告警。 ([源代码](https://github.com/Graylog2/graylog2-server)) `GPL-3.0` `Docker`
@@ -2107,13 +2103,13 @@ _相关: [协同办公](#协同办公)_
 - [jetlog](https://github.com/pbogre/jetlog) - 个人飞行跟踪器和查看器。 `GPL-2.0` `Docker`
 - [Kubetail](https://www.kubetail.com) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/kubetail-org/kubetail)) `GPL-3.0` `Docker`
 - [Live Blog](https://www.sourcefabric.org/software/liveblog) - 集中式日志采集、分析和可视化平台。 ([源代码](https://github.com/liveblog/liveblog)) `GPL-3.0` `Docker`
-- [Logchef](https://logchef.app/) - 轻量级, single-binary log 分析 界面 for ClickHouse, focused on 高性能 querying and 可视化。 ([源代码](https://github.com/mr-karan/logchef)) `GPL-3.0` `Go`
+- [Logchef](https://logchef.app/) - 面向 ClickHouse、VictoriaLogs 与 Loki 的自托管日志分析平台。 ([源代码](https://github.com/mr-karan/logchef)) `GPL-3.0` `Go`
 - [Logdy](https://logdy.dev) - 集中式日志采集、分析和可视化平台。 ([源代码](https://github.com/logdyhq/logdy-core)) `Apache-2.0` `Docker`
 - [Loki](https://grafana.com/oss/loki/) - 日志聚合系统，设计用于存储和查询所有应用和基础设施的日志。 ([源代码](https://github.com/grafana/loki)) `AGPL-3.0` `Go`
 - [LubeLogger](https://lubelogger.com) - 基于 Web 的车辆维护与燃油里程追踪工具。 ([演示](https://github.com/hargata/lubelog?tab=readme-ov-file#demo), [源代码](https://github.com/hargata/lubelog)) `MIT` `Docker/K8S/C#`
 - [Mbin](https://joinmbin.org) - 集中式日志采集、分析和可视化平台。 ([源代码](https://github.com/MbinOrg/mbin)) `GPL-3.0` `Docker`
 - [Openchangelog](https://openchangelog.com) - 集中式日志采集、分析和可视化平台。 ([源代码](https://github.com/JonasHiltl/openchangelog)) `GPL-3.0` `Docker`
-- [Parseable](https://parseable.com) - Parseable 是一个自托管的  应用。 ([源代码](https://github.com/parseablehq/parseable)) `GPL-3.0` `Docker`
+- [Parseable](https://parseable.com) - 基于数据湖架构、使用 Rust 编写的统一可观测性平台。 ([源代码](https://github.com/parseablehq/parseable)) `GPL-3.0` `Docker`
 - [reaction](https://reaction.ppom.me/) - 轻量级守护进程，扫描程序输出中的重复模式并自动采取相应措施。 ([源代码](https://framagit.org/ppom/reaction)) `AGPL-3.0` `Rust`
 - [rsyslog](https://www.rsyslog.com/) - 超快的日志处理系统。 ([源代码](https://github.com/rsyslog/rsyslog)) `GPL-3.0` `C`
 - [SmokePing](https://http://www.smokeping.org) - 服务器和服务的监控与告警平台。 ([源代码](https://github.com/oetiker/SmokePing)) `GPL-3.0` `Docker`
@@ -2215,13 +2211,13 @@ _相关: [流媒体 - 视频流媒体](#流媒体---视频流媒体), [流媒体
 - [MediaMTX](https://mediamtx.org) - 开箱即用、零依赖的实时媒体服务器与代理，支持通过 SRT、WebRTC、RTSP、RTMP、HLS、MPEG-TS、RTP 发布、读取、录制、回放和路由音视频流。 ([源代码](https://github.com/bluenviron/mediamtx), [客户端](https://mediamtx.org/docs/kickoff/introduction)) `MIT` `Go/Docker`
 - [Meelo](https://github.com/Arthi-chaud/Meelo) - 面向收藏家和音乐狂热者的个人音乐服务器。 `GPL-3.0` `Docker`
 - [MistServer](https://mistserver.org/) - 适用于任何设备和格式的公共领域流媒体服务器。 ([源代码](https://github.com/DDVTECH/mistserver)) `Unlicense` `C++`
-- [Netv](https://github.com/jvdillon/netv) - Netv 是一个自托管的  应用。 `MIT` `Docker`
+- [Netv](https://github.com/jvdillon/netv) - 极简自托管 IPTV Web 界面，支持 GPU 转码、EPG、VOD、Chromecast 与 AI 超分。 `MIT` `Docker`
 - [NymphCast](http://nyanko.ws/nymphcast.php) - 将您选择的支持Linux的硬件转换为电视或音响的音频和视频源（替代品Chromecast）。 ([源代码](https://github.com/MayaPosch/NymphCast)) `BSD-3-Clause` `C++`
 - [RelayTV](https://relaytv.app) - 将连接电视的 Linux 主机变成本地播放端点。可从手机发送链接、浏览 Jellyfin 或 Emby 媒体库、播放 IPTV 频道，并通过 Home Assistant 或 HTTP 控制播放（Chromecast 的替代品）。 ([源代码](https://github.com/mcgeezy/relaytv), [客户端](https://github.com/mcgeezy/relaytv-android)) `GPL-3.0` `Docker`
 - [Rygel](https://gnome.pages.gitlab.gnome.org/rygel/) - UPnP AV 媒体服务器，可轻松共享音频、视频和图片。媒体播放器软件可通过 Rygel 变为 MediaRenderer，并可被 UPnP 或 DLNA 控制器远程控制。 ([源代码](https://gitlab.gnome.org/GNOME/rygel/)) `LGPL-2.1` `C`
 - [Stash](https://stashapp.cc) - 一个基于Web的成人媒体库组织器和播放器，具有自动标记和元数据抓取支持。 ([源代码](https://github.com/stashapp/stash)) `AGPL-3.0` `Docker/Go`
-- [Stationarr](https://github.com/rroy676/Stationarr) - Stationarr 是一个自托管的  应用。 `MIT` `Docker`
-- [Tv](https://github.com/Guovin/TV) - Tv 是一个自托管的  应用。 `MIT` `Docker`
+- [Stationarr](https://github.com/rroy676/Stationarr) - 支持多源 EPG 匹配的 M3U 播放列表导入、编辑与服务工具。 `MIT` `Docker`
+- [Tv](https://github.com/Guovin/TV) - 自动采集、校验、测速并生成 IPTV 播放源的工具，支持 M3U/TXT/API 输出。 `MIT` `Docker`
 - [µStreamer](https://github.com/pikvm/ustreamer) - 轻量级且非常快速的服务器，用于从任何V4L2设备向网络传输MJPEG视频。 `GPL-3.0` `C/deb`
 - [üWave](https://u-wave.net/) `⚠` - 自托管的协作式听歌平台。用户轮流播放来自各种媒体源（如YouTube和SoundCloud）的媒体内容，包括歌曲、演讲、游戏视频或其他任何内容。 ([演示](https://wlk.yt/), [源代码](https://github.com/u-wave)) `MIT` `Node.js`
 
@@ -2234,94 +2230,93 @@ _相关: [流媒体 - 视频流媒体](#流媒体---视频流媒体), [流媒体
 
 _相关: [视频监控](#视频监控), [流媒体 - 多媒体流媒体](#流媒体---多媒体流媒体), [相册](#相册), [媒体管理](#媒体管理)_
 
-- [Agregarr](https://github.com/agregarr/agregarr) - Agregarr is a Plex Collections 管理器 that keeps your Home and Recommended fresh by frequently updating it with collections from various sources。 `GPL-3.0` `TypeScript`
-- [Aurral](https://aurral.org) - The best in 开源 音乐 discovery. ([源代码](https://github.com/lklynet/aurral)) `GPL-3.0` `JavaScript`
+- [Agregarr](https://github.com/agregarr/agregarr) - Plex 合集管理器，定期用各类来源的合集更新首页与推荐内容。 `GPL-3.0` `TypeScript`
+- [Aurral](https://aurral.org) - 在自己的服务器上发现、获取并播放音乐的工具。 ([源代码](https://github.com/lklynet/aurral)) `GPL-3.0` `JavaScript`
 - [AuthPortal](https://github.com/modom-ofn/auth-portal) - 身份认证和访问控制解决方案。 HTTP 反向代理和流量管理工具。 `GPL-3.0` `Docker`
 - [Auto Bangumi](https://github.com/EstrellaXD/Auto_Bangumi) - AutoBangumi - 全自动追番工具。 `MIT` `Python/Docker`
 - [Bililiverecorder](https://github.com/BililiveRecorder/BililiveRecorder) - 录播姬 | mikufans 生放送录制。 `MIT` `C#`
 - [Briefing](https://brie.fi/ng) - 即时通讯和社交平台。 ([源代码](https://github.com/holtwick/briefing)) `Apache-2.0` `Docker`
-- [Cinephage](https://github.com/MoldyTaint/Cinephage) - The AIO solution to your 自托管 媒体 gathering needs。 `GPL-3.0` `TypeScript`
-- [Cleanuparr](https://github.com/Cleanuparr/Cleanuparr) - Advanced 下载 管理器 for the Servarr ecosystem。 `GPL-3.0` `C#`
+- [Cinephage](https://github.com/MoldyTaint/Cinephage) - 一站式自托管影视资源聚合与管理工具。 `GPL-3.0` `TypeScript`
+- [Cleanuparr](https://github.com/Cleanuparr/Cleanuparr) - 面向 Servarr 生态的高级下载管理工具。 `GPL-3.0` `C#`
 - [Clipable](https://github.com/clipable/clipable) - A 简单, 自托管, alternative to Streamable。 `MIT` `Go`
-- [CouchTube](https://couchtube.fly.dev/) - 📺 A 自托管, YouTube based application that recreates the feel of a 电视剧 channel. CouchTube schedules YouTube 视频 playback dynamically from 用户-defined channel lists. 自定义, 分享, and submit JSON-based playlists to make CouchTube your own!。 ([源代码](https://github.com/ozencb/couchtube)) `GPL-3.0` `Go`
+- [CouchTube](https://couchtube.fly.dev/) - 基于 YouTube 的自托管应用，模拟电视频道般的播放体验。 ([源代码](https://github.com/ozencb/couchtube)) `GPL-3.0` `Go`
 - [CyTube](https://github.com/calzoneman/sync) - 同步媒体、聊天等，支持任意数量的频道。 ([演示](https://cytu.be)) `MIT` `Node.js`
-- [DeepSubX](https://github.com/garanda21/deepsubx) - DeepSubX 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [DeepSubX](https://github.com/garanda21/deepsubx) - 使用 DeepL API 自动翻译和提取视频字幕的 Docker 应用，支持 Plex 集成。 `GPL-3.0` `Docker`
 - [Digicut](https://ladigitale.dev/digicut/) - 使用 FFMPEG.wasm 剪辑音频和视频文件（文档为法语）。 ([源代码](https://codeberg.org/ladigitale/digicut)) `AGPL-3.0` `Node.js`
 - [Digimerge](https://ladigitale.dev/digimerge/) - 直接在浏览器中组装音频和视频文件（文档为法语）。 ([演示](https://ladigitale.dev/digimerge/), [源代码](https://codeberg.org/ladigitale/Digimerge)) `AGPL-3.0` `Node.js`
 - [Digiview](https://ladigitale.dev/digiview/) `⚠` - 以无干扰的界面查看 YouTube 视频（法语文档）. ([演示](https://ladigitale.dev/digiview/), [源代码](https://codeberg.org/ladigitale/digiview)) `AGPL-3.0` `Node.js/PHP`
-- [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr) - Dispatcharr 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Dongguatv](https://github.com/EdNovas/dongguaTV) - Dongguatv 是一个自托管的  应用。 `MIT` `Docker`
+- [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr) - IPTV 与媒体流管理工具。 `GPL-3.0` `Docker`
+- [Dongguatv](https://github.com/EdNovas/dongguaTV) - E视界，基于 TMDb 与 MacCMS 采集源的影视聚合播放器。 `MIT` `Docker`
 - [DVinyl](https://github.com/Kyonew/DVinyl) `⚠` - 面向实体介质（黑胶、CD、磁带、书籍、电影和电子游戏）的现代收藏管理工具。 `MIT` `Node.js/Docker`
 - [Fireshare](https://fireshare.net) - 游戏服务器托管和管理平台。 ([源代码](https://github.com/ShaneIsrael/fireshare)) `GPL-3.0` `Docker`
-- [Fladder](https://donutware.github.io/Fladder/) - Fladder 是一个自托管的  应用。 ([源代码](https://github.com/DonutWare/Fladder)) `GPL-3.0` `Docker`
+- [Fladder](https://donutware.github.io/Fladder/) - 基于 Flutter 的跨平台 Jellyfin 客户端。 ([源代码](https://github.com/DonutWare/Fladder)) `GPL-3.0` `Docker`
 - [Flox](https://simounet.github.io/flox/) - Flox 是一个自托管的  应用。 ([源代码](https://github.com/Simounet/flox)) `GPL-3.0` `Docker`
-- [Frames](https://github.com/eleven-am/frames) - Frames 是一个自托管的  应用。 `MIT` `Docker`
-- [Games on Whales](https://games-on-whales.github.io/wolf/stable/) - 容器化部署和管理工具。 游戏服务器托管和管理平台。 ([源代码](https://github.com/games-on-whales/wolf)) `GPL-3.0` `Docker`
-- [Guardian](https://github.com/HydroshieldMKII/Guardian) - Guardian 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Frames](https://github.com/eleven-am/frames) - 基于 React 与 NestJS 构建的现代视频点播服务。 `MIT` `Docker`
+- [Games on Whales](https://games-on-whales.github.io/wolf/stable/) - 在 Docker 中运行并通过流式传输访问虚拟桌面和游戏。 ([源代码](https://github.com/games-on-whales/wolf)) `GPL-3.0` `Docker`
+- [Guardian](https://github.com/HydroshieldMKII/Guardian) - Plex Media Server 的访问控制层，可审批设备并限制并发流。 `GPL-3.0` `Docker`
 - [HomeTube](https://hometube.latentnoise.dev) `⚠` - 可将 1700 多个网站的视频和播放列表下载到 Plex 或 Jellyfin 媒体库的 Web 界面，支持质量选择、SponsorBlock 跳过赞助、字幕、片段裁剪和稳健的播放列表同步。 ([源代码](https://github.com/EgalitarianMonkey/hometube)) `AGPL-3.0` `Python/Docker`
 - [Invidious](https://github.com/iv-org/invidious) `⚠` - 替代YouTube前端。 ([演示](https://docs.invidious.io/instances/)) `AGPL-3.0` `Docker/Crystal`
 - [iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) `⚠` - 阻止和跳过赞助内容，同时在 YouTube 上静音和跳过广告。 `GPL-3.0` `Docker/Python`
 - [Jellyfin Rewind](https://jellyfin-rewind.chaphasilor.xyz) - 开源媒体服务器。 ([源代码](https://github.com/Chaphasilor/jellyfin-rewind)) `GPL-3.0` `Docker`
 - [Jellyswarrm](https://github.com/LLukas22/Jellyswarrm) - 将你的所有 Jellyfin 服务器汇聚在一起。 `GPL-3.0` `Rust`
-- [Jellysweep](https://github.com/jon4hz/jellysweep) - 🧹 Jellysweep is a smart cleanup 工具 for your Jellyfin 媒体 服务器。 `GPL-3.0` `Go`
+- [Jellysweep](https://github.com/jon4hz/jellysweep) - 针对 Jellyfin 媒体服务器的智能清理工具。 `GPL-3.0` `Go`
 - [Kerkerker](https://github.com/unilei/kerkerker) - 🎬 这是壳儿 - 影视聚合平台 - 豆瓣集成/多源切换/智能匹配 | Next.js + TypeScript | Docker 部署 | Vercel 部署。 `MIT` `TypeScript`
 - [LANCommander](https://lancommander.app) - 游戏服务器托管和管理平台。 ([源代码](https://github.com/LANCommander/LANCommander)) `GPL-3.0` `Docker`
 - [Livego](https://github.com/gwuhaolin/livego) - Live 视频 流媒体 服务器 in golang。 `MIT` `Go`
-- [Loops](https://joinloops.org) - The federated short 视频 sharing platform. ([源代码](https://github.com/joinloops/loops-server)) `GPL-3.0` `PHP`
-- [Lunarr Go](https://github.com/lunarr-app/lunarr-go) - Lunarr Go 是一个自托管的  应用。 `MIT` `Docker`
-- [m3u-editor](https://github.com/m3ue/m3u-editor) - m3u-editor 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Loops](https://joinloops.org) - 联邦式短视频分享平台。 ([源代码](https://github.com/joinloops/loops-server)) `GPL-3.0` `PHP`
+- [Lunarr Go](https://github.com/lunarr-app/lunarr-go) - Plex 替代方案的自托管媒体流媒体服务器。 `MIT` `Docker`
+- [m3u-editor](https://github.com/m3ue/m3u-editor) - 功能完整的自托管 IPTV 播放列表与 EPG 管理器。 `GPL-3.0` `Docker`
 - [Maintainerr](https://maintainerr.info) - 基于规则的媒体库维护工具，为 Plex、Jellyfin 和 Emby 自动清理媒体。 ([源代码](https://github.com/Maintainerr/Maintainerr)) `MIT` `Docker/K8S`
-- [Materialious](https://materialio.us) - Materialious 是一个自托管的  应用。 ([源代码](https://github.com/Materialious/Materialious)) `GPL-3.0` `Docker`
+- [Materialious](https://materialio.us) - 面向 YouTube 与 Invidious 的 Material Design 风格客户端。 ([源代码](https://github.com/Materialious/Materialious)) `GPL-3.0` `Docker`
 - [MediaCMS](https://mediacms.io) - 现代化、功能完善的开源视频与媒体 CMS，基于 Python/Django/React 开发，提供 REST API。 ([源代码](https://github.com/mediacms-io/mediacms)) `AGPL-3.0` `Python/Docker`
-- [Medialytics](https://github.com/Drewpeifer/medialytics) - Medialytics 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [MediaLyze](https://www.medialyze.app) - MediaLyze 是一个自托管的  应用。 ([源代码](https://github.com/frederikemmer/MediaLyze)) `GPL-3.0` `Docker`
-- [MediaManager](https://github.com/maxdorninger/MediaManager) - MediaManager 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Medialytics](https://github.com/Drewpeifer/medialytics) - 展示 Plex Media Server 内容统计信息的分析工具。 `GPL-3.0` `Docker`
+- [MediaLyze](https://www.medialyze.app) - 面向大型媒体库的自托管媒体分析工具。 ([源代码](https://github.com/frederikemmer/MediaLyze)) `GPL-3.0` `Docker`
+- [MediaManager](https://github.com/maxdorninger/MediaManager) - 现代化的自托管媒体库管理系统。 `GPL-3.0` `Docker`
 - [Meet](https://visio.numerique.gouv.fr) - 即时通讯和社交平台。 ([源代码](https://github.com/suitenumerique/meet)) `GPL-3.0` `Docker`
-- [Mydia](https://github.com/getmydia/mydia) - Mydia 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [nodecast-tv](https://github.com/technomancer702/nodecast-tv) - nodecast-tv 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Nzb DAV](https://github.com/nzbdav-dev/nzbdav) - Nzb DAV 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Omoide](https://github.com/EinAeffchen/Omoide) - AI 驱动的智能应用和智能体平台。 电子书和阅读管理平台。 `GPL-3.0` `Docker`
-- [OpenCut](https://opencut.app) - OpenCut 是一个自托管的  应用。 ([源代码](https://github.com/OpenCut-app/OpenCut)) `GPL-3.0` `Docker`
-- [OpenTogetherTube](https://opentogethertube.com) - OpenTogetherTube 是一个自托管的  应用。 ([源代码](https://github.com/dyc3/opentogethertube)) `GPL-3.0` `Docker`
+- [Mydia](https://github.com/getmydia/mydia) - 基于 Phoenix LiveView 构建的个人媒体管理助手。 `GPL-3.0` `Docker`
+- [nodecast-tv](https://github.com/technomancer702/nodecast-tv) - 在浏览器中通过 Xtream Codes 或 M3U 源观看直播电视、电影和剧集的应用。 `GPL-3.0` `Docker`
+- [Nzb DAV](https://github.com/nzbdav-dev/nzbdav) - 通过 WebDAV 与 SABnzbd 兼容 API 提供 Usenet 流媒体访问。 `GPL-3.0` `Docker`
+- [Omoide](https://github.com/EinAeffchen/Omoide) - 免费开源的媒体管理器，支持人脸检测与媒体库管理。 `GPL-3.0` `Docker`
+- [OpenCut](https://opencut.app) - 开源的 CapCut 视频剪辑替代工具。 ([源代码](https://github.com/OpenCut-app/OpenCut)) `GPL-3.0` `Docker`
+- [OpenTogetherTube](https://opentogethertube.com) - 与朋友一起在线观看视频的同步播放工具。 ([源代码](https://github.com/dyc3/opentogethertube)) `GPL-3.0` `Docker`
 - [OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine) - 具有亚秒级延迟的流媒体服务器。 ([演示](https://demo.ovenplayer.com)) `AGPL-3.0` `C++/Docker`
 - [Owncast](https://owncast.online/) - 去中心化的单用户实时视频流和聊天服务器，用于运行类似于主流选项的自己的实时流。 ([源代码](https://github.com/owncast/owncast)) `MIT` `Go`
-- [PASTA](https://www.pastatool.com) - PASTA 是一个自托管的  应用。 ([源代码](https://github.com/cglatot/pasta)) `GPL-3.0` `Docker`
+- [PASTA](https://www.pastatool.com) - Plex 的音轨与字幕轨道切换工具。 ([源代码](https://github.com/cglatot/pasta)) `GPL-3.0` `Docker`
 - [PeerTube](https://joinpeertube.org/en/) - 使用P2P（BitTorrent）直接在Web浏览器中进行的分散式视频流平台。 ([源代码](https://github.com/Chocobozzz/PeerTube)) `AGPL-3.0` `Node.js`
-- [Petio](https://petio.tv) - Petio 是一个自托管的  应用。 ([源代码](https://github.com/petio-team/petio)) `MIT` `Docker`
+- [Petio](https://petio.tv) - 面向媒体服务器的请求、发现与评论平台。 ([源代码](https://github.com/petio-team/petio)) `MIT` `Docker`
 - [Piped](https://piped.video) - 注重隐私的 YouTube 前端，无广告和数据追踪。 ([源代码](https://github.com/TeamPiped/Piped)) `GPL-3.0` `Docker`
-- [Pixelfin](https://github.com/nothing2obvi/pixelfin) - Pixelfin 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Plex Rewind](https://github.com/RaunoT/plex-rewind) - Plex Rewind 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [RadaRec](https://github.com/TheWicklowWolf/RadaRec) - RadaRec 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Pixelfin](https://github.com/nothing2obvi/pixelfin) - Jellyfin 海报与图片检查工具。 `GPL-3.0` `Docker`
+- [Plex Rewind](https://github.com/RaunoT/plex-rewind) - 以美观有条理的方式呈现 Plex/Jellyfin 用户统计与观影习惯。 `GPL-3.0` `Docker`
+- [RadaRec](https://github.com/TheWicklowWolf/RadaRec) - 基于 TMDB 根据已选 Radarr 电影提供推荐与发现功能的工具。 `GPL-3.0` `Docker`
 - [Rapidbay](https://github.com/hauxir/rapidbay/) - 支持在浏览器或 Chromecast/AppleTV/智能电视中搜索和播放种子视频的流媒体服务/种子客户端。 `MIT` `Python/Docker`
-- [Reclip](https://github.com/averygan/reclip) - Reclip 是一个自托管的  应用。 `MIT` `Docker`
+- [Reclip](https://github.com/averygan/reclip) - 轻量级自托管媒体下载器，支持从大量网站下载视频。 `MIT` `Docker`
 - [Restreamer](https://datarhei.github.io/restreamer/) - 无需流媒体服务商，即可在你的网站上访问 H.264 实时视频流。 ([源代码](https://github.com/datarhei/restreamer)) `Apache-2.0` `Node.js/Docker`
-- [Riven](https://riven.tv) - Riven 是一个自托管的  应用。 ([源代码](https://github.com/rivenmedia/riven)) `GPL-3.0` `Docker`
-- [Seanime](https://seanime.app) - Seanime 是一个自托管的  应用。 ([源代码](https://github.com/5rahim/seanime)) `GPL-3.0` `Docker`
-- [SeerrBridge](https://soluify.com) - SeerrBridge 是一个自托管的  应用。 ([源代码](https://github.com/Woahai321/SeerrBridge)) `Apache-2.0` `Docker`
+- [Riven](https://riven.tv) - 轻松管理你的媒体库。 ([源代码](https://github.com/rivenmedia/riven)) `GPL-3.0` `Docker`
+- [Seanime](https://seanime.app) - 提供 Web 界面与桌面应用的动漫和漫画媒体服务器。 ([源代码](https://github.com/5rahim/seanime)) `GPL-3.0` `Docker`
+- [SeerrBridge](https://soluify.com) - 将 Jellyseerr/Overseerr 与 DebridMediaManager 集成以自动获取电影种子。 ([源代码](https://github.com/Woahai321/SeerrBridge)) `Apache-2.0` `Docker`
 - [SRS](https://ossrs.io/) - 一个简单、高效和实时的视频服务器，支持RTMP、WebRTC、HLS、HTTP-FLV和SRT。 ([源代码](https://github.com/ossrs/srs)) `MIT` `Docker/C++`
-- [Streamystats](https://github.com/fredrikburmester/streamystats) - Streamystats 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Subatic](https://subatic.com) - Subatic 是一个自托管的  应用。 ([源代码](https://github.com/orthdron/subatic)) `GPL-3.0` `Docker`
-- [SuggestArr](https://giuseppe99barchetta.github.io/SuggestArr/) - SuggestArr 是一个自托管的  应用。 ([源代码](https://github.com/giuseppe99barchetta/SuggestArr)) `GPL-3.0` `Docker`
+- [Streamystats](https://github.com/fredrikburmester/streamystats) - 为 Jellyfin 提供播放统计与数据可视化的分析服务。 `GPL-3.0` `Docker`
+- [Subatic](https://subatic.com) - 极简的可扩展视频托管站点。 ([源代码](https://github.com/orthdron/subatic)) `GPL-3.0` `Docker`
+- [SuggestArr](https://giuseppe99barchetta.github.io/SuggestArr/) - 根据 Jellyfin、Plex 或 Emby 近期观看记录自动向 Overseerr 请求推荐媒体的工具。 ([源代码](https://github.com/giuseppe99barchetta/SuggestArr)) `GPL-3.0` `Docker`
 - [SyncTube](https://github.com/RblSb/SyncTube) - 轻量级且非常简单设置的 CyTube 替代方案，用于与朋友一起观看视频和聊天。 `MIT` `Node.js/Haxe`
-- [Synctv](https://github.com/synctv-org/synctv) - Synctv 是一个自托管的  应用。 `MIT` `Docker`
+- [Synctv](https://github.com/synctv-org/synctv) - 支持同步观看、影院模式与直播的流媒体服务。 `MIT` `Docker`
 - [Tiramisu](https://github.com/MrRobotoGit/tiramisu) - 带 FUSE 虚拟文件系统的 BitTorrent 引擎，可将种子内容直接流式传输到 Plex/Jellyfin 而无需下载（Real-Debrid 的替代品）。 `GPL-2.0` `Go/Docker`
-- [Tracearr](https://www.tracearr.com) - Tracearr 是一个自托管的  应用。 ([源代码](https://github.com/connorgallopo/Tracearr)) `GPL-3.0` `Docker`
-- [Trackly](https://github.com/7eventy7/trackly) - Trackly 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Trailarr](https://nandyalu.github.io/trailarr/) - Trailarr 是一个自托管的  应用。 ([源代码](https://github.com/nandyalu/trailarr)) `GPL-3.0` `Docker`
+- [Tracearr](https://www.tracearr.com) - 实时监控 Plex、Jellyfin 与 Emby，跟踪播放流并检测账号共享。 ([源代码](https://github.com/connorgallopo/Tracearr)) `GPL-3.0` `Docker`
+- [Trailarr](https://nandyalu.github.io/trailarr/) - 为媒体库下载并管理预告片的自托管应用。 ([源代码](https://github.com/nandyalu/trailarr)) `GPL-3.0` `Docker`
 - [Tube Archivist](https://tubearchivist.com/) `⚠` - 整理、搜索和享受您的YouTube收藏。通过元数据索引和用户友好的界面订阅、下载和跟踪已观看内容。 ([源代码](https://github.com/tubearchivist/tubearchivist), [客户端](https://docs.tubearchivist.com/faq/#how-do-i-import-my-videos-to-emby-plex-jellyfin-kodi)) `GPL-3.0` `Docker`
 - [Tube](https://git.mills.io/prologic/tube) - 类似 Youtube（_无审查且不含您不需要的功能！_）的视频共享应用，使用 Go 编写，还支持自动转码为 MP4 H.265 AAC、多个合集和 RSS 订阅。 `MIT` `Go`
-- [Tubetube](https://github.com/MattBlackOnly/TubeTube) - Tubetube 是一个自托管的  应用。 `MIT` `Docker`
-- [Tunarr](https://tunarr.com/) - Tunarr 是一个自托管的  应用。 ([源代码](https://github.com/chrisbenincasa/tunarr)) `GPL-3.0` `Docker`
-- [TVHeadend](https://tvheadend.org) - TVHeadend 是一个自托管的  应用。 ([源代码](https://github.com/tvheadend/tvheadend)) `GPL-3.0` `Docker`
-- [Unpackerr](https://unpackerr.zip) - Unpackerr 是一个自托管的  应用。 ([源代码](https://github.com/Unpackerr/unpackerr)) `GPL-3.0` `Docker`
+- [Tubetube](https://github.com/MattBlackOnly/TubeTube) - 基于 yt-dlp 的 YouTube 视频下载工具。 `MIT` `Docker`
+- [Tunarr](https://tunarr.com/) - 将 Plex、Jellyfin、Emby 的本地媒体编排为经典电视频道般的 IPTV 体验。 ([源代码](https://github.com/chrisbenincasa/tunarr)) `GPL-3.0` `Docker`
+- [TVHeadend](https://tvheadend.org) - Linux 上领先的电视流媒体服务器，支持 ATSC、DVB、IPTV、SAT>IP 等输入源。 ([源代码](https://github.com/tvheadend/tvheadend)) `GPL-3.0` `Docker`
+- [Unpackerr](https://unpackerr.zip) - 为 Radarr、Sonarr、Lidarr、Readarr 解压下载内容并在导入后删除压缩包。 ([源代码](https://github.com/Unpackerr/unpackerr)) `GPL-3.0` `Docker`
 - [VideoLAN Client (VLC)](https://www.videolan.org/) - 跨平台的多媒体播放器客户端和服务器，支持大多数多媒体文件以及DVD、音频CD、VCD和各种流媒体协议。 ([源代码](https://code.videolan.org/videolan/vlc)) `GPL-2.0` `C/deb`
-- [ViniPlay](https://github.com/ardoviniandrea/ViniPlay) - ViniPlay 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [WatchState](https://github.com/arabcoders/watchstate) - WatchState 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [ViniPlay](https://github.com/ardoviniandrea/ViniPlay) - 自托管 IPTV 与 VOD 流媒体平台，支持 M3U/Xtream 播放列表与 EPG。 `Apache-2.0` `Docker`
+- [WatchState](https://github.com/arabcoders/watchstate) - 自托管服务，用于同步 Plex、Jellyfin 与 Emby 的播放进度，无需依赖第三方服务。 `GPL-3.0` `Docker`
 - [Youlag](https://github.com/civilblur/youlag) - RSS 订阅和新闻阅读器。 `GPL-3.0` `Docker`
-- [YT-DLP Web Player](https://github.com/Matszwe02/ytdlp_web_player) - YT-DLP Web Player 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Yt Dlp](https://github.com/yt-dlp/yt-dlp) - Yt Dlp 是一个自托管的  应用。 `MIT` `Docker`
-- [Yyets Flutter](https://github.com/Vove7/yyets_flutter) - Yyets Flutter 是一个自托管的  应用。 `MIT` `Docker`
-- [Yyetsbot](https://github.com/tgbot-collection/YYeTsBot) - Yyetsbot 是一个自托管的  应用。 `MIT` `Docker`
+- [YT-DLP Web Player](https://github.com/Matszwe02/ytdlp_web_player) - 由 yt-dlp 驱动的在线视频播放器。 `GPL-3.0` `Docker`
+- [Yt Dlp](https://github.com/yt-dlp/yt-dlp) - 功能丰富的命令行音视频下载工具。 `MIT` `Docker`
+- [Yyets Flutter](https://github.com/Vove7/yyets_flutter) - 使用 Flutter 开发的人人影视客户端（API 已停用）。 `MIT` `Docker`
+- [Yyetsbot](https://github.com/tgbot-collection/YYeTsBot) - 人人影视机器人与网站，收录人人影视全部资源及网友网盘分享。 `MIT` `Docker`
 
 
 ### 流媒体 - 音频流媒体
@@ -2335,7 +2330,7 @@ _相关: [媒体管理](#媒体管理)_
 - [Algermusicplayer](https://github.com/algerkong/AlgerMusicPlayer) - 一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制。 `MIT` `TypeScript`
 - [Ampache](https://ampache.org/) - Web 基础的音频/视频流应用。 ([演示](https://play.dogmazic.net/), [源代码](https://github.com/ampache/ampache)) `AGPL-3.0` `PHP`
 - [Auddly Server](https://github.com/Wellenline/auddly-server) - 简单 自托管 音乐 流媒体 服务器。 `MIT` `TypeScript/Docker`
-- [AudioBookRequest](https://github.com/markbeep/AudioBookRequest/wiki/) - Minimal and 轻量级 audiobook request 管理/wishlist for Plex/Audiobookshelf/Jellyfin。 ([源代码](https://github.com/markbeep/AudioBookRequest)) `GPL-3.0` `Python`
+- [AudioBookRequest](https://github.com/markbeep/AudioBookRequest/wiki/) - 轻量级有声书请求与愿望单管理工具，支持 Plex、Audiobookshelf 与 Jellyfin。 ([源代码](https://github.com/markbeep/AudioBookRequest)) `GPL-3.0` `Python`
 - [Audiobookshelf App](https://github.com/advplyr/audiobookshelf-app) - 自托管有声书和播客服务器。 `MIT` `Docker`
 - [Audiobookshelf](https://www.audiobookshelf.org/) - 有声书和播客服务器。支持所有音频格式流式播放，跨设备同步进度。配有开源 Android 和 iOS 应用。 ([源代码](https://github.com/advplyr/audiobookshelf), [客户端](https://github.com/advplyr/audiobookshelf-app)) `GPL-3.0` `Docker/deb/Node.js`
 - [Audioserve](https://github.com/izderadicka/audioserve) - 简单的个人服务器，用于从目录中提供音频文件（有声书、音乐、播客等）。专注于简单性，支持在客户端之间同步播放位置。 `MIT` `Rust`
@@ -2343,65 +2338,63 @@ _相关: [媒体管理](#媒体管理)_
 - [Beets](https://beets.io/) - 音乐库管理器和MusicBrainz标签编辑器（命令行和Web界面）。 ([源代码](https://github.com/beetbox/beets)) `MIT` `Python/deb`
 - [Black Candy](https://github.com/blackcandy-org/blackcandy) - 音乐流媒体服务器。 `MIT` `Docker/Ruby`
 - [BotWave](https://botwave.dpip.lol) - 基于服务端-客户端架构的 FM 广播系统，可远程管理多个树莓派发射器。 ([源代码](https://github.com/dpipstudio/botwave)) `GPL-3.0` `Python`
-- [Diosic](https://github.com/Reknij/diosic) - Diosic 是一个自托管的  应用。 `MIT` `Docker`
-- [DroppedNeedle](https://musicseerr.com/) - DroppedNeedle 是一个自托管的  应用。 ([源代码](https://github.com/DroppedNeedle/DroppedNeedle)) `GPL-3.0` `Docker`
-- [Ersatztv](https://github.com/jasongdove/ErsatzTV) - Ersatztv 是一个自托管的  应用。 `MIT` `Docker`
-- [Explo](https://github.com/LumePart/Explo) - Explo 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Fast Music Remover](https://github.com/omeryusufyagci/fast-music-remover) - Fast Music Remover 是一个自托管的  应用。 `MIT` `Docker`
-- [Feishin](https://github.com/jeffvli/feishin) - Feishin 是一个自托管的  应用。 `MIT` `Docker`
+- [Diosic](https://github.com/Reknij/diosic) - 开源 Web 端音乐收藏服务与流媒体播放器，适合低配服务器部署。 `MIT` `Docker`
+- [DroppedNeedle](https://musicseerr.com/) - 自托管音乐请求与发现应用，支持 MusicBrainz 搜索与多下载器自动化。 ([源代码](https://github.com/DroppedNeedle/DroppedNeedle)) `GPL-3.0` `Docker`
+- [Ersatztv](https://github.com/jasongdove/ErsatzTV) - 将个人媒体库转换为自定义直播电视频道的开源平台。 `MIT` `Docker`
+- [Explo](https://github.com/LumePart/Explo) - 为自托管音乐系统提供类似 Spotify Discover Weekly 的推荐功能。 `GPL-3.0` `Docker`
+- [Fast Music Remover](https://github.com/omeryusufyagci/fast-music-remover) - 基于 DeepFilterNet 的轻量音乐与噪声去除工具。 `MIT` `Docker`
+- [Feishin](https://github.com/jeffvli/feishin) - 现代化的自托管音乐播放器。 `MIT` `Docker`
 - [Funkwhale](https://dev.funkwhale.audio/funkwhale) - 现代、基于Web、友好、多用户和免费的音乐服务器。 `BSD-3-Clause` `Python`
 - [gonic](https://github.com/sentriz/gonic) - 轻量级音乐流媒体服务器。兼容Subsonic。 `GPL-3.0` `Go/Docker`
 - [koel](https://koel.dev/) - 个人音乐流媒体服务器，运行良好。 ([演示](https://demo.koel.dev/), [源代码](https://github.com/koel/koel)) `MIT` `PHP`
-- [Koito](https://koito.io) - Koito is a 现代化, themeable scrobbler that you can use with any program that scrobbles to a custom ListenBrainz URL。 ([源代码](https://github.com/gabehf/Koito)) `GPL-3.0` `Go/Docker`
+- [Koito](https://koito.io) - 现代且可换主题的唱片记录服务，支持任意可自定义 ListenBrainz 地址的播放器。 ([源代码](https://github.com/gabehf/Koito)) `GPL-3.0` `Go/Docker`
 - [LibreTime](https://libretime.org) - 网络广播流媒体电台（[Airtime](https://github.com/sourcefabric/Airtime) 的分支）。 ([源代码](https://github.com/LibreTime/libretime)) `AGPL-3.0` `Docker/PHP`
-- [Listenarr](https://getlistenarr.com) - Listenarr automates audiobook collection 管理 similar to Sonarr or Radarr, but for audiobooks. It can 搜索, 下载, and organize your 库 automatically using metadata from Audible and other sources. ([源代码](https://github.com/Listenarrs/Listenarr)) `GPL-3.0` `C#`
+- [Listenarr](https://getlistenarr.com) - 类似 Sonarr/Radarr 的有声书自动化收集、下载与整理工具。 ([源代码](https://github.com/Listenarrs/Listenarr)) `GPL-3.0` `C#`
 - [LMS](https://github.com/epoupon/lms) - 通过 Web 界面访问自己的音乐。 `GPL-3.0` `Docker/deb/C++`
-- [Lx Music Sync Server](https://github.com/lyswhut/lx-music-sync-server) - Lx Music Sync Server 是一个自托管的  应用。 `MIT` `Docker`
+- [Lx Music Sync Server](https://github.com/lyswhut/lx-music-sync-server) - 运行在 Node.js 上的 LX Music 数据同步服务。 `MIT` `Docker`
 - [Lyrion Music Server](https://lyrion.org/) - 服务器软件，可控制各种 Squeezebox/Slim Devices 音频播放器及兼容硬件（前身为 Logitech Media Server）。 ([源代码](https://github.com/lms-community/slimserver), [客户端](https://lyrion.org/extensions/applications/)) `GPL-2.0` `deb/Docker/Perl`
-- [Melody](https://github.com/foamzou/melody) - Melody 是一个自托管的  应用。 `MIT` `Docker`
-- [Metadata Remote](https://github.com/wow-signal-dev/metadata-remote) - Metadata Remote 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [MinusPod](https://github.com/ttlequals0/MinusPod) - MinusPod 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Melody](https://github.com/foamzou/melody) - 个人音乐播放器。 `MIT` `Docker`
+- [Metadata Remote](https://github.com/wow-signal-dev/metadata-remote) - 通过简洁 Web 界面为无头服务器编辑音频元数据的工具。 `Apache-2.0` `Docker`
+- [MinusPod](https://github.com/ttlequals0/MinusPod) - 在播放前自动移除播客广告的自托管服务。 `GPL-3.0` `Docker`
 - [moOde Audio](https://moodeaudio.org/) - 高保真音乐播放，适用于出色的 Raspberry Pi 单板计算机系列。 ([源代码](https://github.com/moode-player/moode)) `GPL-3.0` `PHP`
-- [Moodist](https://github.com/remvze/moodist) - Moodist 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Moodist](https://github.com/remvze/moodist) - 用于专注与放松的环境音效应用。 `GPL-3.0` `Docker`
 - [Mopidy](https://docs.mopidy.com/) `⚠` - 可扩展的音乐服务器。提供 mpd API 的超集，以及与 Spotify、SoundCloud 等第三方服务的集成。 ([源代码](https://github.com/mopidy/mopidy)) `Apache-2.0` `Python/deb`
 - [mpd](https://www.musicpd.org/) - 远程播放音乐、流式传输音乐、处理和组织播放列表的守护进程。有许多可用的客户端。 ([源代码](https://github.com/MusicPlayerDaemon/MPD), [客户端](https://www.musicpd.org/clients/)) `GPL-2.0` `C++`
 - [mStream](https://mstream.io/) - 具有 GUI 管理工具的音乐流媒体服务器。支持 Mac、Windows 和 Linux。 ([源代码](https://github.com/IrosTheBeggar/mStream)) `GPL-3.0` `Node.js`
 - [multi-scrobbler](https://foxxmd.github.io/multi-scrobbler) - 将多个来源的播放记录到多个 scrobbling 服务中。 ([源代码](https://github.com/FoxxMD/multi-scrobbler)) `MIT` `Node.js/Docker`
 - [Music Assistant](https://music-assistant.io) - 统一管理和控制多个音乐库和播放设备的平台。 ([源代码](https://github.com/music-assistant/server)) `GPL-3.0` `Docker`
-- [Music Tag Web](https://github.com/xhongc/music-tag-web) - Music Tag Web 是一个自托管的  应用。 `MIT` `Docker`
-- [Music](https://github.com/Sherlockouo/music) - Music 是一个自托管的  应用。 `MIT` `Docker`
-- [Musiccard](https://github.com/aidaox/MusicCard) - Musiccard 是一个自托管的  应用。 `MIT` `Docker`
-- [Musicn](https://github.com/zonemeen/musicn) - Musicn 是一个自托管的  应用。 `MIT` `Docker`
+- [Music Tag Web](https://github.com/xhongc/music-tag-web) - 在线编辑音乐文件标签并刮削音乐元数据的工具。 `MIT` `Docker`
+- [Music](https://github.com/Sherlockouo/music) - 基于 YesPlayMusic 分叉的第三方网易云音乐播放器，支持 Windows、macOS 与 Linux。 `MIT` `Docker`
+- [Musiccard](https://github.com/aidaox/MusicCard) - 音乐卡片分享工具。 `MIT` `Docker`
+- [Musicn](https://github.com/zonemeen/musicn) - 可播放及下载音乐的 Node.js 命令行工具。 `MIT` `Docker`
 - [musikcube](https://github.com/clangen/musikcube) - 具有 Linux/macOS/Windows/Android 客户端的音频流媒体服务器。 `BSD-3-Clause` `C++/deb`
 - [Navidrome Music Server](https://www.navidrome.org) - 现代音乐服务器和流媒体服务器，兼容Subsonic/Airsonic。 ([演示](https://www.navidrome.org/demo), [源代码](https://github.com/navidrome/navidrome), [客户端](https://www.navidrome.org/docs/overview/#apps)) `GPL-3.0` `Docker/Go`
-- [Navidrome](https://www.navidrome.org) - 现代音乐流媒体服务，兼容 Subsonic/Airsonic 客户端。支持多种音频格式、元数据管理和多用户。 ([源代码](https://github.com/navidrome/navidrome)) `GPL-3.0` `Go/Docker`
+- [Navidrome](https://www.navidrome.org) - 个人音乐流媒体服务。 ([源代码](https://github.com/navidrome/navidrome)) `GPL-3.0` `Go/Docker`
 - [Octo-Fiesta](https://github.com/V1ck3s/octo-fiesta) - HTTP 反向代理和流量管理工具。 `GPL-3.0` `Docker`
-- [One Api](https://github.com/songquanpeng/one-api) - One Api 是一个自托管的  应用。 `MIT` `Docker`
-- [Pawtunes](https://github.com/Jackysi/PawTunes) - Pawtunes 是一个自托管的  应用。 `MIT` `Docker`
+- [One Api](https://github.com/songquanpeng/one-api) - 大模型 API 管理与分发系统，支持 OpenAI、Claude、Gemini、DeepSeek 等多种模型接口。 `MIT` `Docker`
+- [Pawtunes](https://github.com/Jackysi/PawTunes) - 功能丰富的 HTML5 网络电台播放器。 `MIT` `Docker`
 - [PigeonPod](https://pigeonpod.cloud) - 地图和地理位置服务平台。 ([源代码](https://github.com/aizhimou/pigeon-pod)) `GPL-3.0` `Docker`
 - [Pinepods](https://www.pinepods.online/) - 支持多用户的播客管理系统。Pinepods 使用中央数据库，因此收听时长、主题等设置可在不同设备之间同步。 ([演示](https://try.pinepods.online), [源代码](https://github.com/madeofpendletonwool/PinePods)) `GPL-3.0` `Docker`
 - [Podsync](https://github.com/mxpv/podsync) - RSS 订阅和新闻阅读器。 `GPL-3.0` `Docker`
 - [Polaris](https://github.com/agersant/polaris) - 针对大型音乐收藏、易用性和高性能优化的音乐浏览和流媒体应用。 `MIT` `Rust/Docker`
-- [Radishes](https://github.com/radishes-music/radishes) - Radishes 是一个自托管的  应用。 `MIT` `Docker`
-- [ReadMeABook](https://github.com/kikootwo/ReadMeABook) - ReadMeABook 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Reverb](https://github.com/maxjb-xyz/reverb) - Reverb 是一个自托管的  应用。 `MIT` `Docker`
-- [Scriberr](https://scriberr.app) - Scriberr 是一个自托管的  应用。 ([源代码](https://github.com/rishikanthc/Scriberr)) `GPL-3.0` `Docker`
+- [ReadMeABook](https://github.com/kikootwo/ReadMeABook) - 功能完整的有声书请求与下载自动化引擎。 `GPL-3.0` `Docker`
+- [Reverb](https://github.com/maxjb-xyz/reverb) - 了解你的音乐库并帮你获取缺少曲目的自托管音乐应用。 `MIT` `Docker`
+- [Scriberr](https://scriberr.app) - 自托管的 AI 音频转录工具。 ([源代码](https://github.com/rishikanthc/Scriberr)) `GPL-3.0` `Docker`
 - [Snapcast](https://github.com/snapcast/snapcast) - 同步多房间音频服务器。 `GPL-3.0` `C++/deb`
-- [Soniqboom](https://github.com/SFCyris/SoniqBoom) - Soniqboom 是一个自托管的  应用。 `MIT` `Docker`
-- [Soulbeet](https://github.com/terry90/soulbeet) - Soulbeet 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [SoulSync](https://ssync.net/) - SoulSync 是一个自托管的  应用。 ([源代码](https://github.com/Nezreka/SoulSync)) `GPL-3.0` `Docker`
+- [Soniqboom](https://github.com/SFCyris/SoniqBoom) - 自托管音乐服务器，支持 FLAC、无损音频以及 SID、模块音乐、AdLib、MIDI 等复古格式。 `MIT` `Docker`
+- [Soulbeet](https://github.com/terry90/soulbeet) - 面向 Navidrome 的一体化音乐工作室，支持搜索、下载、标签、发现与播放。 `GPL-3.0` `Docker`
+- [SoulSync](https://ssync.net/) - 智能音乐与视频自动化平台。 ([源代码](https://github.com/Nezreka/SoulSync)) `GPL-3.0` `Docker`
 - [Stretto](https://github.com/benkaiser/stretto) `⚠` - 具有Youtube/Soundcloud导入和iTunes/Spotify发现功能的音乐播放器。 ([演示](https://next.kaiserapps.com), [客户端](https://github.com/benkaiser/stretto-mobile-next)) `MIT` `Node.js`
-- [SUB/WAVE](https://www.getsubwave.com) - SUB/WAVE 是一个自托管的  应用。 ([源代码](https://github.com/perminder-klair/subwave)) `GPL-3.0` `Docker`
+- [SUB/WAVE](https://www.getsubwave.com) - 由智能体 AI 主持的个人网络电台。 ([源代码](https://github.com/perminder-klair/subwave)) `GPL-3.0` `Docker`
 - [Supysonic](https://github.com/spl0k/supysonic) - Subsonic 服务器 API 的 Python 实现。 `AGPL-3.0` `Python/deb`
 - [SwingMusic](https://swingmusic.vercel.app/) - 美观的音乐播放器和本地音频文件流媒体服务器。像更酷的 Spotify……但请自备音乐。 ([源代码](https://github.com/swingmx/swingmusic)) `MIT` `Python/Docker`
-- [Unlock Music](https://github.com/ix64/unlock-music) - Unlock Music 是一个自托管的  应用。 `MIT` `Docker`
 - [Vocard](https://vocard.xyz) - 即时通讯和社交平台。 ([源代码](https://github.com/ChocoMeow/Vocard)) `GPL-3.0` `Docker`
 - [vod2pod-rss](https://github.com/madiele/vod2pod-rss) `⚠` - 将YouTube和Twitch频道转换为播客，无需存储。实时转码VoDs为MP3 192k，生成供播客客户端使用的RSS源。 `MIT` `Docker`
-- [Webamp](https://github.com/captbaritone/webamp) - Webamp 是一个自托管的  应用。 `MIT` `Docker`
-- [Yesplaymusic](https://github.com/qier222/YesPlayMusic) - Yesplaymusic 是一个自托管的  应用。 `MIT` `Docker`
-- [yubal](https://github.com/guillevc/yubal) - yubal 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Yuvomi](https://yuvomi.cloud/) - Yuvomi 是一个自托管的  应用。 ([源代码](https://github.com/ulsklyc/yuvomi)) `GPL-3.0` `Docker`
-- [ZipCaptions](https://zipcaptions.app) - ZipCaptions 是一个自托管的  应用。 ([源代码](https://github.com/jptrsn/zip-captions)) `GPL-3.0` `Docker`
+- [Webamp](https://github.com/captbaritone/webamp) - 在浏览器中重现 Winamp 2 的播放器。 `MIT` `Docker`
+- [Yesplaymusic](https://github.com/qier222/YesPlayMusic) - 开源跨平台桌面音乐播放器，支持插件。 `MIT` `Docker`
+- [yubal](https://github.com/guillevc/yubal) - 自托管 YouTube Music 下载器，支持自动打标、整理并保持播放列表同步。 `GPL-3.0` `Docker`
+- [Yuvomi](https://yuvomi.cloud/) - 自托管的家庭规划中心，整合任务、日历、预算、餐食、购物与健康管理。 ([源代码](https://github.com/ulsklyc/yuvomi)) `GPL-3.0` `Docker`
+- [ZipCaptions](https://zipcaptions.app) - 开源浏览器端隐藏字幕生成器。 ([源代码](https://github.com/jptrsn/zip-captions)) `GPL-3.0` `Docker`
 
 
 ### 消息队列
@@ -2429,8 +2422,7 @@ _相关: [游戏 - 管理工具和控制面板](#游戏---管理工具和控制�
 - [A Dark Room](https://github.com/doublespeakgames/adarkroom) - 适用于浏览器的极简主义文本冒险游戏。 ([演示](https://adarkroom.doublespeakgames.com/)) `MPL-2.0` `JavaScript`
 - [DDraceNetwork](https://ddnet.org/) - DDRace 的合作平台游戏版本，基于 Teeworlds 修改，具有独特的合作玩法。 ([源代码](https://github.com/ddnet/ddnet)) `Zlib` `C++`
 - [Digibuzzer](https://digibuzzer.app/) - 在连接的蜂鸣器周围创建虚拟游戏房间（法语文档）。 ([演示](https://digibuzzer.app/), [源代码](https://codeberg.org/ladigitale/digibuzzer)) `AGPL-3.0` `Node.js`
-- [Getsomecats](https://github.com/getsomecat/GetSomeCats) - Getsomecats 是一个自托管的  应用。 `MIT` `Docker`
-- [Gobang](https://github.com/lihongxun945/gobang) - Gobang 是一个自托管的  应用。 `MIT` `Docker`
+- [Gobang](https://github.com/lihongxun945/gobang) - 基于 Alpha-Beta 剪枝算法的 JavaScript 五子棋 AI。 `MIT` `Docker`
 - [Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) - 竞技类俯视射击游戏，融合了反恐精英与迈阿密热线的玩法。可在 Linux、Windows、MacOS 及网页端运行。 ([演示](https://hypersomnia.io)) `AGPL-3.0` `C++/Docker`
 - [Landlord](https://github.com/dwg255/landlord) - 斗地主。 `MIT` `Go`
 - [Lila](https://lichess.org/) - 无广告的国际象棋服务器，为 lichess.org 提供支持，并提供官方 iOS 和 Android 客户端应用。 ([源代码](https://github.com/lichess-org/lila)) `AGPL-3.0` `Scala`
@@ -2447,13 +2439,13 @@ _相关: [游戏 - 管理工具和控制面板](#游戏---管理工具和控制�
 - [Red Eclipse 2](https://www.redeclipse.net/) - 类似于《虚幻竞技场》的竞技场第一人称射击游戏。 ([源代码](https://github.com/redeclipse/base)) `Zlib/MIT/CC-BY-SA-4.0` `C/C++/deb`
 - [RetroAssembly](https://retroassembly.com) - 游戏服务器托管和管理平台。 ([源代码](https://github.com/arianrhodsandlot/retroassembly)) `GPL-3.0` `Docker`
 - [Scribble.rs](https://github.com/scribble-rs/scribble.rs) - 一个基于网络的你画我猜游戏。 ([演示](https://scribblers.fly.dev)) `BSD-3-Clause` `Go/Docker`
-- [Sokoban](https://github.com/ecyrbe/sokoban) - Sokoban 是一个自托管的  应用。 `MIT` `Docker`
+- [Sokoban](https://github.com/ecyrbe/sokoban) - 使用 React 与 TypeScript 实现的推箱子游戏。 `MIT` `Docker`
 - [Squeezeplay](https://github.com/ralph-irving/squeezeplay) - 游戏服务器托管和管理工具。 `MIT` `Docker`
 - [Steam Headless](https://github.com/Steam-Headless/docker-steam-headless) - 在 Docker 容器中运行 Steam 游戏平台。 `GPL-3.0` `Docker`
 - [Suroi](https://suroi.io/) - 一款受 surviv.io 启发的开源二维大逃杀游戏。 ([演示](https://suroi.io/), [源代码](https://github.com/HasangerGames/suroi)) `GPL-3.0` `Node.js`
 - [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) - 以高奇幻为主题的回合制战术策略游戏，提供单人和在线/热座多人对战。 `GPL-2.0` `C++/deb`
 - [Veloren](https://veloren.net/) - 多人在线角色扮演游戏。灵感来自 Cube World、塞尔达传说、矮人要塞和 Minecraft。 ([源代码](https://gitlab.com/veloren/veloren)) `GPL-3.0` `Rust`
-- [Yulegeyu](https://github.com/liyupi/yulegeyu) - Yulegeyu 是一个自托管的  应用。 `MIT` `Docker`
+- [Yulegeyu](https://github.com/liyupi/yulegeyu) - 基于 Vue 3 的纯前端三消网页小游戏。 `MIT` `Docker`
 - [Zero-K](https://zero-k.info/) - 基于 Springrts 引擎的传统即时战略游戏，通过地形改造、物理和大量独特单位强调玩家创造力，同时保持平衡以支持竞技对战。 ([源代码](https://github.com/ZeroK-RTS/Zero-K)) `GPL-2.0` `Lua`
 - [Zy Player](https://github.com/Hunlongyu/ZY-Player) - 游戏服务器托管和管理工具。 `MIT` `Docker`
 
@@ -2466,7 +2458,7 @@ _相关: [游戏 - 管理工具和控制面板](#游戏---管理工具和控制�
 
 _相关: [游戏](#游戏)_
 
-- [Apollo](https://github.com/ClassicOldSong/Apollo) - 游戏串流服务器，Sunshine 的分支，支持以客户端设备原生分辨率进行串流。改进的虚拟显示和手柄支持。 `GPL-3.0` `C++/Docker`
+- [Apollo](https://github.com/ClassicOldSong/Apollo) - Sunshine 的分支版本，以客户端原生分辨率进行串流。 `GPL-3.0` `C++/Docker`
 - [auto-mcs](https://www.auto-mcs.com) - 跨平台的 Minecraft 服务器管理器。 ([源代码](https://github.com/macarooni-man/auto-mcs)) `AGPL-3.0` `Python`
 - [Calagopus](https://calagopus.com) - 现代化游戏服务器管理面板，支持部署、监控和管理 Minecraft、Hytale 等游戏服务器。 ([源代码](https://github.com/calagopus/panel)) `MIT` `Rust/Docker/deb`
 - [Crafty Controller](https://craftycontrol.com/) - 一个 Minecraft 启动器和管理器，允许用户通过用户友好的界面启动和管理 Minecraft 服务器。 ([源代码](https://gitlab.com/crafty-controller/crafty-4)) `GPL-3.0` `Docker/Python`
@@ -2531,12 +2523,12 @@ _相关: [自动化](#自动化)_
 - [FlowForge](https://flowforge.com/) - 以可靠、可扩展和安全的方式部署 Node-RED 应用程序。FlowForge 平台为 Node-RED 开发团队提供 DevOps 能力。 ([源代码](https://github.com/FlowFuse/flowfuse)) `Apache-2.0` `Node.js/Docker/K8S`
 - [FMD Server](https://fmd-foss.org) - 与 FMD（Find My Device）Android 应用程序通信的服务器，用于定位和控制您的设备。 ([源代码](https://gitlab.com/fmd-foss/fmd-server), [客户端](https://gitlab.com/fmd-foss/fmd-android)) `GPL-3.0` `Docker/Go`
 - [Gladys](https://gladysassistant.com/) - 注重隐私的家庭助理。 ([源代码](https://github.com/GladysAssistant/Gladys)) `Apache-2.0` `Node.js/Docker`
-- [HA Time Machine](https://github.com/saihgupr/HomeAssistantTimeMachine) - HA Time Machine 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [HA Time Machine](https://github.com/saihgupr/HomeAssistantTimeMachine) - 为 Home Assistant 配置提供「时间机器」式版本管理的 Web 工具。 `GPL-3.0` `Docker`
 - [Home Assistant](https://home-assistant.io/) - 家庭自动化平台。 ([演示](https://home-assistant.io/demo/), [源代码](https://github.com/home-assistant/core)) `Apache-2.0` `Python/Docker`
 - [Homeassistant Components](https://github.com/yongman/homeassistant-components) - 开源智能家居自动化平台。 `MIT` `Docker`
 - [Homebranch](https://github.com/Oghamark/homebranch) - 智能家居和物联网设备管理平台。 `MIT` `Docker`
-- [Homechart](https://github.com/candiddev/homechart) - Homechart 是一个自托管的  应用。 `MIT` `Docker`
-- [Homelists](https://github.com/aceberg/HomeLists) - Homelists 是一个自托管的  应用。 `MIT` `Docker`
+- [Homechart](https://github.com/candiddev/homechart) - 家庭事务与生活管理中枢。 `MIT` `Docker`
+- [Homelists](https://github.com/aceberg/HomeLists) - 记录和清点消耗品的工具。 `MIT` `Docker`
 - [ioBroker](https://www.iobroker.net/) - 面向物联网的集成平台，专注于建筑自动化、智能计量、环境辅助生活、过程自动化、可视化和数据记录。 ([源代码](https://github.com/ioBroker/ioBroker)) `MIT` `Node.js`
 - [LHA](https://github.com/javalikescript/lha) - 轻量级家庭自动化应用，支持通过 Blockly、HTML 或 Lua 完全扩展，内置 ConBee、Philips Hue 和 Z-Wave JS 等扩展。 `MIT` `Lua`
 - [Magicmirror](https://github.com/MichMich/MagicMirror) - 智能镜子平台，显示个性化信息。 `MIT` `Docker`
@@ -2563,90 +2555,88 @@ _相关: [自动化](#自动化)_
 
 [生成式人工智能（GenAI）](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) 是[人工智能](https://en.wikipedia.org/wiki/Artificial_intelligence)的一个子集，利用生成模型生成文本、图像、视频或其他形式的数据。
 
-- [9router](https://github.com/decolua/9router) - Unlimited FREE AI coding. 连接 Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% 令牌, never hit limits. `MIT` `JavaScript`
+- [9router](https://github.com/decolua/9router) - 连接多种 AI 编程工具的 AI 网关，支持 40 多个模型提供商。 `MIT` `JavaScript`
 - [Agenta](https://agenta.ai/) - 用于提示词管理、大语言模型评估和可观测性的 LLMOps 平台。通过协作式提示词工程构建、评估和监控生产级大语言模型应用程序。 ([源代码](https://github.com/agenta-ai/agenta)) `MIT` `Docker`
 - [Aiaw](https://github.com/NitroRCr/AIaW) - AI as Workspace - An elegant AI 聊天 客户端. Full-featured, 轻量级. 支持 multiple workspaces, 插件 system, 跨平台, local first + 实时 云 同步, Artifacts, MCP | 更好的 AI 客户端。 `MIT` `TypeScript/Docker`
-- [Aiclient 2 Api](https://github.com/justlovemaki/AIClient-2-API) - Aiclient 2 Api 是一个自托管的  应用。 `MIT` `Docker`
+- [Aiclient 2 Api](https://github.com/justlovemaki/AIClient-2-API) - 自托管的多协议 AI API 代理，支持 Antigravity、Codex、Grok、Kiro、OpenAI、Claude 等提供商。 `MIT` `Docker`
 - [Aingdesk](https://github.com/aingdesk/AingDesk) - AingDesk是一款简单好用的AI助手，支持知识库、模型API、分享、联网搜索、智能体，它还在飞快成长中。 AingDesk is a 简单 and 简单-to-use AI assistant that supports knowledge bases, 模型 APIs, sharing, internet 搜索, and intelligent 智能体. It is still growing rapidly. `MIT` `TypeScript`
 - [Airstation](https://github.com/cheatsnake/airstation) - 🎵 自己的在线广播电台。 `MIT` `Go`
-- [Amurex](https://api.amurex.ai) - This is the backend for the entire Amurex 项目. ([源代码](https://github.com/thepersonalaicompany/amurex-backend)) `MIT` `Python`
+- [Amurex](https://api.amurex.ai) - Amurex 项目的后端服务。 ([源代码](https://github.com/thepersonalaicompany/amurex-backend)) `MIT` `Python`
 - [AnythingLLM](https://anythingllm.com/) - 一体化桌面和 Docker 人工智能应用程序，具有内置 RAG、AI 代理、无代码代理生成器、MCP 兼容性等。 ([源代码](https://github.com/Mintplex-Labs/anything-llm)) `MIT` `Node.js/Docker`
 - [Aurora](https://github.com/aurora-develop/aurora) - 免费的 ChatGPT API。 `MIT` `Go`
 - [Baiduyun](https://github.com/syhyz1990/baiduyun) - 油猴脚本 - 一个免费开源的网盘下载助手。 `MIT` `JavaScript`
 - [Bettafish](https://github.com/666ghj/BettaFish) - 微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。 `MIT` `Python`
-- [BirdNET-Analyzer](https://birdnet-team.github.io/BirdNET-Analyzer/) - BirdNET analyzer for scientific 音频 数据 processing. ([源代码](https://github.com/birdnet-team/BirdNET-Analyzer)) `GPL-3.0` `Python`
-- [Cat](https://github.com/celaraze/cat) - Sebastian is a LLM assistant with the ability to have permanent 记忆. `MIT` `PHP`
+- [BirdNET-Analyzer](https://birdnet-team.github.io/BirdNET-Analyzer/) - 用于科学音频数据处理的 BirdNET 分析器。 ([源代码](https://github.com/birdnet-team/BirdNET-Analyzer)) `GPL-3.0` `Python`
+- [Cat](https://github.com/celaraze/cat) - 支持永久记忆的 LLM 个人助手。 `MIT` `PHP`
 - [Cherry](https://github.com/haishanh/cherry) - Cherry 是一款可自托管的书签服务。 `MIT` `TypeScript`
 - [Coai](https://github.com/coaidev/coai) - 🚀 Next Gen Multi-tenant AI One-Stop Solution. Builtin 管理 & 账单 System. 企业-Grade Unified LLM 网关 支持 for 200+ 模型 And 35+ Providers, Load Balacing w/ Priority-base 路由, Cost 管理, 聊天 分享, 云 同步, Credit/Subscription 账单, All 文件 Parsing, Web 搜索, Built-in 模型 缓存. `MIT` `TypeScript`
-- [Copaw](https://github.com/agentscope-ai/CoPaw) - Copaw 是一个自托管的  应用。 `MIT` `Docker`
-- [Db Gpt](https://github.com/eosphoros-ai/DB-GPT) - 开源 agentic AI 数据 assistant for the next generation of AI + 数据 products. `MIT` `Python`
-- [Deepseek Free Api](https://github.com/LLM-Red-Team/deepseek-free-api) - Deepseek Free Api 是一个自托管的  应用。 `MIT` `Docker`
-- [Domain Admin](https://github.com/dromara/domain-admin) - Domain Admin 是一个自托管的  应用。 `MIT` `Docker`
+- [Copaw](https://github.com/agentscope-ai/CoPaw) - 易于安装部署的个人 AI 助手，支持多种聊天应用与可扩展能力。 `MIT` `Docker`
+- [Db Gpt](https://github.com/eosphoros-ai/DB-GPT) - 面向受控数据智能体的开源产品。 `MIT` `Python`
+- [Domain Admin](https://github.com/dromara/domain-admin) - 域名 SSL 证书监测与申请续签管理平台。 `MIT` `Docker`
 - [Domain Locker](https://domain-locker.com) - 域名投资组合管理和追踪器。 ([演示](https://demo.domain-locker.com), [源代码](https://github.com/lissy93/domain-locker)) `MIT` `Deno/Docker`
-- [Dootask](https://github.com/kuaifan/dootask) - Dootask 是一个自托管的  应用。 `MIT` `Docker`
-- [Drawnix](https://github.com/plait-board/drawnix) - Drawnix 是一个自托管的  应用。 `MIT` `Docker`
-- [Fake115](https://github.com/kkHAIKE/fake115) - Fake115 是一个自托管的  应用。 `MIT` `Docker`
-- [Fastgpt](https://github.com/labring/FastGPT) - Fastgpt 是一个自托管的  应用。 `MIT` `Docker`
-- [Forsaken Mail](https://github.com/denghongcai/forsaken-mail) - Forsaken Mail 是一个自托管的  应用。 `MIT` `Docker`
-- [Freeaskinternet](https://github.com/nashsu/FreeAskInternet) - Freeaskinternet 是一个自托管的  应用。 `MIT` `Docker`
-- [Gemini Web2api](https://github.com/Sophomoresty/gemini-web2api) - Gemini Web2api 是一个自托管的  应用。 `MIT` `Docker`
-- [Geminicli2api](https://github.com/gzzhongqi/geminicli2api) - Geminicli2api 是一个自托管的  应用。 `MIT` `Docker`
-- [Go Proxy Bingai](https://github.com/adams549659584/go-proxy-bingai) - Go Proxy Bingai 是一个自托管的  应用。 `MIT` `Docker`
-- [Google Search](https://github.com/web-agent-master/google-search) - Google Search 是一个自托管的  应用。 `MIT` `Docker`
-- [Gpt Load](https://github.com/tbphp/gpt-load) - Gpt Load 是一个自托管的  应用。 `MIT` `Docker`
-- [Gpt4free](https://github.com/xtekky/gpt4free) - Gpt4free 是一个自托管的  应用。 `MIT` `Docker`
+- [Dootask](https://github.com/kuaifan/dootask) - 开源在线项目与任务管理工具，提供文档协作、思维导图与流程图。 `MIT` `Docker`
+- [Drawnix](https://github.com/plait-board/drawnix) - 开源一体化白板工具，包含思维导图、流程图与自由绘图。 `MIT` `Docker`
+- [Fake115](https://github.com/kkHAIKE/fake115) - 伪装 115 浏览器的工具。 `MIT` `Docker`
+- [Fastgpt](https://github.com/labring/FastGPT) - 基于大模型的知识库与智能体构建平台。 `MIT` `Docker`
+- [Forsaken Mail](https://github.com/denghongcai/forsaken-mail) - 自托管的临时一次性邮箱服务。 `MIT` `Docker`
+- [Freeaskinternet](https://github.com/nashsu/FreeAskInternet) - 本地运行的免费私密 AI 搜索聚合与答案生成工具，无需 GPU。 `MIT` `Docker`
+- [Gemini Web2api](https://github.com/Sophomoresty/gemini-web2api) - 将 Google Gemini 网页版转换为 OpenAI 兼容 API 的服务。 `MIT` `Docker`
+- [Geminicli2api](https://github.com/gzzhongqi/geminicli2api) - 将 Gemini CLI 转换为 OpenAI 兼容与 Gemini 原生 API 的代理服务。 `MIT` `Docker`
+- [Go Proxy Bingai](https://github.com/adams549659584/go-proxy-bingai) - 用 Vue3 与 Go 搭建的微软 New Bing 演示站点，支持 ChatGPT 提示词。 `MIT` `Docker`
+- [Google Search](https://github.com/web-agent-master/google-search) - 基于 Playwright 的 Node.js 谷歌搜索工具，可绕过反爬限制，适合本地 LLM 使用。 `MIT` `Docker`
+- [Gpt Load](https://github.com/tbphp/gpt-load) - 面向多渠道、多凭据场景的自托管 AI 网关，支持键轮询、故障转移与请求调度。 `MIT` `Docker`
+- [Gpt4free](https://github.com/xtekky/gpt4free) - 聚合多种强大语言模型的接口库。 `MIT` `Docker`
 - [Jan](https://jan.ai) - 完全离线的开源 AI 聊天桌面应用（ChatGPT 替代品）。支持本地运行多种 LLM 模型。 ([源代码](https://github.com/janhq/jan)) `AGPL-3.0` `TypeScript/Docker`
 - [Kanmail](https://github.com/Oxygem/Kanmail) - 📥 将收件箱变成看板。 `MIT` `TypeScript`
 - [Khoj](https://khoj.dev/) - 你的 AI 第二大脑。从网络或本地文档中获取答案，构建自定义智能体，安排自动化任务，进行深度研究。将任意在线或本地 LLM 变成你的个人自主 AI。 ([演示](https://app.khoj.dev/), [源代码](https://github.com/khoj-ai/khoj)) `AGPL-3.0` `Python/Docker`
-- [Kokoro Fastapi](https://github.com/remsky/Kokoro-FastAPI) - Dockerized FastAPI wrapper for Kokoro-82M text-to-speech 模型 w/multiplatform CPU, AMD, NVIDIA GPU PyTorch 支持, handling, and auto-stitching。 `MIT` `Python`
-- [Kotaemon](https://github.com/Cinnamon/kotaemon) - An 开源 RAG-based 工具 for chatting with your documents. `MIT` `Python`
-- [Langflow](https://github.com/langflow-ai/langflow) - Langflow is a 强大 工具 for building and deploying AI-powered 智能体 and 工作流. `MIT` `Python`
+- [Kokoro Fastapi](https://github.com/remsky/Kokoro-FastAPI) - 封装 Kokoro-82M 文本转语音模型的 OpenAI 兼容 API 服务。 `MIT` `Python`
+- [Kotaemon](https://github.com/Cinnamon/kotaemon) - 基于 RAG 的开源文档对话工具。 `MIT` `Python`
+- [Langflow](https://github.com/langflow-ai/langflow) - 用于构建和部署 AI 智能体与工作流的工具。 `MIT` `Python`
 - [LibreChat](https://www.librechat.ai) `⚠` - 兼容 ChatGPT 的增强型 AI 聊天界面，支持多 AI 提供商、多用户认证、消息搜索和插件。 ([演示](https://chat.librechat.ai), [源代码](https://github.com/LibreChat-AI/LibreChat)) `MIT` `Node.js/Docker`
 - [Link Ai](https://github.com/star7th/link-ai) - 保护每一次 AI 调用的隐私安全 — 面向企业和个人的大模型安全接入网关。 `MIT` `TypeScript`
-- [Liquor Locker](https://github.com/nguyenjessev/liquor-locker) - A home bar 管理 app to track your bottles and ingredients, with 支持 for AI-powered cocktail recommendations。 `Apache-2.0` `TypeScript`
+- [Liquor Locker](https://github.com/nguyenjessev/liquor-locker) - 家庭吧台管理应用，记录酒瓶与配料并支持 AI 调酒推荐。 `Apache-2.0` `TypeScript`
 - [llamafile](https://docs.mozilla.ai/llamafile/) - 可移植的 C++ 工具，可将本地 LLM 打包为单文件可执行程序运行，并提供 Web 界面、兼容 OpenAI 的服务器和 CLI。 ([源代码](https://github.com/mozilla-ai/llamafile)) `Apache-2.0` `C++`
 - [LLM Harbor](https://github.com/av/harbor) - 容器化 LLM 工具包。通过简洁的 CLI 运行 LLM 后端、API、前端及附加服务。 `Apache-2.0` `Docker/Shell`
 - [LLMKube](https://llmkube.com) - 用于 LLM 推理的 Kubernetes operator，支持可插拔运行时（llama.cpp、vLLM、TGI、Ollama、vllm-swift）、多 GPU 分片、NVIDIA CUDA 与 Apple Silicon Metal，以及兼容 OpenAI 的 API。 ([源代码](https://github.com/defilantech/LLMKube)) `Apache-2.0` `Go/Docker/K8S`
 - [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) - AI 驱动的深度研究工具，支持多源搜索（arXiv、PubMed、网络）、PDF 文本提取和加密本地存储。 `MIT` `Docker/Python`
 - [LocalAI](https://localai.io/) - 在本地运行 AI 模型并生成图像和音频（OpenAI 和 Claude 的替代品）。 ([源代码](https://github.com/mudler/LocalAI), [客户端](https://localai.io/gallery.html)) `MIT` `Docker/K8S`
-- [Maigret](https://github.com/soxoj/maigret) - Maigret 是一个自托管的  应用。 `MIT` `Docker`
-- [Mcphub](https://github.com/samanhappy/mcphub) - Mcphub 是一个自托管的  应用。 `MIT` `Docker`
-- [MedAssist](https://github.com/njic/medassist) - MedAssist 是一个自托管的  应用。 `MIT` `Docker`
-- [Minipaint](https://github.com/viliusle/miniPaint) - Minipaint 是一个自托管的  应用。 `MIT` `Docker`
-- [Mirofish](https://github.com/666ghj/MiroFish) - Mirofish 是一个自托管的  应用。 `MIT` `Docker`
-- [Models](https://github.com/Sanster/models) - Models 是一个自托管的  应用。 `MIT` `Docker`
-- [Mumuainovel](https://github.com/xiamuceer-j/MuMuAINovel) - Mumuainovel 是一个自托管的  应用。 `MIT` `Docker`
-- [New Api](https://github.com/Calcium-Ion/new-api) - New Api 是一个自托管的  应用。 `MIT` `Docker`
-- [Next Ai Draw Io](https://github.com/DayuanJiang/next-ai-draw-io) - Next Ai Draw Io 是一个自托管的  应用。 `MIT` `Docker`
+- [Maigret](https://github.com/soxoj/maigret) - 通过用户名在数千个网站上收集个人公开信息的调查工具。 `MIT` `Docker`
+- [Mcphub](https://github.com/samanhappy/mcphub) - 自托管 MCP 网关与控制平面，用于连接、控制和操作 MCP 服务器。 `MIT` `Docker`
+- [MedAssist](https://github.com/njic/medassist) - 个人用药提醒与管理助手。 `MIT` `Docker`
+- [Minipaint](https://github.com/viliusle/miniPaint) - 在线图片编辑器。 `MIT` `Docker`
+- [Mirofish](https://github.com/666ghj/MiroFish) - 简洁通用的群体智能引擎。 `MIT` `Docker`
+- [Models](https://github.com/Sanster/models) - 为 Sanster 系列图像处理工具提供的模型文件仓库。 `MIT` `Docker`
+- [Mumuainovel](https://github.com/xiamuceer-j/MuMuAINovel) - 基于 AI 的小说创作助手。 `MIT` `Docker`
+- [New Api](https://github.com/Calcium-Ion/new-api) - 开源的大模型 API 网关，兼容 OpenAI、Claude、Gemini 等接口。 `MIT` `Docker`
+- [Next Ai Draw Io](https://github.com/DayuanJiang/next-ai-draw-io) - 通过 AI 对话绘制和编辑 draw.io 图表的工具。 `MIT` `Docker`
 - [Ollama](https://ollama.com/) - 快速上手 Llama 3.3、DeepSeek-R1、Phi-4、Gemma 3 及其他大型语言模型。 ([源代码](https://github.com/ollama/ollama)) `MIT` `Docker/Python`
-- [OmniPoly](https://github.com/kWeglinski/OmniPoly) - OmniPoly 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [OmniPoly](https://github.com/kWeglinski/OmniPoly) - 整合 LanguageTool 与 LibreTranslate 的语言处理前端。 `GPL-3.0` `Docker`
 - [Onyx Community Edition](https://onyx.app) - 可与任何 LLM 配合使用的聊天界面。内置智能体、网页搜索、RAG、MCP、深度研究、40 多种知识源连接器等高级功能。 ([源代码](https://github.com/onyx-dot-app/onyx)) `MIT` `Docker/K8S`
 - [Open-WebUI](https://openwebui.com) - 用户友好的 AI 界面，支持 Ollama、OpenAI API。 ([源代码](https://github.com/open-webui/open-webui)) `BSD-3-Clause` `Docker/Python`
-- [Openai Gemini](https://github.com/PublicAffairs/openai-gemini) - Openai Gemini 是一个自托管的  应用。 `MIT` `Docker`
-- [Opencode2api](https://github.com/TiaraBasori/opencode2api) - Opencode2api 是一个自托管的  应用。 `MIT` `Docker`
-- [Page Assist](https://github.com/n4ze3m/page-assist) - Page Assist 是一个自托管的  应用。 `MIT` `Docker`
-- [Paint Board](https://github.com/LHRUN/paint-board) - Paint Board 是一个自托管的  应用。 `MIT` `Docker`
-- [Paperclip](https://github.com/paperclipai/paperclip) - Paperclip 是一个自托管的  应用。 `MIT` `Docker`
-- [Pdfmathtranslate](https://github.com/Byaidu/PDFMathTranslate) - Pdfmathtranslate 是一个自托管的  应用。 `MIT` `Docker`
+- [Openai Gemini](https://github.com/PublicAffairs/openai-gemini) - 将 Gemini 转换为 OpenAI 兼容接口的代理。 `MIT` `Docker`
+- [Opencode2api](https://github.com/TiaraBasori/opencode2api) - 将 OpenCode 封装为 OpenAI 兼容 API 的服务。 `MIT` `Docker`
+- [Page Assist](https://github.com/n4ze3m/page-assist) - 使用本地运行的 AI 模型辅助网页浏览的浏览器扩展。 `MIT` `Docker`
+- [Paint Board](https://github.com/LHRUN/paint-board) - 支持多种创意画笔的多端在线绘图板。 `MIT` `Docker`
+- [Paperclip](https://github.com/paperclipai/paperclip) - 用于在工作中管理智能体的开源应用。 `MIT` `Docker`
+- [Pdfmathtranslate](https://github.com/Byaidu/PDFMathTranslate) - 基于 AI 保留排版的 PDF 学术论文全文双语翻译工具。 `MIT` `Docker`
 - [POMjs](https://password.oppetmoln.se/) - 随机密码生成器。 ([源代码](https://github.com/joho1968/POMjs)) `GPL-2.0` `JavaScript`
 - [Reactive Resume](https://rxresu.me/) - 注重隐私的独特简历生成器。安全、可定制且便于携带。 ([演示](https://rxresu.me/), [源代码](https://github.com/reactive-resume/reactive-resume)) `MIT` `Docker/Node.js`
 - [revealjs](https://revealjs.com) - 使用 HTML 轻松创建漂亮演示文稿的框架。 ([演示](https://revealjs.com/), [源代码](https://github.com/hakimel/reveal.js)) `MIT` `JavaScript`
-- [Scrumboy](https://github.com/markrai/scrumboy) - Scrumboy 是一个自托管的  应用。 `MIT` `Docker`
-- [Sillytavern](https://github.com/SillyTavern/SillyTavern) - Sillytavern 是一个自托管的  应用。 `MIT` `Docker`
+- [Scrumboy](https://github.com/markrai/scrumboy) - 自托管项目管理工具，提供可定制看板、跨项目负载分析与日历。 `MIT` `Docker`
+- [Sillytavern](https://github.com/SillyTavern/SillyTavern) - 面向高级用户的 LLM 前端聊天界面。 `MIT` `Docker`
 - [SlopTotal](https://sloptotal.com) - 在自己硬件上运行 23 个开源检测器来识别 AI 生成的文本，并显示每个引擎的评分。 ([演示](https://sloptotal.com), [源代码](https://github.com/pablocaeg/sloptotal)) `MIT` `Python/Docker`
-- [Smart Mermaid](https://github.com/liujuntao123/smart-mermaid) - Smart Mermaid 是一个自托管的  应用。 `MIT` `Docker`
+- [Smart Mermaid](https://github.com/liujuntao123/smart-mermaid) - AI Web 应用，可将文本内容智能转换为 Mermaid 代码并渲染为可视化图表。 `MIT` `Docker`
 - [Surmai](https://surmai.app/) - 协作式个人与家庭旅行组织工具。 ([演示](https://demo.surmai.app), [源代码](https://github.com/rohitkumbhar/surmai)) `MIT` `Docker`
-- [Synology Tailscale](https://github.com/nirev/synology-tailscale) - Synology Tailscale 是一个自托管的  应用。 `MIT` `Docker`
-- [Tailscale](https://github.com/tailscale/tailscale) - Tailscale 是一个自托管的  应用。 `MIT` `Docker`
-- [Tradingagents Cn](https://github.com/hsliuping/TradingAgents-CN) - Tradingagents Cn 是一个自托管的  应用。 `MIT` `Docker`
-- [Trendradar](https://github.com/sansan0/TrendRadar) - Trendradar 是一个自托管的  应用。 `MIT` `Docker`
-- [Unraid Guardian](https://github.com/stephondoestech/unraid-config-guardian) - Unraid Guardian 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Synology Tailscale](https://github.com/nirev/synology-tailscale) - 群晖 NAS 的 Tailscale 安装包。 `MIT` `Docker`
+- [Tailscale](https://github.com/tailscale/tailscale) - 基于 WireGuard 与双重验证的安全组网方案。 `MIT` `Docker`
+- [Tradingagents Cn](https://github.com/hsliuping/TradingAgents-CN) - 基于多智能体大模型的中文金融交易框架。 `MIT` `Docker`
+- [Trendradar](https://github.com/sansan0/TrendRadar) - AI 驱动的舆情与热点趋势监控工具，聚合多平台、RSS 与网页搜索并支持智能告警。 `MIT` `Docker`
+- [Unraid Guardian](https://github.com/stephondoestech/unraid-config-guardian) - 为 Unraid 服务器生成灾难恢复文档、Docker Compose 与恢复脚本的工具。 `GPL-3.0` `Docker`
 - [Vane](https://github.com/ItzCrazyKns/Vane) - AI 驱动的搜索引擎（Perplexity AI 替代品）。 `MIT` `Docker`
-- [Veloera](https://github.com/Veloera/Veloera) - Veloera 是一个自托管的  应用。 `MIT` `Docker`
-- [Web Code Agent](https://github.com/oldjs/web-code-agent) - Web Code Agent 是一个自托管的  应用。 `MIT` `Docker`
-- [WhoRang](https://github.com/Beast12/who-rang) - WhoRang 是一个自托管的  应用。 `MIT` `Docker`
-- [Willow](https://heywillow.io/) - Willow 是一个自托管的  应用。 ([源代码](https://github.com/HeyWillow/willow)) `GPL-3.0` `Docker`
-- [Wuhan 2019 Ncov](https://github.com/canghailan/Wuhan-2019-nCoV) - Wuhan 2019 Ncov 是一个自托管的  应用。 `MIT` `Docker`
+- [Web Code Agent](https://github.com/oldjs/web-code-agent) - 在浏览器本地运行的 AI 代码问答引擎，可与代码库对话。 `MIT` `Docker`
+- [WhoRang](https://github.com/Beast12/who-rang) - AI 驱动的门铃访客识别系统，支持人脸识别与访客分析。 `MIT` `Docker`
+- [Willow](https://heywillow.io/) - 开源本地自托管语音助手。 ([源代码](https://github.com/HeyWillow/willow)) `GPL-3.0` `Docker`
+- [Wuhan 2019 Ncov](https://github.com/canghailan/Wuhan-2019-nCoV) - 2019 新冠疫情每日统计数据，支持接口读取。 `MIT` `Docker`
 
 
 ### 电子商务
@@ -2695,7 +2685,7 @@ _相关: [个人仪表板](#个人仪表板)_
 - [Argus](https://release-argus.io) - 服务器和服务的监控与告警平台。 ([源代码](https://github.com/release-argus/Argus)) `GPL-3.0` `Docker`
 - [Atlas](https://github.com/karam-ajaj/atlas) - 服务器和服务的监控与告警平台。 VPN 和网络安全连接工具。 `GPL-3.0` `Docker`
 - [Beszel](https://beszel.dev/) - 轻量级服务器监控平台，支持 Docker 统计、历史数据和告警功能。 ([源代码](https://github.com/henrygd/beszel)) `MIT` `Go`
-- [Cachet](https://cachethq.io) - 开源服务状态页面系统。可展示各服务的运行状态，支持组件分组、自动更新和通知订阅。 ([源代码](https://github.com/cachethq/cachet)) `BSD-3-Clause` `PHP/Docker`
+- [Cachet](https://cachethq.io) - 开源自托管的状态页面系统。 ([源代码](https://github.com/cachethq/cachet)) `BSD-3-Clause` `PHP/Docker`
 - [Cacti](https://www.cacti.net) - 基于 Web 的网络监控与绘图工具。 ([源代码](https://github.com/Cacti/cacti)) `GPL-2.0` `PHP`
 - [cadvisor](https://github.com/google/cadvisor) - 分析运行中容器的资源使用和性能特征。 `Apache-2.0` `Go`
 - [CheckCle](https://checkcle.io) - 对全栈系统、应用程序和基础设施进行无缝实时监控。 ([源代码](https://github.com/operacle/checkcle)) `MIT` `Docker`
@@ -2710,35 +2700,35 @@ _相关: [个人仪表板](#个人仪表板)_
 - [CrowdSec](https://crowdsec.net) - 基于社区协作的 IP 信誉和入侵防护系统。 ([源代码](https://github.com/crowdsecurity/crowdsec)) `GPL-3.0` `Docker`
 - [cState](https://github.com/cstate/cstate) - 基于 Hugo 的静态状态页面，设计简洁、JS 极少、HTML/CSS 极轻量，支持高度自定义、可选管理面板、只读 API，兼容 IE8+。 ([演示](https://cstate.mnts.lt/)) `MIT` `HTML`
 - [dashdot](https://github.com/MauriceNino/dashdot) - 面向小型私有服务器的简单现代服务器仪表盘。 ([演示](https://dash.mauz.dev/)) `MIT` `Node.js/Docker`
-- [Dashwise](https://dashwise-next.vercel.app/) - Dashwise, an all-in-one homelab 仪表板。 ([源代码](https://github.com/andreasmolnardev/dashwise)) `GPL-3.0` `TypeScript`
+- [Dashwise](https://dashwise-next.vercel.app/) - 一体化家庭实验室仪表板。 ([源代码](https://github.com/andreasmolnardev/dashwise)) `GPL-3.0` `TypeScript`
 - [Diun](https://crazymax.dev/diun/) - Docker 镜像更新自动检测和通知工具。 ([源代码](https://github.com/crazy-max/diun)) `GPL-3.0` `Docker`
-- [docker-php-startpage](https://github.com/loganmarchione/docker-php-startpage) - 服务器和服务的监控与告警平台。 容器化部署和管理工具。 `GPL-3.0` `Docker`
+- [docker-php-startpage](https://github.com/loganmarchione/docker-php-startpage) - 在 Docker 中运行 PHP 导航主页的镜像。 `GPL-3.0` `Docker`
 - [Domain Watchdog](https://domainwatchdog.eu) - 服务器和服务的监控与告警平台。 AI 驱动的智能应用和智能体平台。 DNS 管理和域名解析工具。 ([源代码](https://github.com/maelgangloff/domain-watchdog)) `GPL-3.0` `Docker`
 - [DynamoDB Dashboard](https://github.com/kritish-dhaubanjar/dynamodb-dashboard) - 数据库管理和查询工具。 `GPL-3.0` `Docker`
-- [ExcaliDash](https://github.com/ZimengXiong/ExcaliDash) - ExcaliDash 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [ExcaliDash](https://github.com/ZimengXiong/ExcaliDash) - 带集合管理、实时协作与 OIDC 登录的自托管 Excalidraw 工作空间。 `GPL-3.0` `Docker`
 - [eZ Server Monitor](https://www.ezservermonitor.com) - 轻量级简单的 Linux 仪表盘监控，提供 Web 和 Bash 应用。 ([源代码](https://github.com/shevabam/ezservermonitor-web)) `GPL-3.0` `PHP/Shell`
 - [Fail2Ban](https://http://www.fail2ban.org) - 入侵防御软件，自动封禁多次认证失败的恶意 IP 地址。 ([源代码](https://github.com/fail2ban/fail2ban)) `GPL-3.0` `Docker`
 - [Fitbit Health Dashboard](https://github.com/arpanghosh8453/fitbit-grafana) - 健康和健身追踪管理工具。 `GPL-3.0` `Docker`
 - [Gatus](https://gatus.io) - 自动化服务健康状态仪表盘。 ([演示](https://status.twin.sh), [源代码](https://github.com/TwiN/gatus)) `Apache-2.0` `Docker/K8S`
 - [glances](https://nicolargo.github.io/glances/) - 开源、跨平台的实时监控工具，支持 CLI 和 Web 仪表盘，多种导出选项。 ([源代码](https://github.com/nicolargo/glances)) `GPL-3.0` `Python`
 - [Healthchecks](https://healthchecks.io/) - 针对定时任务、后台服务和计划任务的监控。 ([源代码](https://github.com/healthchecks/healthchecks)) `BSD-3-Clause` `Python/Docker`
-- [Hertzbeat](https://github.com/dromara/hertzbeat) - Hertzbeat 是一个自托管的  应用。 `MIT` `Docker`
-- [Highlight](https://www.highlight.io) - 开源全栈监控平台。集成会话回放、错误追踪、日志管理和性能监控。 ([源代码](https://github.com/highlight/highlight)) `Apache-2.0` `TypeScript/Go/Docker`
+- [Hertzbeat](https://github.com/dromara/hertzbeat) - AI 驱动的开源实时可观测性系统。 `MIT` `Docker`
+- [Highlight](https://www.highlight.io) - 开源全栈监控平台，提供错误监控、会话回放、日志与链路追踪。 ([源代码](https://github.com/highlight/highlight)) `Apache-2.0` `TypeScript/Go/Docker`
 - [Homelab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - 服务器和服务的实时监控与状态检测平台。 `MIT` `Docker`
 - [Icinga](https://www.icinga.com/) - Nagios 分支，功能已超越原版，支持集群监控。 ([源代码](https://github.com/Icinga/icinga2)) `GPL-2.0` `C++`
 - [Iso](https://iso.tim.cv) - 服务器和服务的实时监控与状态检测平台。 ([源代码](https://github.com/Coyenn/iso)) `Apache-2.0` `Docker`
-- [Karakeep HomeDash](https://github.com/CodeJawn/karakeep-homedash) - Karakeep HomeDash 是一个自托管的 JavaScript 应用。 `MIT` `JavaScript`
+- [Karakeep HomeDash](https://github.com/CodeJawn/karakeep-homedash) - 以紧凑瀑布流主页展示 Karakeep 书签的仪表板视图。 `MIT` `JavaScript`
 - [Kener](https://kener.ing/) - 带有事件管理功能的状态页面，易于使用和自定义。 ([源代码](https://github.com/rajnandan1/kener)) `MIT` `Node.js/Docker`
 - [Kite](https://github.com/kite-org/kite) - 容器化部署和管理工具。 `GPL-3.0` `Docker`
 - [Kuma Mieru](https://github.com/Alice39s/kuma-mieru) - 自托管的在线状态监控工具。 `MIT` `Docker`
 - [KuvaszUptime](https://kuvasz-uptime.dev) - 高性能、稳定的可用性与 SSL 监控服务，支持可品牌化状态页面、IAC、Prometheus 集成及完整的 REST API。 ([演示](https://kuvasz-uptime.dev/demo/), [源代码](https://github.com/kuvasz-uptime/kuvasz)) `Apache-2.0` `Docker`
-- [Lab Dash](https://github.com/AnthonyGress/lab-dash) - An 开源 仪表板 designed to 管理 your 服务器/homelab applications and services. `GPL-3.0` `TypeScript/Docker`
+- [Lab Dash](https://github.com/AnthonyGress/lab-dash) - 用于管理服务器与家庭实验室应用服务的开源仪表板。 `GPL-3.0` `TypeScript/Docker`
 - [LibreNMS](https://www.librenms.org) - 功能丰富的网络监控系统，支持多种设备。 ([源代码](https://github.com/librenms/librenms)) `GPL-3.0` `PHP`
 - [LibreSpeed](https://librespeed.org) - 自托管的网络速度测试工具，无需 JavaScript。 ([源代码](https://github.com/librespeed/speedtest)) `GPL-3.0` `Docker`
-- [LogForge](https://www.logforge.dev/) - 服务器和服务的监控与告警平台。 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/log-forge/logforge)) `GPL-3.0` `Docker`
+- [LogForge](https://www.logforge.dev/) - Docker 的一体化管理界面，提供实时日志、交互终端、自定义告警与文件系统访问。 ([源代码](https://github.com/log-forge/logforge)) `GPL-3.0` `Docker`
 - [Lunalytics](https://lunalytics.xyz) - 服务器和服务的监控与告警平台。 ([源代码](https://github.com/KSJaay/Lunalytics)) `GPL-3.0` `Docker`
-- [Maintenant](https://maintenant.dev) - 服务器和服务的监控与告警平台。 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/kOlapsis/maintenant)) `GPL-3.0` `Docker`
-- [Mantium](https://github.com/diogovalentte/mantium) - Mantium 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Maintenant](https://maintenant.dev) - 面向 Docker、Kubernetes 与站点可用性的自托管监控，单 Go 二进制且无需配置代理即可实时告警。 ([源代码](https://github.com/kOlapsis/maintenant)) `GPL-3.0` `Docker`
+- [Mantium](https://github.com/diogovalentte/mantium) - 自托管跨站漫画追踪工具，支持 Manga Plus、Mangadex 等来源。 `GPL-3.0` `Docker`
 - [Monit](https://mmonit.com/monit/#home) - 管理和监控 Unix 系统的小工具。 ([源代码](https://bitbucket.org/tildeslash/monit/src/master/)) `AGPL-3.0` `C`
 - [Monitarr](https://github.com/nickshanks347/monitarr) - 服务器和服务的监控与告警平台。 `GPL-3.0` `Docker`
 - [mosparo](https://mosparo.io/) - 现代的垃圾邮件保护工具。用简单易用的垃圾邮件保护解决方案替代其他验证码方法。 ([源代码](https://github.com/mosparo/mosparo)) `MIT` `PHP`
@@ -2746,23 +2736,23 @@ _相关: [个人仪表板](#个人仪表板)_
 - [Music Service](https://thijstakken.github.io/MusicService/) - 服务器和服务的监控与告警平台。 ([源代码](https://github.com/thijstakken/MusicService)) `GPL-3.0` `Docker`
 - [Naemon](https://www.naemon.org/) - 基于 Nagios 4 内核的网络监控工具，性能增强并有新特性。 ([源代码](https://github.com/naemon/naemon-core)) `GPL-2.0` `C`
 - [Nagios](https://www.nagios.org/) - 计算机系统、网络和基础设施监控软件。 ([源代码](https://github.com/NagiosEnterprises/nagioscore)) `GPL-2.0` `C`
-- [Netdata](https://www.netdata.cloud) - 实时基础设施监控平台。支持数百种指标的自动检测、可视化和告警。 ([源代码](https://github.com/netdata/netdata)) `GPL-3.0` `C/Go/Docker`
+- [Netdata](https://www.netdata.cloud) - 全栈可观测性平台，涵盖指标、日志、链路、拓扑与异常检测。 ([源代码](https://github.com/netdata/netdata)) `GPL-3.0` `C/Go/Docker`
 - [NetXMS](https://www.netxms.org/) - 开源网络与基础设施监控和管理。 ([源代码](https://github.com/netxms/netxms)) `LGPL-3.0/GPL-3.0` `Java/C++/C`
 - [Nezha](https://nezha.wiki/en_US/) - 轻量级服务器与网站监控及运维工具。 ([源代码](https://github.com/nezhahq/nezha)) `Apache-2.0` `Go/Shell`
-- [Nightingale](https://n9e.github.io) - 开源告警监控平台，兼容 Prometheus、VictoriaMetrics、Elasticsearch 等数据源。支持告警管理和可视化。 ([源代码](https://github.com/ccfos/nightingale)) `Apache-2.0` `Go/Docker`
-- [Notifiarr](https://notifiarr.wiki) - 服务器和服务的监控与告警平台。 即时通讯和社交平台。 ([源代码](https://github.com/Notifiarr/notifiarr)) `GPL-3.0` `Docker`
+- [Nightingale](https://n9e.github.io) - 面向指标、日志与数据库的开源自托管告警平台，内置 AI 智能体与 MCP 服务。 ([源代码](https://github.com/ccfos/nightingale)) `Apache-2.0` `Go/Docker`
+- [Notifiarr](https://notifiarr.wiki) - Notifiarr.com 的客户端集成工具。 ([源代码](https://github.com/Notifiarr/notifiarr)) `GPL-3.0` `Docker`
 - [Nutify](https://github.com/DartSteven/Nutify) - 服务器和服务的监控与告警平台。 `GPL-3.0` `Docker`
 - [Observium Community Edition](http://www.observium.org/) - 网络监控与管理平台，提供实时网络健康与性能洞察。 ([源代码](https://github.com/DanielleHuisman/observium-community-edition)) `QPL-1.0` `PHP`
 - [OneUptime](https://oneuptime.com) - 用于监控和管理在线服务的综合解决方案。 ([源代码](https://github.com/oneuptime/oneuptime)) `Apache-2.0` `Docker`
 - [Open DroneLog](https://www.opendronelog.com) - 服务器和服务的实时监控与状态检测平台。 ([源代码](https://github.com/arpanghosh8453/open-dronelog)) `GPL-3.0` `Docker`
 - [openITCOCKPIT Community Edition](https://openitcockpit.io/) - 监控套件，支持与 Naemon、Checkmk、Grafana 等无缝集成。 ([演示](https://demo.openitcockpit.io/), [源代码](https://github.com/it-novum/openITCOCKPIT)) `GPL-3.0` `deb/Docker`
-- [OpenReplay](https://openreplay.com) - 开源会话回放和产品分析平台（FullStory 替代品）。支持用户行为追踪、错误监控和性能分析。 ([源代码](https://github.com/openreplay/openreplay)) `AGPL-3.0` `TypeScript/Docker`
+- [OpenReplay](https://openreplay.com) - 可自托管的会话回放、协同浏览与产品分析平台。 ([源代码](https://github.com/openreplay/openreplay)) `AGPL-3.0` `TypeScript/Docker`
 - [Operational.co](https://operational.co) - 在实时时间线中接收来自您产品的警报。 ([演示](https://app.operational.co/?signinas=kevin), [源代码](https://github.com/operational-co/operational.co)) `AGPL-3.0` `Node.js/Docker`
-- [Oshi](https://github.com/oshi/oshi) - Oshi 是一个自托管的  应用。 `MIT` `Docker`
+- [Oshi](https://github.com/oshi/oshi) - 获取原生操作系统与硬件信息的库。 `MIT` `Docker`
 - [PatchMon](https://patchmon.net) - 服务器和服务的监控与告警平台。 ([源代码](https://github.com/PatchMon/PatchMon)) `GPL-3.0` `Docker`
 - [PeaNUT](https://github.com/Brandawg93/PeaNUT) - VPN 和网络安全连接工具。 `GPL-3.0` `Docker`
 - [Peekaping](https://github.com/0xfurai/peekaping) - 服务器和服务的监控与告警平台。 `GPL-3.0` `Docker`
-- [Perfice](https://perfice.adoe.dev) - Perfice 是一个自托管的  应用。 ([源代码](https://github.com/p0lloc/perfice)) `GPL-3.0` `Docker`
+- [Perfice](https://perfice.adoe.dev) - 使用 Svelte 5 编写的自我追踪应用。 ([源代码](https://github.com/p0lloc/perfice)) `GPL-3.0` `Docker`
 - [Performance Co-Pilot](http://pcp.io) - 轻量级、分布式系统性能分析框架。 ([源代码](https://github.com/performancecopilot/pcp)) `LGPL-2.1/GPL-2.0` `C`
 - [Perses](https://perses.dev) - 服务器和服务的监控与告警平台。 ([源代码](https://github.com/perses/perses)) `GPL-3.0` `Docker`
 - [PHP Server Monitor](https://www.phpservermonitor.org/) - 开源服务器和网站监控工具。 ([源代码](https://github.com/phpservermon/phpservermon)) `GPL-3.0` `PHP`
@@ -2780,9 +2770,8 @@ _相关: [个人仪表板](#个人仪表板)_
 - [Self-Hosted Metrics](https://self-hosted-metrics.com) - 服务器和服务的实时监控与状态检测平台。 ([源代码](https://github.com/kOlapsis/shm)) `GPL-3.0` `Docker`
 - [selfh.st/icons](https://selfh.st/icons) - 服务器和服务的实时监控与状态检测平台。 ([源代码](https://github.com/selfhst/icons)) `GPL-3.0` `Docker`
 - [Sensu](https://sensu.io/) - 针对弹性基础设施和分布式应用的监控工具。 ([源代码](https://github.com/sensu/sensu-go)) `MIT` `Go`
-- [Server Bee Backend](https://github.com/ZingerLittleBee/server_bee-backend) - Server Bee Backend 是一个自托管的  应用。 `MIT` `Docker`
-- [Servermmon](https://github.com/souying/serverMmon) - Servermmon 是一个自托管的  应用。 `MIT` `Docker`
-- [SigNoz](https://signoz.io) - 开源应用可观测性平台（DataDog/NewRelic 替代品）。支持分布式追踪、指标和日志管理。 ([源代码](https://github.com/SigNoz/signoz)) `MIT` `TypeScript/Go/Docker`
+- [Server Bee Backend](https://github.com/ZingerLittleBee/server_bee-backend) - Server Bee 旧版后端代码的冻结快照。 `MIT` `Docker`
+- [SigNoz](https://signoz.io) - 基于 OpenTelemetry 的开源可观测性平台，统一日志、指标与链路追踪。 ([源代码](https://github.com/SigNoz/signoz)) `MIT` `TypeScript/Go/Docker`
 - [SoFE](https://github.com/chkpwd/sofe) - 服务器和服务的监控与告警平台。 `GPL-3.0` `Docker`
 - [Statping-ng](https://statping-ng.github.io) - 自托管状态页面和监控平台。 ([源代码](https://github.com/statping-ng/statping-ng)) `MIT` `Docker`
 - [Statping](https://github.com/statping/statping) - 自托管状态页面和监控平台。 `MIT` `Docker`
@@ -2798,7 +2787,7 @@ _相关: [个人仪表板](#个人仪表板)_
 - [Watchyourports](https://github.com/aceberg/WatchYourPorts) - 端口监控工具。 `MIT` `Docker`
 - [Wazuh](https://wazuh.com/) - 统一 XDR 与 SIEM，保护终端和云工作负载。 ([源代码](https://github.com/wazuh/wazuh)) `GPL-2.0` `C`
 - [Webmonitor](https://github.com/LogicJake/WebMonitor) - 服务器和服务的实时监控与状态检测平台。 `MIT` `Docker`
-- [WGDashboard](https://github.com/WGDashboard/WGDashboard) - WGDashboard 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [WGDashboard](https://github.com/WGDashboard/WGDashboard) - 基于 Python 与 Vue.js 的 WireGuard 管理仪表板。 `GPL-3.0` `Docker`
 - [World Monitor](https://github.com/koala73/worldmonitor) - 实时全球情报监控仪表板，聚合多源信息。 `GPL-3.0` `Docker`
 - [Zabbix](https://www.zabbix.com/) - 企业级网络与应用监控软件。 ([源代码](https://git.zabbix.com/projects/ZBX/repos/zabbix/browse)) `GPL-2.0` `C`
 
@@ -2817,7 +2806,7 @@ _相关: [静态网站生成器](#静态网站生成器), [流媒体 - 视频流
 - [Cupdate](https://alexgustafsson.github.io/cupdate/) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/AlexGustafsson/cupdate)) `GPL-3.0` `Docker`
 - [Damselfly](https://damselfly.info) - 针对大量图像集合的快速服务器端照片管理系统。包括人脸检测、人脸和物体识别、强大的搜索和 EXIF 关键字标记。支持 Linux、MacOS 和 Windows。 ([源代码](https://github.com/webreaper/damselfly)) `GPL-3.0` `Docker/C#/.NET`
 - [Digiface](https://ladigitale.dev/digiface/) - 使用 Avataaars 库创建头像（法语文档）。 ([演示](https://ladigitale.dev/digiface/), [源代码](https://codeberg.org/ladigitale/digiface)) `AGPL-3.0` `Node.js`
-- [docker-staticmaps](https://dietrichmax.github.io/docker-staticmaps/) - 容器化部署和管理工具。 地图和地理位置服务平台。 ([源代码](https://github.com/dietrichmax/docker-staticmaps)) `GPL-3.0` `Docker`
+- [docker-staticmaps](https://dietrichmax.github.io/docker-staticmaps/) - 生成静态地图图片的 API 服务。 ([源代码](https://github.com/dietrichmax/docker-staticmaps)) `GPL-3.0` `Docker`
 - [Ente](https://ente.com/) - 一个端到端加密的照片分享平台（Google Photos 和 Apple Photos 的替代品）。 ([源代码](https://github.com/ente/ente)) `AGPL-3.0` `Docker/Node.js/Go`
 - [Flyimg](https://flyimg.io) - 实时调整和裁剪图像。使用ImageMagick、高效的缓存系统，获得经过MozJPEG、WebP或PNG优化的图像。 ([演示](https://demo.flyimg.io), [源代码](https://github.com/flyimg/flyimg)) `MIT` `Docker`
 - [Foldergram](https://foldergram.github.io) - 照片管理和相册展示平台。 ([源代码](https://github.com/foldergram/foldergram)) `GPL-3.0` `Docker`
@@ -2830,7 +2819,7 @@ _相关: [静态网站生成器](#静态网站生成器), [流媒体 - 视频流
 - [Immich](https://immich.app/) - 直接从您的手机备份照片和视频的解决方案（Google Photos 的替代品）。 ([演示](https://github.com/immich-app/immich#demo), [源代码](https://github.com/immich-app/immich)) `AGPL-3.0` `Docker`
 - [Kriti Images](https://kritiimages.com) - 照片管理和相册展示平台。 ([源代码](https://github.com/kritihq/kriti-images)) `Apache-2.0` `Docker`
 - [LibrePhotos](https://github.com/LibrePhotos/librephotos) - 照片管理服务，注重酷炫的图表展示（Google Photos 的替代品）。 ([客户端](https://docs.librephotos.com/docs/user-guide/mobile/)) `MIT` `Python/Docker`
-- [Lsky Pro](https://github.com/wisp-x/lsky-pro) - Lsky Pro 是一个自托管的  应用。 `MIT` `Docker`
+- [Lsky Pro](https://github.com/wisp-x/lsky-pro) - 支持多云存储的在线图片相册与图床系统。 `MIT` `Docker`
 - [Lychee](https://lycheeorg.github.io/) - 基于网格与相册的照片管理系统。 ([源代码](https://github.com/LycheeOrg/Lychee)) `MIT` `PHP/Docker`
 - [Mazanoke](https://MAZANOKE.com) - 照片管理和相册展示平台。 ([源代码](https://github.com/civilblur/mazanoke)) `GPL-3.0` `Docker`
 - [Mediagoblin](https://mediagoblin.org) - 任何人都可以搭建的媒体发布平台（Flickr、YouTube、SoundCloud 的替代品）。 ([源代码](https://git.savannah.gnu.org/cgit/mediagoblin.git/tree/)) `AGPL-3.0` `Python`
@@ -2847,16 +2836,16 @@ _相关: [静态网站生成器](#静态网站生成器), [流媒体 - 视频流
 - [PiGallery 2](https://bpatrik.github.io/pigallery2/) - 以目录为核心的照片图库网站，界面丰富，并针对低资源服务器运行进行了优化。 ([源代码](https://github.com/bpatrik/pigallery2)) `MIT` `Docker/Node.js`
 - [Piwigo](https://piwigo.org/) - 用于 web 的相册软件，由积极的用户和开发人员社区构建。 ([源代码](https://github.com/Piwigo/Piwigo)) `GPL-2.0` `PHP`
 - [PruneMate](https://prunemate.org) - 容器化部署和管理工具。 ([源代码](https://github.com/anoniemerd/PruneMate)) `GPL-3.0` `Docker`
-- [Ralbum](https://github.com/ralbum/ralbum) - Ralbum 是一个自托管的  应用。 `MIT` `Docker`
+- [Ralbum](https://github.com/ralbum/ralbum) - 简洁的照片查看与相册应用。 `MIT` `Docker`
 - [Rgallery](https://github.com/robbymilo/rgallery) - 照片管理和相册展示平台。 `MIT` `Docker`
 - [ShotShare](https://github.com/mdshack/shotshare) - 照片管理和相册展示平台。 `MIT` `Docker`
 - [SnapOtter](https://snapotter.com) - 200 多种用于转换和编辑图片、视频、音频和 PDF 的 Web 工具套件，包含基于图层的图像编辑器、OCR、转录、背景移除和批处理管道（SmallPDF、iLovePDF、CloudConvert 的替代品）。 ([演示](https://demo.snapotter.com), [源代码](https://github.com/snapotter-hq/SnapOtter)) `AGPL-3.0` `Docker`
 - [SPIS](https://github.com/gbbirkisson/spis) - 一个简单、轻量且快速的媒体服务器，具有良好的移动支持。 `GPL-3.0` `Docker/Rust`
-- [Szurubooru](https://github.com/rr-/szurubooru) - Szurubooru 是一个自托管的  应用。 `MIT` `Docker`
+- [Szurubooru](https://github.com/rr-/szurubooru) - Danbooru 风格的图片论坛引擎。 `MIT` `Docker`
 - [This week in past](https://github.com/RouHim/this-week-in-past) - 聚合了来自以往年份的本周拍摄的图片，并在网页上以简单的幻灯片形式呈现。 `MIT` `Docker/Rust`
 - [Thumbor](http://thumbor.org/) - 一项智能图像服务，支持按需裁剪、调整大小、应用滤镜和优化图像。 ([源代码](https://github.com/thumbor/thumbor)) `MIT` `Python/Docker`
 - [Unregistry](https://github.com/psviderski/unregistry) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 `GPL-3.0` `Docker`
-- [withoutbg](https://github.com/withoutbg/withoutbg-inference) - withoutbg 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [withoutbg](https://github.com/withoutbg/withoutbg-inference) - withoutBG 开源 ONNX 背景移除模型的 Docker 镜像与 FastAPI 服务。 `GPL-3.0` `Docker`
 - [WoLi WebGUI](https://github.com/RemyFV/WoLi-webgui) - 文件传输和共享工具。 `MIT` `Docker`
 - [WUD](https://getwud.github.io/wud/) - 容器化部署和管理工具。 ([源代码](https://github.com/getwud/wud)) `GPL-3.0` `Docker`
 - [Zenphoto](https://www.zenphoto.org/) - 开源图库和CMS项目。 ([源代码](https://github.com/zenphoto/zenphoto)) `GPL-2.0` `PHP`
@@ -2870,40 +2859,40 @@ _相关: [静态网站生成器](#静态网站生成器), [流媒体 - 视频流
 
 _相关: [笔记工具](#笔记工具), [维基](#维基), [数据库管理](#数据库管理)_
 
-- [Ackify](https://ackify.eu) - 🔏 Proof of Read. 合规 made 简单. ([源代码](https://github.com/kOlapsis/ackify)) `GPL-3.0` `Go`
-- [Alexandrie](https://alexandrie-hub.fr) - 📚 The 开源, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant 团队, OIDC/SSO, and local S3 backups. 部署 in one command. ([源代码](https://github.com/Smaug6739/Alexandrie)) `GPL-3.0` `TypeScript/Docker`
+- [Ackify](https://ackify.eu) - 面向合规审计的「已读确认」签署与记录服务。 ([源代码](https://github.com/kOlapsis/ackify)) `GPL-3.0` `Go`
+- [Alexandrie](https://alexandrie-hub.fr) - 离线优先的开源 Notion、Obsidian 与 Confluence 替代品，支持高级 Markdown 与多租户团队。 ([源代码](https://github.com/Smaug6739/Alexandrie)) `GPL-3.0` `TypeScript/Docker`
 - [Anchor](https://github.com/ZhFahim/anchor) - Offline first, self hostable 笔记 taking application。 `GPL-3.0` `TypeScript`
 - [Atlantis](https://github.com/Fantastic-Computing-Machine/atlantis) - 知识库和文档管理平台。 `MIT` `Docker`
 - [Atomic Server](https://atomicserver.eu/) - 具有文档（类似于 Notion）、表格、搜索和强大的关联数据 API 的知识图数据库。轻量级、非常快速，且无运行时依赖。 ([演示](https://atomicdata.dev/), [源代码](https://github.com/ontola/atomic-server)) `MIT` `Docker/Rust`
-- [Cryptgeon](https://cryptgeon.org/) - 知识管理和文档协作平台。 地图和地理位置服务平台。 ([源代码](https://github.com/cupcakearmy/cryptgeon)) `GPL-3.0` `Docker`
+- [Cryptgeon](https://cryptgeon.org/) - 受 PrivNote 启发的安全笔记与文件分享服务。 ([源代码](https://github.com/cupcakearmy/cryptgeon)) `GPL-3.0` `Docker`
 - [Digimindmap](https://ladigitale.dev/digimindmap/#/) - 创建简单的思维导图（法语文档）。 ([演示](https://ladigitale.dev/digimindmap/#/), [源代码](https://codeberg.org/ladigitale/digimindmap)) `AGPL-3.0` `Node.js/PHP`
-- [Django Mdict](https://github.com/jiangnianshun/django-mdict) - Django Mdict 是一个自托管的  应用。 `MIT` `Docker`
-- [Docusaurus](https://docusaurus.io) - Docusaurus 是一个自托管的  应用。 ([源代码](https://github.com/facebook/docusaurus)) `GPL-3.0` `Docker`
-- [DumbPad](https://github.com/DumbWareio/DumbPad) - DumbPad 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [EteSync](https://www.etesync.com) - 知识管理和文档协作平台。 日历和日程管理服务。 ([源代码](https://github.com/etesync/server)) `MIT` `Docker`
-- [eziwiki](https://github.com/i3months/eziwiki) - eziwiki 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [Flask Mdict](https://github.com/liuyug/flask-mdict) - Flask Mdict 是一个自托管的  应用。 `MIT` `Docker`
-- [Glass Keep](https://github.com/nikunjsingh93/react-glass-keep) - Glass Keep 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [Haptic](https://haptic.md) - Haptic 是一个自托管的  应用。 ([源代码](https://github.com/chroxify/haptic)) `Apache-2.0` `Docker`
+- [Django Mdict](https://github.com/jiangnianshun/django-mdict) - 基于 Django 实现的 MDict 词典查询工具。 `MIT` `Docker`
+- [Docusaurus](https://docusaurus.io) - 易于维护的开源文档网站构建工具。 ([源代码](https://github.com/facebook/docusaurus)) `GPL-3.0` `Docker`
+- [DumbPad](https://github.com/DumbWareio/DumbPad) - 支持协作编辑、模糊搜索与 Markdown 预览的简易记事本。 `Apache-2.0` `Docker`
+- [EteSync](https://www.etesync.com) - EteSync 的 Etebase 服务端，用于运行你自己的加密同步服务。 ([源代码](https://github.com/etesync/server)) `MIT` `Docker`
+- [eziwiki](https://github.com/i3months/eziwiki) - 基于 Next.js 的 Markdown 维基生成器，支持图谱视图与搜索。 `Apache-2.0` `Docker`
+- [Flask Mdict](https://github.com/liuyug/flask-mdict) - 基于 Flask 的在线 MDict 词典查询服务。 `MIT` `Docker`
+- [Glass Keep](https://github.com/nikunjsingh93/react-glass-keep) - Glass 设计风格的 Google Keep 替代笔记应用，包含服务端、桌面客户端与 PWA。 `Apache-2.0` `Docker`
+- [Haptic](https://haptic.md) - 本地优先、注重隐私的开源 Markdown 笔记应用。 ([源代码](https://github.com/chroxify/haptic)) `Apache-2.0` `Docker`
 - [LibreKB](https://librekb.com/) - 基于 Web 的知识库解决方案。简单的 Web 应用，可在几乎所有支持 PHP 和 MySQL 的 Web 服务器或托管提供商上运行。 ([源代码](https://github.com/michaelstaake/LibreKB/)) `GPL-3.0` `PHP`
 - [Marmot](https://marmotdata.io) - 数据目录，用于发现和整理技术栈中的数据库、API、消息队列和管道等数据资产。 ([演示](https://demo.marmotdata.io), [源代码](https://github.com/marmotdata/marmot)) `MIT` `Docker`
 - [memEx](https://memex-app.shibao.dev) - 受 Zettelkasten 和 org-mode 启发的结构化个人知识库。 ([源代码](https://gitlab.com/shibaobun/memex)) `AGPL-3.0` `Docker`
-- [Minne](https://github.com/perstarkse/minne) - 知识管理和文档协作平台。 电子书和阅读管理平台。 `GPL-3.0` `Docker`
+- [Minne](https://github.com/perstarkse/minne) - 稍后读与个人知识管理工具。 `GPL-3.0` `Docker`
 - [MkDocs](https://www.mkdocs.org) - 基于 Markdown 的项目文档生成器，简洁快速。 ([源代码](https://github.com/mkdocs/mkdocs)) `Apache-2.0` `Docker`
-- [Nanote](https://github.com/omarmir/nanote) - Nanote 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Nanote](https://github.com/omarmir/nanote) - 基于文件系统存储的轻量自托管笔记应用。 `GPL-3.0` `Docker`
 - [NoteDiscovery](https://www.notediscovery.com/) - 采用纯文件存储的 Markdown 笔记应用，带图谱视图和 MCP 集成（Obsidian、Notion 的替代品）。 ([演示](https://gamosoft-notediscovery-demo.hf.space), [源代码](https://github.com/gamosoft/NoteDiscovery)) `MIT` `Docker/Python`
-- [Owlistic](https://owlistic-notes.github.io/owlistic/) - Owlistic 是一个自托管的  应用。 ([源代码](https://github.com/owlistic-notes/owlistic)) `MIT` `Docker`
-- [PortNote](https://github.com/crocofied/PortNote) - 知识管理和文档协作平台。 网站统计和数据分析平台。 `MIT` `Docker`
-- [Poznote](https://poznote.com) - Poznote 是一个自托管的  应用。 ([源代码](https://github.com/timothepoznanski/poznote)) `GPL-3.0` `Docker`
-- [Project N.O.M.A.D.](https://github.com/Crosstalk-Solutions/project-nomad) - Project N.O.M.A.D. 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Owlistic](https://owlistic-notes.github.io/owlistic/) - 支持实时同步的免费开源笔记应用。 ([源代码](https://github.com/owlistic-notes/owlistic)) `MIT` `Docker`
+- [PortNote](https://github.com/crocofied/PortNote) - 追踪记录已占用端口的工具。 `MIT` `Docker`
+- [Poznote](https://poznote.com) - 简洁易用的自托管笔记应用。 ([源代码](https://github.com/timothepoznanski/poznote)) `GPL-3.0` `Docker`
+- [Project N.O.M.A.D.](https://github.com/Crosstalk-Solutions/project-nomad) - 离线优先的知识与教育服务器，内置维基百科、书籍、课程与地图。 `GPL-3.0` `Docker`
 - [ProperDocs](https://properdocs.org/) - 知识库和文档管理平台。 ([源代码](https://github.com/ProperDocs/properdocs)) `GPL-3.0` `Docker`
-- [Silicon Notes](https://github.com/cu/silicon) - Silicon Notes 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Silicon Notes](https://github.com/cu/silicon) - 简洁的 Web 端个人知识库。 `GPL-3.0` `Docker`
 - [SiYuan](https://b3log.org/siyuan/) - 一个隐私优先的个人知识管理软件，使用typescript和golang编写。 ([源代码](https://github.com/siyuan-note/siyuan)) `AGPL-3.0` `Docker/Go`
-- [SkySend](https://skysend.app) - 知识管理和文档协作平台。 文件传输和共享工具。 ([源代码](https://github.com/Skyfay/SkySend)) `GPL-3.0` `Docker`
-- [Speakr](https://github.com/murtaza-nasir/speakr) - Speakr 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [SkySend](https://skysend.app) - 极简的端到端加密自托管文件与笔记分享服务，采用零知识架构。 ([源代码](https://github.com/Skyfay/SkySend)) `GPL-3.0` `Docker`
+- [Speakr](https://github.com/murtaza-nasir/speakr) - 个人自托管的音频录音转录 Web 应用。 `GPL-3.0` `Docker`
 - [TeamMapper](https://github.com/b310-digital/teammapper) - 托管并创建自己的思维导图。与团队共享思维导图会话，并在思维导图上进行实时协作。 ([演示](https://map.kits.blog)) `MIT` `Docker/Node.js`
-- [Zen Notes](https://www.sheshbabu.com/zen/) - Zen Notes 是一个自托管的  应用。 ([源代码](https://github.com/sheshbabu/zen)) `GPL-3.0` `Docker`
-- [ZenNotes](https://zennotes.org) - ZenNotes 是一个自托管的  应用。 ([源代码](https://github.com/ZenNotes/zennotes)) `GPL-3.0` `Docker`
+- [Zen Notes](https://www.sheshbabu.com/zen/) - 单 Go 二进制的自托管笔记应用，笔记以 Markdown 存于 SQLite，支持全文搜索。 ([源代码](https://github.com/sheshbabu/zen)) `GPL-3.0` `Docker`
+- [ZenNotes](https://zennotes.org) - 键盘优先的本地 Markdown 笔记应用，支持 Vim 操作、图表与 MCP 集成。 ([源代码](https://github.com/ZenNotes/zennotes)) `GPL-3.0` `Docker`
 
 
 ### 社区支持农业（CSA）
@@ -2921,7 +2910,7 @@ _相关: [电子商务](#电子商务)_
 - [juntagrico](https://juntagrico.org/) - 社区花园和蔬菜合作社的管理平台。 ([源代码](https://github.com/juntagrico/juntagrico)) `LGPL-3.0` `Python`
 - [Open Food Network](https://www.openfoodnetwork.org/) - 本地食品的在线市场。它支持一系列独立的在线食品商店，将农民和食品中心与个人和本地企业连接起来。 ([源代码](https://github.com/openfoodfoundation/openfoodnetwork)) `AGPL-3.0` `Ruby`
 - [OpenOlitor](https://openolitor.org/) - OpenOlitor是一个社区支持农业团体的管理平台。 ([源代码](https://github.com/OpenOlitor/openolitor-server)) `AGPL-3.0` `Scala`
-- [Plant It](https://github.com/MDeLuise/plant-it) - Plant It 是一个自托管的  应用。 `MIT` `Docker`
+- [Plant It](https://github.com/MDeLuise/plant-it) - 开源的 Android 园艺伴侣应用。 `MIT` `Docker`
 - [teikei](https://github.com/teikei/teikei) - 一款基于众包数据的社区支持农业地图的网络应用。 ([演示](https://ernte-teilen.org/karte/#/)) `AGPL-3.0` `Node.js`
 
 
@@ -2936,64 +2925,64 @@ _相关: [维基](#维基)_
 - [AFFiNE](https://affine.pro) - 下一代知识库，融合文档、白板和数据库，Notion 和 Miro 的开源替代品。 ([源代码](https://github.com/toeverything/AFFiNE)) `MIT` `TypeScript/Docker`
 - [Audiodock](https://github.com/NasDock/AudioDock) - 声仓（AudioDock）一款音乐和有声书一体的本地化播放器，支持多端同步。 `MIT` `TypeScript/Docker`
 - [Blinko](https://blinko.space/) - 一款带有 AI 功能的个人笔记工具。 ([源代码](https://github.com/blinkospace/blinko)) `AGPL-3.0` `Docker`
-- [Codex.docs](https://github.com/codex-team/codex.docs) - Free 文档 app powered by Editor.js ecosystem。 `MIT` `TypeScript`
-- [Crumbs](https://github.com/bretzel-app/crumbs) - Crumbs by Bretzel - a 自托管, 隐私-first Google Keep alternative. Capture your thoughts, ideas and 笔记. Built with SvelteKit. `MIT` `TypeScript`
+- [Codex.docs](https://github.com/codex-team/codex.docs) - 基于 Editor.js 生态的免费文档应用。 `MIT` `TypeScript`
+- [Crumbs](https://github.com/bretzel-app/crumbs) - 注重隐私的自托管 Google Keep 替代品。 `MIT` `TypeScript`
 - [DailyTxT](https://github.com/PhiTux/DailyTxT) - 加密日记Web应用，可保存每天的个人记忆。包括搜索功能和加密文件上传。 ([演示](https://dailytxt.phitux.de)) `MIT` `Docker`
-- [Dockdash](https://github.com/dougmaitelli/DockDash) - Dockdash 是一个自托管的  应用。 `MIT` `Docker`
-- [Docling](https://github.com/docling-project/docling) - Docling 是一个自托管的  应用。 `MIT` `Docker`
-- [Docs Scraper](https://github.com/meilisearch/docs-scraper) - Docs Scraper 是一个自托管的  应用。 `MIT` `Docker`
+- [Dockdash](https://github.com/dougmaitelli/DockDash) - 可视化 Docker 容器与网络服务的自托管仪表板，可自动发现服务。 `MIT` `Docker`
+- [Docling](https://github.com/docling-project/docling) - 为生成式 AI 准备文档数据的工具。 `MIT` `Docker`
+- [Docs Scraper](https://github.com/meilisearch/docs-scraper) - 将文档抓取并索引到 Meilisearch 的工具。 `MIT` `Docker`
 - [Docs](https://docs.numerique.gouv.fr/) - 可扩展的协作式笔记、维基和文档平台。 ([源代码](https://github.com/suitenumerique/docs)) `MIT` `K8S`
 - [draw.io](https://draw.io) - 用于制作流程图、流程图、组织图、UML、ER和网络图的图表软件。 ([源代码](https://github.com/jgraph/drawio)) `Apache-2.0` `JavaScript/Docker`
-- [Drydock](https://github.com/CodesWhat/drydock) - Drydock 是一个自托管的  应用。 `MIT` `Docker`
-- [Fast Note Sync](https://github.com/haierkeys/obsidian-fast-note-sync) - 可私有化部署的 Obsidian 多端实时笔记同步插件，支持自动备份、版本历史和在线协作。需配合独立服务端使用。 `Apache-2.0` `TypeScript/Node.js`
+- [Drydock](https://github.com/CodesWhat/drydock) - 开源容器更新监控工具，支持 23 个镜像仓库、多种触发器、审计日志、OIDC 与 Prometheus 指标。 `MIT` `Docker`
+- [Fast Note Sync](https://github.com/haierkeys/obsidian-fast-note-sync) - 面向 Obsidian 用户的私密部署笔记实时同步服务。 `Apache-2.0` `TypeScript/Node.js`
 - [flatnotes](https://github.com/dullage/flatnotes) - 一个无数据库的笔记网页应用，使用扁平文件夹中的 Markdown 文件进行存储。 ([演示](https://demo.flatnotes.io)) `MIT` `Docker`
-- [Gitnote Extensions](https://github.com/zhaopengme/gitnote-extensions) - Gitnote Extensions 是一个自托管的  应用。 `MIT` `Docker`
+- [Gitnote Extensions](https://github.com/zhaopengme/gitnote-extensions) - GitNote 扩展集合。 `MIT` `Docker`
 - [HedgeDoc](https://hedgedoc.org/) - 跨所有平台的实时协作Markdown笔记，以前被称为CodiMD和HackMD CE。 ([演示](https://demo.hedgedoc.org/), [源代码](https://github.com/hedgedoc/hedgedoc)) `AGPL-3.0` `Docker/Node.js`
 - [Ignis](https://github.com/Nystik-gh/ignis) - 将 Obsidian 以自托管 Web 应用方式运行，通过 Obsidian 本地插件桥接，实现浏览器端访问。 `AGPL-3.0` `Node.js/Docker`
 - [Joplin](https://joplinapp.org/) - 具备 Markdown 编辑器和加密支持的笔记应用，适用于移动和桌面平台。在客户端运行，并通过自建 Nextcloud 实例或类似服务同步（Evernote 的替代品）。 ([源代码](https://github.com/laurent22/joplin)) `MIT` `Node.js`
-- [Jotsy](https://github.com/ohsayan/jotsy) - Jotsy is a 自托管, free and 开源 笔记 taking app with a goal of simplicity in mind。 `MIT` `Rust`
+- [Jotsy](https://github.com/ohsayan/jotsy) - 简洁的自托管免费开源笔记应用。 `MIT` `Rust`
 - [Jotty](https://jotty.page) - 轻量但功能强大的个人文件管理、笔记和清单替代方案。 ([源代码](https://github.com/fccview/jotty)) `AGPL-3.0` `Docker`
 - [Livebook](https://livebook.dev) - 实时协作的基于Markdown的笔记本应用，支持运行Elixir代码片段、TeX和Mermaid图表。可通过Docker或Elixir轻松部署。 ([源代码](https://github.com/livebook-dev/livebook)) `Apache-2.0` `Elixir/Docker`
 - [Many Notes](https://github.com/brufdev/many-notes) - 以简洁为设计理念的 Markdown 笔记 Web 应用。 `MIT` `Docker`
-- [Markdownxiaoshujiang](https://github.com/suziwen/markdownxiaoshujiang) - Markdownxiaoshujiang 是一个自托管的  应用。 `MIT` `Docker`
-- [Markor](https://github.com/gsantner/markor) - Markor 是一个自托管的  应用。 `MIT` `Docker`
-- [Md](https://github.com/doocs/md) - Md 是一个自托管的  应用。 `MIT` `Docker`
+- [Markdownxiaoshujiang](https://github.com/suziwen/markdownxiaoshujiang) - 本地优先、支持选择性同步的全平台知识管理与笔记软件。 `MIT` `Docker`
+- [Markor](https://github.com/gsantner/markor) - Android 端 Markdown 文本编辑器，支持笔记、待办与文件管理。 `MIT` `Docker`
+- [Md](https://github.com/doocs/md) - 简洁的微信 Markdown 编辑器，支持自定义主题、内容管理与多图床。 `MIT` `Docker`
 - [Memos](https://usememos.com/) - 基于 SQLite 数据库文件运行的知识库。 ([演示](https://demo.usememos.com/explore), [源代码](https://github.com/usememos/memos)) `MIT` `Docker/Go`
-- [Mindoc](https://github.com/mindoc-org/mindoc) - Mindoc 是一个自托管的  应用。 `MIT` `Docker`
-- [Mindwtr](https://mindwtr.app) - Mindwtr 是一个自托管的  应用。 ([源代码](https://github.com/dongdongbh/Mindwtr)) `GPL-3.0` `Docker`
-- [Minimamemosa](https://github.com/niteenautade/minimamemosa) - Minimamemosa 是一个自托管的  应用。 `MIT` `Docker`
-- [Moredoc](https://github.com/mnt-ltd/moredoc) - Moredoc 是一个自托管的  应用。 `MIT` `Docker`
-- [Neno](https://github.com/openneno/neno) - Neno 是一个自托管的  应用。 `MIT` `Docker`
+- [Mindoc](https://github.com/mindoc-org/mindoc) - 使用 Go 与 Beego 框架实现的在线接口文档管理系统。 `MIT` `Docker`
+- [Mindwtr](https://mindwtr.app) - 面向桌面与移动端的免费 GTD 待办应用，可离线使用且无需账号。 ([源代码](https://github.com/dongdongbh/Mindwtr)) `GPL-3.0` `Docker`
+- [Minimamemosa](https://github.com/niteenautade/minimamemosa) - 使用 Rust 编写的轻量级备忘录与笔记应用。 `MIT` `Docker`
+- [Moredoc](https://github.com/mnt-ltd/moredoc) - 基于 Go 的开源文库系统，类似百度文库。 `MIT` `Docker`
+- [Neno](https://github.com/openneno/neno) - 随手记录想法的轻量笔记应用。 `MIT` `Docker`
 - [Neverkin](https://neverkin.com/) - 协作写作、世界观构建和 D&D 战役规划应用，提供整理笔记和故事的工具。 ([演示](https://app.neverkin.com/guest-login), [源代码](https://github.com/Tenebrie/neverkin/)) `GPL-3.0` `Node.js/Docker`
 - [Note Mark](https://notemark.docs.enchantedcode.co.uk/) - 极简的基于 Web 的 Markdown 笔记应用。 ([源代码](https://github.com/enchant97/note-mark)) `AGPL-3.0` `Docker`
-- [Noteflow](https://github.com/Xafloc/NoteFlow) - Noteflow 是一个自托管的  应用。 `MIT` `Docker`
-- [Notepad](https://github.com/Athlon1600/notepad) - Notepad 是一个自托管的  应用。 `MIT` `Docker`
+- [Noteflow](https://github.com/Xafloc/NoteFlow) - 轻量的笔记与任务管理应用，让思绪与待办自然流动。 `MIT` `Docker`
+- [Notepad](https://github.com/Athlon1600/notepad) - 基于 Vue 与 Node.js 构建的安全笔记 Web 应用。 `MIT` `Docker`
 - [Notesnook](https://notesnook.com) - 开源端到端加密笔记应用（Evernote 替代品）。支持 Markdown、标签、组织和跨平台同步。 ([源代码](https://github.com/streetwriters/notesnook)) `GPL-3.0` `TypeScript/Docker`
-- [Nowen Note](https://github.com/cropflre/nowen-note) - Nowen Note 是一个自托管的  应用。 `MIT` `Docker`
+- [Nowen Note](https://github.com/cropflre/nowen-note) - 自托管离线优先工作空间，整合富文本/Markdown、Office 文档、财资管理、思维导图与任务。 `MIT` `Docker`
 - [Obsidian LiveSync](https://github.com/vrtmrz/obsidian-livesync) - Obsidian 笔记的社区同步插件，支持自托管。 `GPL-3.0` `Docker`
 - [Obsidian Releases](https://github.com/obsidianmd/obsidian-releases) - 本地优先的笔记和知识管理平台。 `MIT` `Docker`
-- [Onenvr](https://github.com/cyb3rdoc/onenvr) - Onenvr 是一个自托管的  应用。 `MIT` `Docker`
-- [Open Notebook](https://github.com/lfnovo/open-notebook) - Open Notebook 是一个自托管的  应用。 `MIT` `Docker`
+- [Onenvr](https://github.com/cyb3rdoc/onenvr) - 统一管理所有摄像头的网络视频录像机。 `MIT` `Docker`
+- [Open Notebook](https://github.com/lfnovo/open-notebook) - Notebook LM 的开源实现，功能更灵活丰富。 `MIT` `Docker`
 - [Overleaf](https://www.overleaf.com/) - 基于Web的协作LaTeX编辑器。 ([源代码](https://github.com/overleaf/overleaf)) `AGPL-3.0` `Ruby`
-- [Pandawiki](https://github.com/chaitin/PandaWiki) - Pandawiki 是一个自托管的  应用。 `MIT` `Docker`
-- [Perlite](https://github.com/secure-77/Perlite) - Perlite 是一个自托管的  应用。 `MIT` `Docker`
+- [Pandawiki](https://github.com/chaitin/PandaWiki) - AI 大模型驱动的开源知识库搭建系统，可快速构建产品文档、技术文档与 FAQ。 `MIT` `Docker`
+- [Perlite](https://github.com/secure-77/Perlite) - 为 Obsidian 优化的 Web 端 Markdown 查看器。 `MIT` `Docker`
 - [Plainpad](https://plainpad.org) - 面向云端的现代笔记应用，充分利用了渐进式 Web 应用技术的优势特性。 ([演示](https://demo.plainpad.org), [源代码](https://github.com/alextselegidis/plainpad)) `GPL-3.0` `PHP`
 - [plumio](https://plumio.app/) - 支持实时预览、文档加密、多用户和多组织的 Markdown 笔记应用。 ([演示](https://demo.plumio.app/homepage), [源代码](https://github.com/albertasaftei/plumio)) `AGPL-3.0` `Node.js/Docker`
-- [Rediary](https://github.com/aceberg/rediary) - Rediary 是一个自托管的  应用。 `MIT` `Docker`
-- [Showdoc](https://github.com/star7th/showdoc) - Showdoc 是一个自托管的  应用。 `MIT` `Docker`
+- [Rediary](https://github.com/aceberg/rediary) - 情绪记录日记应用。 `MIT` `Docker`
+- [Showdoc](https://github.com/star7th/showdoc) - 适合 IT 团队在线共享 API 文档与技术文档的工具。 `MIT` `Docker`
 - [SilverBullet](https://silverbullet.md/) - 为黑客思维人群优化的笔记应用程序。 ([演示](https://play.silverbullet.md/), [源代码](https://github.com/silverbulletmd/silverbullet), [客户端](https://silverbullet.md/Libraries)) `MIT` `Docker/Deno`
-- [Stackedit](https://github.com/benweet/stackedit) - Stackedit 是一个自托管的  应用。 `MIT` `Docker`
+- [Stackedit](https://github.com/benweet/stackedit) - 浏览器内运行的 Markdown 编辑器。 `MIT` `Docker`
 - [Standard Notes](https://docs.standardnotes.com/self-hosting/getting-started) - 简单而私密的笔记应用。在完成更多工作的同时保护您的隐私。这就是Standard Notes。 ([演示](https://app.standardnotes.com/), [源代码](https://github.com/standardnotes/app)) `GPL-3.0` `Ruby`
-- [Tiddlywiki5](https://github.com/Jermolene/TiddlyWiki5) - Tiddlywiki5 是一个自托管的  应用。 `MIT` `Docker`
-- [Tolaria](https://github.com/refactoringhq/tolaria) - Tolaria 是一个自托管的  应用。 `MIT` `Docker`
-- [Trilium](https://github.com/zadam/trilium) - Trilium 是一个自托管的  应用。 `MIT` `Docker`
+- [Tiddlywiki5](https://github.com/Jermolene/TiddlyWiki5) - 可在浏览器、Node.js 等环境运行的单文件 JavaScript 维基。 `MIT` `Docker`
+- [Tolaria](https://github.com/refactoringhq/tolaria) - 管理 Markdown 知识库的桌面应用。 `MIT` `Docker`
+- [Trilium](https://github.com/zadam/trilium) - Trilium Notes 个人知识库应用。 `MIT` `Docker`
 - [TriliumNext Notes](https://github.com/TriliumNext/Trilium) - 跨平台分层笔记应用，专注于构建大型个人知识库（Trilium Notes 的分支）。 `AGPL-3.0` `Node.js/Docker/K8S`
 - [Turtl](https://turtl.it/) - 完全私密的个人数据库和笔记应用。 ([源代码](https://github.com/turtl)) `GPL-3.0` `CommonLisp`
-- [Vscode Memo](https://github.com/svsool/vscode-memo) - Vscode Memo 是一个自托管的  应用。 `MIT` `Docker`
-- [Web Clipper](https://github.com/webclipper/web-clipper) - Web Clipper 是一个自托管的  应用。 `MIT` `Docker`
+- [Vscode Memo](https://github.com/svsool/vscode-memo) - 基于 VS Code、支持双向链接的 Markdown 知识库。 `MIT` `Docker`
+- [Web Clipper](https://github.com/webclipper/web-clipper) - 支持 Notion、OneNote、Bear、语雀、Joplin 的网页剪藏扩展。 `MIT` `Docker`
 - [Writing](https://josephernest.github.io/writing/) - 轻量级无干扰文本编辑器，基于浏览器（支持Markdown和LaTeX）。写作时无延迟。 ([源代码](https://github.com/josephernest/writing)) `MIT` `JavaScript`
-- [Wxpusher Docs](https://github.com/wxpusher/wxpusher-docs) - Wxpusher Docs 是一个自托管的  应用。 `MIT` `Docker`
-- [Xnote](https://github.com/xupingmao/xnote) - Xnote 是一个自托管的  应用。 `MIT` `Docker`
+- [Wxpusher Docs](https://github.com/wxpusher/wxpusher-docs) - WxPusher 微信消息实时推送服务的说明文档。 `MIT` `Docker`
+- [Xnote](https://github.com/xupingmao/xnote) - 个人知识库与工具箱。 `MIT` `Docker`
 
 
 ### 维基
@@ -3040,21 +3029,21 @@ _另见: [Wikimatrix](https://www.wikimatrix.org/), [wiki软件清单 - Wikipedi
 
 _另见: [awesome-sysadmin/Monitoring](https://github.com/awesome-foss/awesome-sysadmin#monitoring)_
 
-- [Anti Ad](https://github.com/privacy-protection-tools/anti-AD) - 致力于成为中文区命中率最高的广告过滤列表，实现精确的广告屏蔽和隐私保护。anti-AD 现已支持 AdGuardHome，dnsmasq，Surge，Pi-Hole，Clash, mihomo，smartdns，sing-box 等网络组件。完全兼容常见的广告过滤工具所支持的各种广告过滤列表格式。 `MIT` `Docker`
+- [Anti Ad](https://github.com/privacy-protection-tools/anti-AD) - 致力于成为中文区命中率最高的广告过滤列表，支持 AdGuard Home 等 DNS 过滤工具。 `MIT` `Docker`
 - [beelzebub](https://beelzebub-honeypot.com/) `⚠` - 一个蜜罐框架，旨在提供高度安全的环境，用于检测和分析网络攻击。 ([源代码](https://github.com/beelzebub-labs/beelzebub)) `MIT` `Docker/K8S/Go`
 - [Canary Tokens](https://canarytokens.org) - 生成轻量级的嵌入式蜜罐触发器（称为金丝雀令牌）以检测未授权的访问。 ([源代码](https://github.com/thinkst/opencanary)) `BSD-3-Clause` `Docker/Python`
-- [Deskreen](https://github.com/pavlobu/deskreen) - Deskreen 是一个自托管的  应用。 `MIT` `Docker`
+- [Deskreen](https://github.com/pavlobu/deskreen) - 将任何带浏览器的设备变为电脑第二屏幕的工具。 `MIT` `Docker`
 - [DumbWhoIs](https://dumbwhois.dumbware.io/) - 域名 WHOIS 信息查询工具。 ([源代码](https://github.com/DumbWareio/DumbWhoIs)) `GPL-3.0` `Docker`
-- [Iperf](https://github.com/esnet/iperf) - Iperf 是一个自托管的  应用。 `MIT` `Docker`
-- [Lanlens](https://github.com/AlexRosbach/LanLens) - LanLens scans your local network, identifies devices by MAC/IP, and gives you a clean web UI to 文档, classify, and 连接 to them. `MIT` `Python/Docker`
-- [Meta Rules Dat](https://github.com/MetaCubeX/meta-rules-dat) - Meta Rules Dat 是一个自托管的  应用。 `MIT` `Docker`
+- [Iperf](https://github.com/esnet/iperf) - iperf3 的 TCP、UDP 与 SCTP 网络带宽测量工具。 `MIT` `Docker`
+- [Lanlens](https://github.com/AlexRosbach/LanLens) - 扫描本地网络并记录、分类和管理设备的工具。 `MIT` `Python/Docker`
+- [Meta Rules Dat](https://github.com/MetaCubeX/meta-rules-dat) - 适用于 mihomo 的规则数据库。 `MIT` `Docker`
 - [MyIP](https://ipcheck.ing) `⚠` - 全功能 IP 工具箱。轻松检查您的 IP 地址、IP 地理位置、DNS 泄漏检查、WebRTC 连接检查、速度测试、ping 测试、MTR 测试、检查网站可用性等。 ([演示](https://ipcheck.ing), [源代码](https://github.com/jason5ng32/MyIP)) `MIT` `Node.js/Docker`
 - [MySpeed](https://myspeed.dev/) - 速度测试分析软件，可显示您长达30天的互联网速度。 ([源代码](https://github.com/gnmyt/myspeed)) `MIT` `Docker/Node.js`
-- [Neko Master](https://github.com/foru17/neko-master) - Neko Master 是一个自托管的  应用。 `MIT` `Docker`
+- [Neko Master](https://github.com/foru17/neko-master) - 现代美观的网络流量可视化与分析仪表板。 `MIT` `Docker`
 - [NetAlertX](https://netalertx.com/) - 网络入侵和存在检测器。扫描连接到您网络的设备，并在发现新的未知设备时发出警报。 ([源代码](https://github.com/netalertx/NetAlertX)) `GPL-3.0` `Docker`
-- [Ntrace Core](https://github.com/nxtrace/NTrace-core) - Ntrace Core 是一个自托管的  应用。 `MIT` `Docker`
+- [Ntrace Core](https://github.com/nxtrace/NTrace-core) - 开源的 NextTrace 可视化路由追踪命令行工具。 `MIT` `Docker`
 - [PlugNPiN](https://deepspace2.github.io/PlugNPiN) - 自动抓取带有特定标签的容器，并在 Pi-Hole/AdGuard Home 中创建本地 DNS/CNAME 记录、在 Nginx Proxy Manager 中创建代理主机。 ([源代码](https://github.com/deepspace2/plugnpin)) `GPL-3.0` `Docker`
-- [Rustscan](https://github.com/RustScan/RustScan) - Rustscan 是一个自托管的  应用。 `MIT` `Docker`
+- [Rustscan](https://github.com/RustScan/RustScan) - 现代化的高速端口扫描工具。 `MIT` `Docker`
 - [Speed Test by OpenSpeedTest™](https://openspeedtest.com/) - 免费且开源的HTML5网络性能估算工具。 ([源代码](https://github.com/openspeedtest/Speed-Test)) `MIT` `Docker`
 - [Speedtest Tracker](https://docs.speedtest-tracker.dev/) - 监控你的互联网连接的性能和在线时间。 ([源代码](https://github.com/alexjustesen/speedtest-tracker)) `MIT` `Docker/K8S`
 - [Upsnap](https://github.com/seriousm4x/UpSnap) - 一款简单的远程唤醒（Wake on LAN，WOL）仪表板应用。唤醒网络中的设备并查看当前状态。 `MIT` `Go/Docker`
@@ -3114,60 +3103,60 @@ _相关: [物联网（IoT）](#物联网（iot）), [软件开发 - 持续集成
 - [Cronicle](https://cronicle.net/) - 简单的分布式任务调度程序和运行程序，具有基于网络的用户界面。 ([源代码](https://github.com/jhuckaby/Cronicle)) `MIT` `Node.js`
 - [Cronmaster](https://github.com/fccview/cronmaster) - Cronjob 管理用户界面，具有易读的语法、实时日志和您的 cronjob 的日志历史记录。 `AGPL-3.0` `Docker`
 - [Dagu](https://docs.dagu.cloud/) - 功能强大的 Cron 替代品，具有 Web UI。它允许您以声明性的 YAML 格式将命令之间的依赖关系定义为有向无环图（DAG）。 ([源代码](https://github.com/dagucloud/dagu)) `GPL-3.0` `Go/Docker`
-- [Decypharr](https://github.com/sirrobot01/decypharr) - Decypharr 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Decypharr](https://github.com/sirrobot01/decypharr) - 面向 Debrid 与 Usenet 的媒体下载网关。 `GPL-3.0` `Docker`
 - [Deployrr](https://www.deployrr.app) - 容器化部署和管理工具。 ([源代码](https://github.com/SimpleHomelab/Deployrr)) `GPL-3.0` `Docker`
 - [Discount Bandit](https://discount-bandit.cybrarist.com/) `⚠` - 跟踪多家商店（如 Amazon、Ebay、Walmart 等）的产品价格和库存状态。 ([源代码](https://github.com/Cybrarist/Discount-Bandit)) `GPL-3.0` `PHP/Docker`
 - [Dittofeed](https://www.dittofeed.com) - 全渠道客户互动和消息自动化平台（Braze、Customer.io、Iterable 的替代品）。 ([演示](https://demo.dittofeed.com/dashboard/journeys), [源代码](https://github.com/dittofeed/dittofeed)) `MIT` `Docker`
 - [Doco-CD](https://github.com/kimdre/doco-cd) - 容器化部署和管理工具。 `GPL-3.0` `Docker`
-- [Dynacat](https://dynacat.artur.zone/) - Dynacat 是一个自托管的  应用。 ([源代码](https://github.com/Panonim/dynacat)) `GPL-3.0` `Docker`
-- [Euserv Extend](https://github.com/CokeMine/EUserv_extend) - Euserv Extend 是一个自托管的  应用。 `MIT` `Docker`
-- [Figranium](https://figranium.dev) - Figranium 是一个自托管的  应用。 ([源代码](https://github.com/figranium/figranium)) `GPL-3.0` `Docker`
-- [Flow-Like](https://flow-like.com) - Flow-Like 是一个自托管的  应用。 ([源代码](https://github.com/Rheosoph/flow-like)) `GPL-3.0` `Docker`
+- [Dynacat](https://dynacat.artur.zone/) - 注重动态重载并易于与外部应用集成的仪表板。 ([源代码](https://github.com/Panonim/dynacat)) `GPL-3.0` `Docker`
+- [Euserv Extend](https://github.com/CokeMine/EUserv_extend) - 用于自动续期免费 EUserv IPv6 VPS 的 Python 脚本。 `MIT` `Docker`
+- [Figranium](https://figranium.dev) - 通过可视化积木搭建复杂浏览器工作流并通过 API 执行。 ([源代码](https://github.com/figranium/figranium)) `GPL-3.0` `Docker`
+- [Flow-Like](https://flow-like.com) - 强类型的企业级工作流自动化平台，集成 AI 能力。 ([源代码](https://github.com/Rheosoph/flow-like)) `GPL-3.0` `Docker`
 - [flowctl](https://flowctl.net) - 支持审批、远程执行和调度的自助式工作流执行平台。 ([演示](https://demo.flowctl.net), [源代码](https://github.com/cvhariharan/flowctl)) `Apache-2.0` `Go/Docker`
 - [Fredy](https://fredy.orange-coding.net/) `⚠` - 在德国的平台如 ImmoScout24、Immowelt 等上搜索新的公寓、房屋和套房，并通过 Slack、Telegram 等即时将结果发送给您。 ([演示](https://fredy-demo.orange-coding.net), [源代码](https://github.com/orangecoding/fredy)) `Apache-2.0` `Node.js/Docker`
 - [Gisia](https://gisia.dev) - 自托管的个人 DevOps 平台，集成项目管理、CI/CD 和环境部署。 ([源代码](https://github.com/gisiahq/gisia)) `AGPL-3.0` `Ruby/Docker`
 - [GNU Make](https://www.gnu.org/software/make/) - 最流行的自动化构建工具之一，适用于多种用途。make 控制从源文件生成可执行文件和其他非源文件。 ([源代码](https://git.savannah.gnu.org/cgit/make.git)) `GPL-3.0` `C`
 - [gocron](https://github.com/flohoss/gocron) - 任务调度器，允许用户通过简单的 YAML 配置文件指定定期任务。 `MIT` `Docker`
 - [Gradle](https://gradle.org/) - 另一种构建自动化系统。 ([源代码](https://github.com/gradle/gradle)) `Apache-2.0` `Groovy/Java`
-- [GrowChief](https://growchief.com) - GrowChief 是一个自托管的  应用。 ([源代码](https://github.com/growchief/growchief)) `Apache-2.0` `Docker`
+- [GrowChief](https://growchief.com) - 社交媒体自动化外联营销工具。 ([源代码](https://github.com/growchief/growchief)) `Apache-2.0` `Docker`
 - [Habitat](https://gethabitat.org/) - 面向本地社区的平台。 ([源代码](https://github.com/carlnewton/habitat)) `AGPL-3.0` `Docker`
-- [HabitSync](https://github.com/jofoerster/habitsync) - HabitSync 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [HabitSync](https://github.com/jofoerster/habitsync) - 自托管习惯追踪应用，支持目标设定与好友挑战。 `GPL-3.0` `Docker`
 - [HandBrake Web](https://github.com/TheNickOfTime/handbrake-web) - 通过 Web 界面在无头设备上使用一个或多个 HandBrake 视频转码器实例。 `AGPL-3.0` `Docker`
 - [Huginn](https://github.com/huginn/huginn) - 构建可以为你监控和行动的代理程序。 `MIT` `Ruby`
-- [Invio](https://invio.dev) - Invio 是一个自托管的  应用。 ([源代码](https://github.com/kittendevv/Invio)) `GPL-3.0` `Docker`
-- [Invoicerr](https://docs.invoicerr.app/) - Invoicerr 是一个自托管的  应用。 ([源代码](https://github.com/invoicerr-app/invoicerr)) `GPL-3.0` `Docker`
+- [Invio](https://invio.dev) - 简洁的自托管开票工具。 ([源代码](https://github.com/kittendevv/Invio)) `GPL-3.0` `Docker`
+- [Invoicerr](https://docs.invoicerr.app/) - 面向自由职业者的开票应用，支持报价、发票、收款追踪与安全电子签名。 ([源代码](https://github.com/invoicerr-app/invoicerr)) `GPL-3.0` `Docker`
 - [Kestra](https://kestra.io) - 基于事件驱动的、与语言无关的平台，用于创建、调度和监视工作流。通过代码协调数据管道和任务，如ETL和ELT。 ([源代码](https://github.com/kestra-io/kestra)) `Apache-2.0` `Docker`
 - [Kibitzr](https://kibitzr.github.io) - 轻量级个人网络助手，具有强大的集成功能。 ([源代码](https://github.com/kibitzr/kibitzr)) `MIT` `Python`
 - [LazyLibrarian](https://gitlab.com/LazyLibrarian/LazyLibrarian) `⚠` - 关注作者并获取所有数字阅读需求的元数据。综合使用 Goodreads、Librarything 以及可选的 GoogleBooks 作为作者和书籍信息来源。 `GPL-3.0` `Python`
 - [Leon](https://getleon.ai) - 可部署在自己服务器上的个人助手。 ([源代码](https://github.com/leon-ai/leon)) `MIT` `Node.js`
 - [Matchering](https://github.com/sergree/matchering) - 自动化音乐母带处理工具（LANDR、eMastered 和 MajorDecibel 的替代品）。 `GPL-3.0` `Docker`
-- [Maxun](https://maxun.dev) - 开源无代码网页抓取平台。支持可视化创建爬虫、数据提取和定时采集任务。 ([源代码](https://github.com/getmaxun/maxun)) `AGPL-3.0` `TypeScript/Docker`
-- [Miku Spider](https://github.com/GobinFan/Miku_Spider) - Miku Spider 是一个自托管的  应用。 `MIT` `Docker`
+- [Maxun](https://maxun.dev) - 将任意网站转化为结构化 API 的无代码网页抓取工具。 ([源代码](https://github.com/getmaxun/maxun)) `AGPL-3.0` `TypeScript/Docker`
+- [Miku Spider](https://github.com/GobinFan/Miku_Spider) - 用于搜索和获取微信公众号文章的 Python 工具。 `MIT` `Docker`
 - [Mylar3](https://mylar.nerdfirehurricane.com/) - 自动漫画书(cbr/cbz)下载程序，用于NZB和种子下载。 ([源代码](https://github.com/MylarComics/mylar3)) `GPL-3.0` `Python/Docker`
 - [Norish](https://github.com/norish-recipes/norish) - 食谱管理和餐食规划平台。 `GPL-3.0` `Docker`
 - [OliveTin](https://www.olivetin.app/) - 用于运行 Linux Shell 命令的 Web 界面。 ([源代码](https://github.com/OliveTin/OliveTin)) `AGPL-3.0` `Go`
 - [OpenBolt](https://voxpupuli.org/openvox/) - 编排工具，用于运行编排工作流或一次性任务/脚本，以自动化节点的配置和管理。是最后一个开源版本的 [Puppet Bolt](https://help.puppet.com/bolt/current/topics/bolt.htm) 的社区分支。 ([源代码](https://github.com/OpenVoxProject/openbolt)) `Apache-2.0` `Ruby`
 - [pyLoad](https://pyload.net/) - 一款轻量、可定制且可远程管理的下载器，用于支持1-click-hosting网站，如rapidshare.com或uploaded.to。 ([源代码](https://github.com/pyload/pyload)) `AGPL-3.0` `Python`
-- [Rachoon](https://github.com/ad-on-is/rachoon) - Rachoon 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Rachoon](https://github.com/ad-on-is/rachoon) - 可自托管的发票管理应用。 `GPL-3.0` `Docker`
 - [Rake](https://ruby.github.io/rake/) - 类似于 Make 的构建自动化工具，用 Ruby 编写并可扩展。 ([源代码](https://github.com/ruby/rake)) `MIT` `Ruby`
-- [Rangarr](https://github.com/JudoChinX/rangarr) - Rangarr 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Rangarr](https://github.com/JudoChinX/rangarr) - 自动错峰执行 Radarr、Sonarr 等实例媒体搜索的工具。 `GPL-3.0` `Docker`
 - [Rundeck](https://http://rundeck.org) - 跨多服务器的作业调度和自动化运维平台。 ([源代码](https://github.com/rundeck/rundeck)) `GPL-3.0` `Docker`
-- [Scraparr](https://github.com/thecfu/scraparr) - Scraparr 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [seelf](https://yuukanoo.github.io/seelf/) - seelf 是一个自托管的  应用。 ([源代码](https://github.com/YuukanOO/seelf)) `MIT` `Docker`
-- [Shared Moments](https://github.com/tech-kev/SharedMoments) - Shared Moments 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Sonobarr](https://github.com/Dodelidoo-Labs/sonobarr) - Sonobarr 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Sortarr](https://github.com/Jaredharper1/Sortarr) - Sortarr 是一个自托管的  应用。 `GPL-3.0` `Docker`
-- [Spider Flow](https://github.com/ssssssss-team/spider-flow) - Spider Flow 是一个自托管的  应用。 `MIT` `Docker`
+- [Scraparr](https://github.com/thecfu/scraparr) - 为 *arr 套件各组件提供 Prometheus 指标的导出器。 `GPL-3.0` `Docker`
+- [seelf](https://yuukanoo.github.io/seelf/) - 使用 Go 编写的轻量级自托管部署平台。 ([源代码](https://github.com/YuukanOO/seelf)) `MIT` `Docker`
+- [Shared Moments](https://github.com/tech-kev/SharedMoments) - 为情侣打造、记录和保存珍贵时刻的网站。 `GPL-3.0` `Docker`
+- [Sonobarr](https://github.com/Dodelidoo-Labs/sonobarr) - 集成 Lidarr 并利用 Last.fm 提供音乐推荐与发现的工具。 `GPL-3.0` `Docker`
+- [Sortarr](https://github.com/Jaredharper1/Sortarr) - 媒体库分析与整理洞察工具。 `GPL-3.0` `Docker`
+- [Spider Flow](https://github.com/ssssssss-team/spider-flow) - 新一代图形化爬虫平台，无需写代码即可定义爬虫流程。 `MIT` `Docker`
 - [StackStorm](https://stackstorm.com) - StackStorm（又名_Ops的IFTTT_）是面向事件的自动化解决方案，用于自动修复、安全响应、故障排除、部署等。包括规则引擎、工作流、160个集成包，具有6000多个操作和ChatOps。 ([源代码](https://github.com/StackStorm/st2)) `Apache-2.0` `Python`
-- [StencilBox](https://jamesread.github.io/StencilBox/) - StencilBox 是一个自托管的  应用。 ([源代码](https://github.com/jamesread/StencilBox)) `GPL-3.0` `Docker`
-- [Temporal](https://temporal.io) - 持久化工作流引擎，用于编排微服务和分布式任务。支持故障恢复、超时重试和工作流追踪。 ([源代码](https://github.com/temporalio/temporal)) `MIT` `Go/Docker`
+- [StencilBox](https://jamesread.github.io/StencilBox/) - 使用简洁模板构建数据驱动静态站点的工具。 ([源代码](https://github.com/jamesread/StencilBox)) `GPL-3.0` `Docker`
+- [Temporal](https://temporal.io) - Temporal 服务工作流引擎。 ([源代码](https://github.com/temporalio/temporal)) `MIT` `Go/Docker`
 - [traefik-kop](https://github.com/jittering/traefik-kop) - 容器化部署和管理工具。 `GPL-3.0` `Docker`
 - [Trigger.dev](https://trigger.dev) - 开源后台任务和 AI Agent 编排平台。支持定时任务、Webhook 触发和长时间运行的工作流。 ([源代码](https://github.com/triggerdotdev/trigger.dev)) `Apache-2.0` `TypeScript/Node.js/Docker`
-- [Vito](https://vitodeploy.com) - Vito 是一个自托管的  应用。 ([源代码](https://github.com/vitodeploy/vito)) `GPL-3.0` `Docker`
+- [Vito](https://vitodeploy.com) - 免费的自托管服务器管理部署工具。 ([源代码](https://github.com/vitodeploy/vito)) `GPL-3.0` `Docker`
 - [WagmiOS](https://http://wiki.wagmilabs.fun/) - 容器化部署和管理工具。 AI 驱动的智能应用和智能体平台。 ([源代码](https://github.com/mentholmike/wagmios)) `GPL-3.0` `Docker`
-- [Webhook](https://github.com/adnanh/webhook) - 轻量级 Webhook 服务器，通过 HTTP 请求触发 Shell 命令。 `GPL-3.0` `Docker`
-- [Windmill](https://www.windmill.dev) - 开源开发者平台，可将脚本转换为工作流和 UI。支持低代码应用构建和定时任务调度。 ([源代码](https://github.com/windmill-labs/windmill)) `AGPL-3.0` `Rust/TypeScript/Docker`
-- [wol](https://github.com/Trugamr/wol) - wol 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Webhook](https://github.com/adnanh/webhook) - 轻量级入站 Webhook 服务器，用于接收请求并执行 Shell 命令。 `GPL-3.0` `Docker`
+- [Windmill](https://www.windmill.dev) - 以代码为先的工作流、应用与 AI 智能体开发平台，内置高性能编排器。 ([源代码](https://github.com/windmill-labs/windmill)) `AGPL-3.0` `Rust/TypeScript/Docker`
+- [wol](https://github.com/Trugamr/wol) - 支持命令行与 Web 界面的网络唤醒（Wake-on-LAN）工具。 `GPL-3.0` `Docker`
 - [xyOps](https://github.com/pixlcore/xyops) - 服务器和服务的监控与告警平台。 `GPL-3.0` `Docker`
 - [ytdl-sub](https://ytdl-sub.readthedocs.io) - 自动订阅和下载 YouTube 等平台的视频和音频。 ([源代码](https://github.com/jmbannon/ytdl-sub)) `GPL-3.0` `Docker`
 - [ZaneOps](https://zaneops.dev) - 数据库管理和查询工具。 ([源代码](https://github.com/zane-ops/zane-ops)) `GPL-3.0` `Docker`
@@ -3237,9 +3226,9 @@ _另见: [Awesome-Tunneling](https://github.com/anderspitman/awesome-tunneling)_
 - [sshuttle](https://github.com/sshuttle/sshuttle) - 透明代理服务器,可作为穷人版的 VPN 使用。通过 ssh 进行转发。无需管理员权限。支持 Linux 和 MacOS。支持 DNS 隧道。 `LGPL-2.1` `Python`
 - [Streamshield Proxy](https://github.com/pppyyyccc/streamshield-proxy) - VPN 连接和网络安全隧道工具。 `MIT` `Docker`
 - [strongSwan](https://www.strongswan.org/) - Linux 下完整的 IPsec 实现。 ([源代码](https://github.com/strongswan/strongswan)) `GPL-2.0` `C`
-- [TapMap](https://olalie.github.io/tapmap/) - VPN 和网络安全连接工具。 地图和地理位置服务平台。 ([源代码](https://github.com/olalie/tapmap)) `GPL-3.0` `Docker`
+- [TapMap](https://olalie.github.io/tapmap/) - 实时可视化电脑的网络连接并发现应用背后的世界。 ([源代码](https://github.com/olalie/tapmap)) `GPL-3.0` `Docker`
 - [UniFi Voucher Site](https://github.com/glenndehaan/unifi-voucher-site) - VPN 和网络安全连接工具。 `GPL-3.0` `Docker`
-- [wg-easy](https://wg-easy.github.io/wg-easy/latest/) - 带 Web 管理界面的 WireGuard VPN 一键部署方案。 ([源代码](https://github.com/wg-easy/wg-easy)) `GPL-3.0` `Docker`
+- [wg-easy](https://wg-easy.github.io/wg-easy/latest/) - 一键部署 WireGuard VPN 并提供 Web 管理界面。 ([源代码](https://github.com/wg-easy/wg-easy)) `GPL-3.0` `Docker`
 - [Wiredoor](https://www.wiredoor.net) - VPN 和网络安全连接工具。 ([源代码](https://github.com/wiredoor/wiredoor)) `GPL-3.0` `Docker`
 - [WireGuard](https://www.wireguard.com/) - 基于椭圆曲线和公钥加密的高速 VPN。 ([源代码](https://www.wireguard.com/repositories/)) `GPL-2.0` `C`
 - [ZTNET](https://ztnet.network) - VPN 和网络安全连接工具。 ([源代码](https://github.com/sinamics/ztnet)) `GPL-3.0` `Docker`
@@ -3252,7 +3241,7 @@ _另见: [Awesome-Tunneling](https://github.com/anderspitman/awesome-tunneling)_
 虚拟化软件。
 
 - [Ganeti](https://www.ganeti.org/) - 基于 KVM 和 Xen 的集群虚拟服务器管理工具。 ([源代码](https://github.com/ganeti/ganeti)) `BSD-2-Clause` `Python/Haskell`
-- [Instantbox](https://github.com/instantbox/instantbox) - Instantbox 是一个自托管的  应用。 `MIT` `Docker`
+- [Instantbox](https://github.com/instantbox/instantbox) - 几秒内获取干净可用的在线 Linux 环境。 `MIT` `Docker`
 - [KVM](https://www.linux-kvm.org) - Linux 内核虚拟化基础设施。 ([源代码](https://git.kernel.org/pub/scm/virt/kvm/kvm.git/)) `GPL-2.0/LGPL-2.0` `C`
 - [OpenNebula](https://opennebula.org/) - 构建和管理企业云，支持虚拟化服务、容器化应用和无服务器计算。 ([源代码](https://github.com/OpenNebula/one)) `Apache-2.0` `C++`
 - [oVirt](https://www.ovirt.org/) - 管理虚拟机、存储和虚拟网络。 ([源代码](https://github.com/oVirt)) `Apache-2.0` `Java`
@@ -3282,7 +3271,7 @@ _相关: [流媒体 - 视频流媒体](#流媒体---视频流媒体)_
 - [Shinobi](https://shinobi.video) - 开源视频管理系统，支持 6000+ 款 IP 和 USB 摄像头，提供录像、异常检测和 Web 界面管理。 ([源代码](https://github.com/ShinobiCCTV/Shinobi)) `GPL-3.0` `Node.js/Docker`
 - [Strix](https://github.com/eduard256/Strix) - 自动发现 IP 摄像头的可用流地址，并生成即用型 Frigate 和 go2rtc 配置文件。 `MIT` `Go/Docker`
 - [Viseron](https://viseron.netlify.app/) - 自托管、仅限本地的 NVR 和 AI 计算机视觉软件。具有物体检测、动作检测、面部识别等功能，让您能够监控家中、办公室或其他任何想监视的地方。 ([源代码](https://github.com/roflcoopter/viseron)) `MIT` `Docker`
-- [Xiaomi Dafang Hacks](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks) - Xiaomi Dafang Hacks 是一个自托管的  应用。 `MIT` `Docker`
+- [Xiaomi Dafang Hacks](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks) - 小米大方、小方 1S、WyzeCam 等 T20 设备的自定义固件。 `MIT` `Docker`
 - [Zoneminder](https://www.zoneminder.com/) - 支持IP、USB和模拟摄像头的闭路电视（CCTV）软件应用程序。 ([源代码](https://github.com/ZoneMinder/ZoneMinder)) `GPL-2.0` `PHP/deb`
 
 
@@ -3341,10 +3330,10 @@ _相关: [库存管理](#库存管理), [企业资源规划（ERP）](#企业资
 - [TaxHacker](https://taxhacker.app) - 个人所得税计算和规划工具。 ([源代码](https://github.com/vas3k/TaxHacker)) `GPL-3.0` `Docker`
 - [VoucherVault](https://github.com/l4rm4nd/VoucherVault) - 数字化存储和管理代金券、优惠券、会员卡和礼品卡。支持到期通知、交易历史、文件上传和OIDC单点登录。 `GPL-3.0` `Docker`
 - [Wallos](https://wallosapp.com) - 轻量级个人订阅跟踪器，带有统计功能和可选通知。 ([演示](https://github.com/ellite/wallos?tab=readme-ov-file#demo), [源代码](https://github.com/ellite/wallos)) `GPL-3.0` `PHP/Docker`
-- [Wealth Tracker](https://github.com/nicejade/wealth-tracker) - Wealth Tracker 是一个自托管的  应用。 `MIT` `Docker`
+- [Wealth Tracker](https://github.com/nicejade/wealth-tracker) - 个人资产记录与分析应用，提供资产状况展示与 AI 财务建议。 `MIT` `Docker`
 - [WYGIWYH](https://github.com/eitchtee/WYGIWYH) - 简单而强大的财务跟踪器。 ([演示](https://wygiwyh-demo.herculino.com/)) `AGPL-3.0` `Docker/Python`
 - [YAFFA](https://www.yaffa.cc) - 个人财务网络应用，可用于跟踪您的资金、支出、预算和投资。它还帮助进行长期财务规划。 ([演示](https://sandbox.yaffa.cc), [源代码](https://github.com/kantorge/yaffa)) `MIT` `PHP`
-- [Zublo](https://github.com/danielalves96/zublo) - Zublo 是一个自托管的  应用。 `MIT` `Docker`
+- [Zublo](https://github.com/danielalves96/zublo) - 开源的个人订阅与周期性支出追踪工具。 `MIT` `Docker`
 
 
 ### 路由器
@@ -3387,17 +3376,17 @@ _相关: [库存管理](#库存管理), [企业资源规划（ERP）](#企业资
 - [Authentik](https://goauthentik.io/) - 灵活的身份提供者，支持多种协议（OAuth 2.0、SAML、LDAP 和 Radius）。 ([源代码](https://github.com/goauthentik/authentik)) `MIT` `Python`
 - [Authgear](https://www.authgear.com) - 身份认证和访问控制解决方案。 ([源代码](https://github.com/authgear/authgear-server)) `GPL-3.0` `Docker`
 - [Blossom](https://github.com/blossom-editor/blossom) - 集中式身份认证和单点登录平台。 `MIT` `Docker`
-- [Casdoor](https://casdoor.org) - 开源身份和访问管理（IAM）平台。支持 OAuth 2.0、OIDC、SAML、WebAuthn 和 MFA。 ([源代码](https://github.com/casdoor/casdoor)) `Apache-2.0` `Go/Docker`
-- [Hanko](https://www.hanko.io) - 开源身份认证平台（Auth0 替代品）。支持 Passkey、WebAuthn、OAuth 2.0、SAML 和 MFA。 ([源代码](https://github.com/teamhanko/hanko)) `AGPL-3.0` `Go/Docker`
-- [Kanidm](https://kanidm.com) - 开源身份管理平台，支持 OAuth 2.0、WebAuthn 和 LDAP。 ([源代码](https://github.com/kanidm/kanidm)) `GPL-3.0` `Docker`
+- [Casdoor](https://casdoor.org) - 开源的 Agent 优先身份与访问管理（IAM）及 LLM/MCP 网关认证服务。 ([源代码](https://github.com/casdoor/casdoor)) `Apache-2.0` `Go/Docker`
+- [Hanko](https://www.hanko.io) - 现代化的身份认证方案，可作为 Auth0、Clerk、WorkOS 的开源替代。 ([源代码](https://github.com/teamhanko/hanko)) `AGPL-3.0` `Go/Docker`
+- [Kanidm](https://kanidm.com) - 简单、安全且快速的身份管理平台。 ([源代码](https://github.com/kanidm/kanidm)) `GPL-3.0` `Docker`
 - [KeyCloak](https://www.keycloak.org) - 开源身份与访问管理。 ([源代码](https://github.com/keycloak/keycloak)) `Apache-2.0` `Java`
-- [Logto](https://logto.io) - 开源身份认证平台（Auth0 替代品）。支持 OIDC、OAuth 2.1、SSO、多租户和 RBAC。 ([源代码](https://github.com/logto-io/logto)) `MPL-2.0` `TypeScript/Node.js/Docker`
+- [Logto](https://logto.io) - 基于 OIDC 与 OAuth 2.1 的身份认证授权基础设施，面向 SaaS 与 AI 应用。 ([源代码](https://github.com/logto-io/logto)) `MPL-2.0` `TypeScript/Node.js/Docker`
 - [Melody Auth](https://auth.valuemelody.com/) - 身份认证和访问控制解决方案。 ([源代码](https://github.com/ValueMelody/melody-auth)) `GPL-3.0` `Docker`
 - [nforwardauth](https://github.com/nosduco/nforwardauth) - 身份认证和访问控制解决方案。 `GPL-3.0` `Docker`
 - [Ory Kratos](https://www.ory.sh/kratos) - 开源身份和用户管理服务器。支持自助注册、登录、MFA、账户恢复和 SSO。 ([源代码](https://github.com/ory/kratos)) `Apache-2.0` `Go/Docker`
 - [Pocket ID](https://pocket-id.org) - 基于 Passkeys 的轻量 OAuth 2.0 和 OpenID Connect 提供商，告别密码，用通行密钥登录所有服务。 ([源代码](https://github.com/pocket-id/pocket-id)) `BSD-2-Clause` `Go/Docker`
 - [Rauthy](https://sebadob.github.io/rauthy/) - 身份认证和访问控制解决方案。 ([源代码](https://github.com/sebadob/rauthy)) `GPL-3.0` `Docker`
-- [SuperTokens](https://supertokens.com) - 开源身份认证引擎（Auth0/Cognito 替代品）。支持会话管理、MFA、社交登录和无密码认证。 ([源代码](https://github.com/supertokens/supertokens-core)) `Apache-2.0` `Java/Docker`
+- [SuperTokens](https://supertokens.com) - 开源的身份认证解决方案，可替代 Auth0、Firebase Auth 等。 ([源代码](https://github.com/supertokens/supertokens-core)) `Apache-2.0` `Java/Docker`
 - [Tinyauth](https://tinyauth.app) - 基于通行密钥的轻量级身份验证中间件。 ([源代码](https://github.com/tinyauthapp/tinyauth)) `GPL-3.0` `Docker`
 - [VoidAuth](https://http://voidauth.app) - 身份认证和访问控制解决方案。 ([源代码](https://github.com/voidauth/voidauth)) `GPL-3.0` `Docker`
 
@@ -3448,7 +3437,7 @@ _相关: [库存管理](#库存管理), [企业资源规划（ERP）](#企业资
 - [Para](https://paraio.org) - 灵活且模块化的后端框架/服务器，用于对象持久化、API开发和身份验证。 ([源代码](https://github.com/erudika/para)) `Apache-2.0` `Java/Docker`
 - [Svix](https://svix.com) - 作为服务的开源 Webhooks，使 API 提供商轻松发送 Webhooks。 ([源代码](https://github.com/svix/svix-webhooks)) `MIT` `Docker/Rust`
 - [Tyk](https://tyk.io) - 快速而可扩展的开源API网关。Tyk提供了一个API管理平台，其中包括API网关、API分析、开发者门户和API管理仪表板。 ([源代码](https://github.com/TykTechnologies/tyk)) `MPL-2.0` `Go/Docker/K8S`
-- [Wordscheck](https://github.com/bosnzt/wordscheck) - Wordscheck 是一个自托管的  应用。 `MIT` `Docker`
+- [Wordscheck](https://github.com/bosnzt/wordscheck) - 敏感词与违禁词检测过滤工具，支持本地私有化部署。 `MIT` `Docker`
 
 
 ### 软件开发 - FaaS 和无服务器
@@ -3469,7 +3458,7 @@ _相关: [库存管理](#库存管理), [企业资源规划（ERP）](#企业资
 
 _相关: [软件开发 - 低代码](#软件开发---低代码)_
 
-- [Apktool](https://github.com/iBotPeaches/Apktool) - A 工具 for reverse engineering Android apk 文件。 `MIT` `Java`
+- [Apktool](https://github.com/iBotPeaches/Apktool) - Android APK 文件逆向工程工具。 `MIT` `Java`
 - [Atheos](https://www.atheos.io) - 一个基于Web的 IDE 框架，占用空间小、要求最低，是 Codiad 的延续。 ([源代码](https://github.com/Atheos/Atheos)) `MIT` `PHP/Docker`
 - [code-server](https://github.com/coder/code-server) - 在浏览器中运行的VS Code，托管在远程服务器上。 `MIT` `Node.js/Docker`
 - [Coder](https://coder.com/) - 在您自己的基础设施上进行远程开发机器。 ([源代码](https://github.com/coder/coder)) `AGPL-3.0` `Go/Docker/K8S/deb`
@@ -3478,32 +3467,32 @@ _相关: [软件开发 - 低代码](#软件开发---低代码)_
 - [Deep Code](https://deepcode.vegamo.cn/) - 专为 deepseek-v4 模型优化的终端 AI 编码助手，支持深度思考、推理强度控制、Agent Skills 以及 MCP 集成。 ([源代码](https://github.com/lessweb/deepcode-cli)) `MIT` `TypeScript/Node.js`
 - [Eclipse Che](https://www.eclipse.org/che/) - 开源工作空间服务器和云IDE。 ([源代码](https://github.com/eclipse-che/che)) `EPL-1.0` `Docker/Java`
 - [GiftManager](https://github.com/icbestCA/giftmanager) - 礼物管理和赠送规划工具。 `GPL-3.0` `Docker`
-- [Herdr](https://herdr.dev) - 在终端中运行和管理多个AI编码代理的终端多路复用器。每个代理拥有独立终端窗口，支持持久化会话、SSH远程连接和工作区管理。 ([源代码](https://github.com/ogulcancelik/herdr)) `AGPL-3.0` `Rust`
-- [Holyclaude](https://github.com/CoderLuii/HolyClaude) - Holyclaude 是一个自托管的  应用。 `MIT` `Docker`
+- [Herdr](https://herdr.dev) - 编码智能体运行时的运行环境。 ([源代码](https://github.com/ogulcancelik/herdr)) `AGPL-3.0` `Rust`
+- [Holyclaude](https://github.com/CoderLuii/HolyClaude) - AI 编程工作站，集成 Claude Code、Web 界面、多种 AI CLI 与无头浏览器。 `MIT` `Docker`
 - [Hopp](https://gethopp.app) - 支持低延迟 4K 屏幕共享、绘图和远程控制的远程结对编程应用，提供 macOS 和 Windows 客户端（Tuple、Pop、Drovio 的替代品）。 ([源代码](https://github.com/gethopp/hopp)) `AGPL-3.0` `Docker`
 - [IT Tools](https://it-tools.tech) - 面向开发者的实用工具集合，所有操作在浏览器本地完成，无需后端服务。 ([源代码](https://github.com/CorentinTh/it-tools)) `GPL-3.0` `Node.js/Docker`
-- [Jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com) - ✨ Innovative and 开源 可视化 application that transforms various 数据 formats, such as JSON, YAML, XML and CSV into interactive 图表. `MIT` `TypeScript`
-- [Jsonhero Web](https://github.com/triggerdotdev/jsonhero-web) - JSON Hero is an 开源, 美观 JSON explorer for the web that lets you browse, 搜索 and navigate your JSON 文件 at 速度. 🚀. Built with 💜 by the Trigger.开发 团队. `MIT` `TypeScript`
+- [Jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com) - 将 JSON、YAML、XML、CSV 等数据格式转换为交互式图形的可视化工具。 `MIT` `TypeScript`
+- [Jsonhero Web](https://github.com/triggerdotdev/jsonhero-web) - 美观的开源 Web JSON 浏览器，可快速浏览、搜索与导航 JSON 文件。 `MIT` `TypeScript`
 - [Judge0 CE](https://judge0.com) - 用于编译和运行源代码的 API。 ([源代码](https://github.com/judge0/judge0)) `GPL-3.0` `Docker`
 - [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/) - 基于Web的交互式和可重现计算环境。 ([演示](https://mybinder.org/v2/gh/jupyterlab/jupyterlab-demo/try.jupyter.org?urlpath=lab), [源代码](https://github.com/jupyterlab/jupyterlab/)) `BSD-3-Clause` `Python/Docker`
 - [Langfuse](https://langfuse.com) - LLM 工程平台，用于模型追踪、提示管理和应用评估。Langfuse 帮助团队协作调试、分析和迭代他们的 LLM 应用，如聊天机器人或 AI 代理。 ([演示](https://langfuse.com/docs/demo), [源代码](https://github.com/langfuse/langfuse), [客户端](https://langfuse.com/docs/integrations/overview)) `MIT` `Docker`
 - [LiveCodes](https://livecodes.io/docs/features/self-hosting) `⚠` - 功能丰富的客户端代码演练场，支持 React、Vue、Svelte、Solid、TypeScript、Python、Go、Ruby、PHP 及 90+ 种其他语言。 ([演示](https://livecodes.io), [源代码](https://github.com/live-codes/livecodes)) `MIT` `Node.js`
 - [Lowdefy](https://www.lowdefy.com/) - 使用 YAML / JSON 在几分钟内构建内部工具、BI 仪表板、管理面板、CRUD 应用和工作流。 ([源代码](https://github.com/lowdefy/lowdefy)) `Apache-2.0` `Node.js/Docker`
-- [Masscode](https://github.com/massCodeIO/massCode) - Masscode 是一个自托管的  应用。 `MIT` `Docker`
-- [Messense](https://github.com/messense/messense) - Messense 是一个自托管的  应用。 `MIT` `Docker`
+- [Masscode](https://github.com/massCodeIO/massCode) - 本地优先的 Markdown 开发者工作台，集代码片段、笔记、API 客户端与绘图于一体。 `MIT` `Docker`
+- [Messense](https://github.com/messense/messense) - Python 与 Rust 开发者 Messense 的个人主页及开源项目入口。 `MIT` `Docker`
 - [MiMo Code](https://mimo.xiaomi.com/coder) - 小米推出的终端 AI 编程助手（OpenCode 分支）。支持无限上下文、持久记忆、多代理协作和 Compose 开发模式。 ([源代码](https://github.com/XiaomiMiMo/MiMo-Code)) `MIT` `TypeScript/Node.js`
-- [Mini QR](https://github.com/lyqht/mini-qr) - Mini QR 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Mini QR](https://github.com/lyqht/mini-qr) - 简单易用的二维码生成与扫描工具。 `GPL-3.0` `Docker`
 - [OpenCode](https://opencode.ai) - 终端、IDE 和桌面端的开源 AI 编程代理。支持多会话并行、多种 LLM 提供商，内置 LSP 和文件编辑能力。 ([源代码](https://github.com/anomalyco/opencode)) `MIT` `TypeScript/Node.js/Docker`
-- [Pinchtab](https://github.com/pinchtab/pinchtab) - Pinchtab 是一个自托管的  应用。 `MIT` `Docker`
+- [Pinchtab](https://github.com/pinchtab/pinchtab) - 高性能浏览器自动化桥接与多实例编排工具。 `MIT` `Docker`
 - [Plandex](https://plandex.ai) - 面向大型项目和实际任务的终端 AI 编程代理，支持多文件编辑和上下文管理。 ([源代码](https://github.com/plandex-ai/plandex)) `MIT` `Go/Docker`
 - [RapidForge](https://rapidforge.io/) - 轻量级平台，用于构建 Webhook、定时任务和页面。可用 Bash 或 Lua 实现自定义逻辑。 ([源代码](https://github.com/rapidforge-io/rapidforge)) `Apache-2.0` `Go/Node.js`
-- [Regex Vis](https://github.com/Bowen7/regex-vis) - Regex Vis 是一个自托管的  应用。 `MIT` `Docker`
+- [Regex Vis](https://github.com/Bowen7/regex-vis) - 正则表达式可视化与编辑工具。 `MIT` `Docker`
 - [RStudio Server](https://www.rstudio.com/products/rstudio/#Server) - 基于 Web 浏览器的 R 语言集成开发环境（IDE）。 ([源代码](https://github.com/rstudio/rstudio)) `AGPL-3.0` `Java/C++`
 - [string.is](https://string.is/) - 面向开发者的在线字符串工具包。 ([源代码](https://github.com/recurser/string-is)) `AGPL-3.0` `Node.js`
 - [Tabby](https://tabby.tabbyml.com) - 自托管的 AI 编程助手，提供代码补全和对话功能。支持多种 LLM 后端本地部署。 ([源代码](https://github.com/TabbyML/tabby)) `Apache-2.0` `Rust/Docker`
-- [Teamide](https://github.com/team-ide/teamide) - Teamide 是一个自托管的  应用。 `MIT` `Docker`
-- [Vscode Drawio](https://github.com/hediet/vscode-drawio) - Vscode Drawio 是一个自托管的  应用。 `MIT` `Docker`
-- [Zjson](https://github.com/CN-Tower/zjson) - Zjson 是一个自托管的  应用。 `MIT` `Docker`
+- [Teamide](https://github.com/team-ide/teamide) - 集成 MySQL、Oracle、SSH、FTP、Redis、Kafka、Elasticsearch 等工具的团队 IDE。 `MIT` `Docker`
+- [Vscode Drawio](https://github.com/hediet/vscode-drawio) - 将 Draw.io（diagrams.net）集成到 VS Code 的非官方扩展。 `MIT` `Docker`
+- [Zjson](https://github.com/CN-Tower/zjson) - 功能强大的在线 JSON 格式化与编辑工具。 `MIT` `Docker`
 
 
 ### 软件开发 - 低代码
@@ -3514,15 +3503,15 @@ _相关: [软件开发 - 低代码](#软件开发---低代码)_
 
 _相关: [软件开发 - IDE 和工具](#软件开发---ide-和工具)_
 
-- [Apitable](https://github.com/apitable/apitable) - 🚀🎉📚 APITable, an API-oriented low-code platform for building 协作 apps and better than all other Airtable 开源 alternatives. `MIT` `TypeScript`
+- [Apitable](https://github.com/apitable/apitable) - 面向 API 的低代码协作表格平台。 `MIT` `TypeScript`
 - [Appsmith](https://www.appsmith.com/) - 构建管理面板、CRUD 应用和工作流。以 10 倍速度构建所需的一切。 ([源代码](https://github.com/appsmithorg/appsmith)) `Apache-2.0` `Java/Docker/K8S`
 - [Appwrite](https://appwrite.io) - 为 Web、本地和移动开发人员提供的端到端后端服务器 🚀。 ([源代码](https://github.com/appwrite/appwrite)) `BSD-3-Clause` `Docker`
 - [Halo](https://www.halo.run) - 一款功能强大且易于使用的网站构建工具（文档为中文）。 ([演示](https://docs.halo.run/#%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C), [源代码](https://github.com/halo-dev/halo), [客户端](https://github.com/halo-sigs/awesome-halo)) `GPL-3.0` `Java/Docker`
 - [Illa Builder](https://illacloud.com) - 开源低代码开发平台（Retool 替代品）。支持拖拽式应用构建、数据库连接和 JavaScript 扩展。 ([源代码](https://github.com/illacloud/illa-builder)) `Apache-2.0` `TypeScript/Docker`
-- [Lowcoder](https://www.lowcoder.cloud/) - 🔥 🔥 🔥 The 开源 Retool, Tooljet and Appsmith Alternative。 ([源代码](https://github.com/lowcoder-org/lowcoder)) `Apache-2.0` `HTML`
+- [Lowcoder](https://www.lowcoder.cloud/) - 开源的低代码应用开发平台，可快速搭建内部工具。 ([源代码](https://github.com/lowcoder-org/lowcoder)) `Apache-2.0` `HTML`
 - [Manifest](https://manifest.build) - 仅需一个 YAML 文件即可完成的完整后端。 ([演示](https://manifest.new), [源代码](https://github.com/mnfst/llm-gateway)) `MIT` `Node.js`
 - [NocoBase](https://www.nocobase.com) - 开源无代码开发平台，支持可视化搭建企业级业务系统、数据管理和自动化工作流。 ([源代码](https://github.com/nocobase/nocobase)) `AGPL-3.0` `TypeScript/Docker`
-- [Openblocks](https://github.com/openblocks-dev/openblocks) - Openblocks 是一个自托管的  应用。 `MIT` `Docker`
+- [Openblocks](https://github.com/openblocks-dev/openblocks) - 开源的低代码内部工具开发平台，可作 Retool 替代品。 `MIT` `Docker`
 - [PocketBase](https://pocketbase.io/) - 将下一款 SaaS 和移动应用所需后端整合在单个文件中的解决方案。 ([源代码](https://ganigeorgiev.com/pocketbase/pocketbase)) `MIT` `Go/Docker`
 - [Saltcorn](https://saltcorn.com/) - 无代码数据库应用构建器，适用于 Web 和移动应用。集成用户界面、数据后端、持久化工作流、邮件、PDF 生成和 AI 应用于一体的平台。 ([源代码](https://github.com/saltcorn/saltcorn)) `MIT` `Docker/Node.js`
 - [SQLPage](https://sql-page.com) - 仅支持SQL的动态网站构建工具。 ([源代码](https://github.com/sqlpage/SQLPage)) `MIT` `Rust/Docker`
@@ -3564,7 +3553,7 @@ _相关: [自动化](#自动化)_
 [本地化](https://en.wikipedia.org/wiki/Internationalization_and_localization) 是将代码和软件适应其他语言的过程。
 
 - [Accent](https://www.accent.reviews/) - 面向开发者的翻译工具。 ([源代码](https://github.com/mirego/accent)) `BSD-3-Clause` `Elixir/Docker`
-- [Mtranserver](https://github.com/xxnuo/MTranServer) - Mtranserver 是一个自托管的  应用。 `MIT` `Docker`
+- [Mtranserver](https://github.com/xxnuo/MTranServer) - 轻量快速的离线机器翻译与 LLM 翻译服务，兼容 Firefox NMT 与 Hy-MT3 模型。 `MIT` `Docker`
 - [Tolgee](https://tolgee.io) - 面向开发者和翻译人员的友好的基于Web的本地化平台，使用户能够直接在其开发的应用程序中进行翻译。 ([源代码](https://github.com/tolgee/tolgee-platform)) `Apache-2.0` `Docker/Java`
 - [Traduora](https://traduora.co) - 面向团队的翻译管理平台。 ([源代码](https://github.com/ever-co/traduora)) `AGPL-3.0` `Docker/K8S/Node.js`
 - [Weblate](https://weblate.org) - 基于Web的翻译工具，与版本控制紧密集成。 ([源代码](https://github.com/WeblateOrg/weblate)) `GPL-3.0` `Python/Docker/K8S`
@@ -3578,7 +3567,7 @@ _相关: [自动化](#自动化)_
 
 - [Bencher](https://bencher.dev/) - 一套持续基准测试工具套件，旨在在持续集成中捕捉性能回退。 ([源代码](https://github.com/bencherdev/bencher)) `MIT/Apache-2.0` `Rust`
 - [DOMJudge](https://www.domjudge.org/) - 用于举办编程竞赛的系统，如 ICPC 区域赛和世界总决赛等。 ([演示](https://www.domjudge.org/demo), [源代码](https://github.com/DOMjudge/domjudge)) `GPL-2.0/BSD-3-Clause/MIT` `PHP`
-- [Mobile Security Framework Mobsf](https://github.com/MobSF/Mobile-Security-Framework-MobSF) - Mobile Security Framework Mobsf 是一个自托管的  应用。 `MIT` `Docker`
+- [Mobile Security Framework Mobsf](https://github.com/MobSF/Mobile-Security-Framework-MobSF) - 集移动应用渗透测试、恶意软件分析与安全评估于一体的自动化框架。 `MIT` `Docker`
 - [Request Inbox](https://request-inbox.com/) - 用于测试和调试的 HTTP 请求收集与检查工具，支持创建收件箱、捕获请求详情和配置自定义响应。 ([演示](https://request-inbox.com/), [源代码](https://github.com/jesusnoseq/request-inbox)) `Apache-2.0` `Docker`
 - [SonarQube](https://http://www.sonarqube.org) - 持续代码质量检查和安全性分析的自动化平台。 ([源代码](https://github.com/SonarSource/sonarqube)) `GPL-3.0` `Docker`
 - [WebHook Tester](https://github.com/tarampampam/webhook-tester) - 用于测试 WebHook 等的强大工具。 `MIT` `Docker/Go/deb/K8S`
@@ -3624,7 +3613,6 @@ _相关: [工单](#工单), [任务管理和待办清单](#任务管理和待办
 - [Smederee](https://smeder.ee) - 一个节俭的平台，致力于帮助人们一起构建出色的软件，充分发挥Darcs版本控制系统的力量。 ([源代码](https://smeder.ee/~jan0sch/smederee)) `AGPL-3.0` `Scala`
 - [Sourcehut](https://sourcehut.org/) - 一个完整的无JavaScript Web Git界面。 ([演示](https://sr.ht/), [源代码](https://git.sr.ht/~sircmpwn/git.sr.ht/tree)) `GPL-2.0` `Go`
 - [Taiga](https://www.taiga.io/) - 基于看板和 Scrum 方法的敏捷项目管理工具。 ([源代码](https://github.com/kaleidos-ventures)) `MPL-2.0` `Docker/Python/Node.js`
-- [Tillywork](https://github.com/tillywork/tillywork) - Tillywork 是一个自托管的  应用。 `MIT` `Docker`
 - [Titra](https://titra.io/) - 为自由职业者和小团队提供的时间跟踪解决方案。 ([源代码](https://github.com/titraio/titra)) `GPL-3.0` `JavaScript/Docker`
 - [Trac](https://trac.edgewall.org/) - 面向软件开发项目的增强型维基和问题跟踪系统。 `BSD-3-Clause` `Python/deb`
 - [Traq](https://traq.io/) - 使用PHP编写的项目管理和问题跟踪系统。 ([源代码](https://github.com/nirix/traq)) `GPL-3.0` `PHP/Node.js`
@@ -3651,14 +3639,14 @@ _相关: [工单](#工单), [任务管理和待办清单](#任务管理和待办
 [远程桌面](https://en.wikipedia.org/wiki/Remote_desktop_software)和[SSH](https://en.wikipedia.org/wiki/Secure_Shell)服务器以及用于远程管理计算机系统的Web界面。
 
 - [Cardea](https://github.com/hectorm/cardea) - 支持访问控制、会话录制和可选 TPM 密钥保护的 SSH 跳板服务器。 `EUPL-1.2` `Go/Docker`
-- [Easynode](https://github.com/chaos-zhu/easynode) - Easynode 是一个自托管的  应用。 `MIT` `Docker`
+- [Easynode](https://github.com/chaos-zhu/easynode) - 多功能 Linux 服务器终端面板，支持 WebSSH、WebSFTP 与 RDP。 `MIT` `Docker`
 - [Engity's Bifröst](https://bifroest.engity.org/) - 高度可定制的 SSH 服务器，提供多种用户授权方式，并可选择如何以及在哪里执行用户会话。 ([源代码](https://github.com/engity-com/bifroest)) `Apache-2.0` `Go/Docker`
 - [Guacamole](https://guacamole.apache.org) - 支持标准协议（如 VNC 和 RDP）的无客户端远程桌面网关。 ([源代码](https://github.com/apache/guacamole-server)) `Apache-2.0` `Java/C`
 - [Intellissh](https://github.com/clusterzx/intellissh) - 远程桌面和服务器访问工具。 `MIT` `Docker`
 - [MeshCentral](https://meshcentral.com/) - 运行自己的 Web 服务器，远程管理和控制本地网络或互联网上的任意计算机。 ([源代码](https://github.com/Ylianst/MeshCentral)) `Apache-2.0` `Node.js`
-- [Next Terminal](https://github.com/dushixiang/next-terminal) - Next Terminal 是一个自托管的  应用。 `MIT` `Docker`
+- [Next Terminal](https://github.com/dushixiang/next-terminal) - 简单安全的堡垒机与会话审计系统，支持 RDP、SSH、VNC、Telnet、HTTP 会话录制回放。 `MIT` `Docker`
 - [Nexterm](https://nexterm.dev) - 远程桌面和服务器访问工具。 ([源代码](https://github.com/gnmyt/Nexterm)) `GPL-3.0` `Docker`
-- [Nexus Terminal](https://github.com/Heavrnl/nexus-terminal) - Nexus Terminal 是一个自托管的  应用。 `MIT` `Docker`
+- [Nexus Terminal](https://github.com/Heavrnl/nexus-terminal) - 现代化的 Web SSH、RDP、VNC 客户端，支持 2FA 与操作审计。 `MIT` `Docker`
 - [ShellHub](https://www.shellhub.io) - 现代化 SSH 服务器，可通过命令行（任意 SSH 客户端）或基于 Web 的界面远程访问 Linux 设备（sshd 的替代方案）。 ([源代码](https://github.com/shellhub-io/shellhub)) `Apache-2.0` `Docker`
 - [Sshwifty](https://github.com/nirui/sshwifty) - 为 Web 打造的 SSH 和 Telnet 连接器。 ([演示](https://sshwifty-demo.nirui.org)) `AGPL-3.0` `Go/Docker`
 - [Termix](https://docs.termix.site/) - 无需客户端的 Web 服务器管理平台，支持 SSH 终端、隧道和文件编辑。 ([源代码](https://github.com/Termix-SSH/Termix)) `Apache-2.0` `Docker`
@@ -3737,7 +3725,7 @@ _相关: [工单](#工单), [任务管理和待办清单](#任务管理和待办
 
 [通信软件](https://en.wikipedia.org/wiki/Communication_software) 用于提供对系统的远程访问，以及在不同计算机或用户之间以文本、音频和/或视频格式交换文件和消息，使用其自定义协议。
 
-- [Android](https://github.com/gotify/android) - An app for creating push notifications for new messages posted to gotify/服务器. `MIT` `Java`
+- [Android](https://github.com/gotify/android) - 为 Gotify 服务器推送消息提供接收的 Android 客户端。 `MIT` `Java`
 - [AnyCable](https://anycable.io/) - 实时服务器，支持通过 WebSockets、服务器推送事件（Server-sent events）等实现可靠的双向通信。 ([演示](https://demo.anycable.io), [源代码](https://github.com/anycable/anycable)) `MIT` `Go/Docker`
 - [Apprise](https://github.com/caronc/apprise) - Apprise 允许您向几乎所有我们今天可以使用的最流行的通知服务发送通知，如：Telegram、Discord、Slack、Amazon SNS、Gotify 等。 `MIT` `Python/Docker/deb`
 - [Bark Server](https://github.com/Finb/bark-server) - Bark 的后端。 `MIT` `Go`
@@ -3763,7 +3751,7 @@ _相关: [工单](#工单), [任务管理和待办清单](#任务管理和待办
 - [OpenWA](https://www.open-wa.org) `⚠` - 将消息收发暴露为 REST 端点的 WhatsApp API 网关，带 Web 仪表板、多账号会话和 Webhook 事件（WhatsApp Business API 服务商的替代品）。 ([源代码](https://github.com/rmyndharis/OpenWA), [客户端](https://github.com/rmyndharis/OpenWA-plugins)) `MIT` `Docker`
 - [OTS](https://ots.fyi/) - 一次性秘密分享平台，使用浏览器中的对称256位AES加密。 ([源代码](https://github.com/Luzifer/ots)) `Apache-2.0` `Go`
 - [PushBits](https://github.com/pushbits/server) - 用于通过 Matrix 转发推送通知的通知服务器，类似于 PushBullet 和 Gotify。 `ISC` `Go`
-- [Pushdeer](https://github.com/easychen/pushdeer) - Pushdeer 是一个自托管的  应用。 `MIT` `Docker`
+- [Pushdeer](https://github.com/easychen/pushdeer) - 开源的无 App 消息推送服务，扫码即用，支持多端客户端。 `MIT` `Docker`
 - [RetroShare](https://retroshare.cc) - 安全而去中心化的通信系统。提供去中心化聊天、论坛、消息传递、文件传输等功能。 ([源代码](https://github.com/RetroShare/RetroShare)) `GPL-2.0` `C++`
 - [Rocket.Chat](https://rocket.chat/) - 以数据保护为首要的通信平台（Gitter.im 和 Slack 的替代方案）。 ([源代码](https://github.com/RocketChat/Rocket.Chat)) `MIT` `Node.js/Docker/K8S`
 - [SAMA](https://samacloud.io) - 面向 Web 和移动应用的聊天服务器，内置集群和推送通知。 ([演示](https://app.samacloud.io/demo), [源代码](https://github.com/SAMA-Communications/sama-server), [客户端](https://github.com/SAMA-Communications/sama-client)) `GPL-3.0` `Node.js/Docker`
@@ -3802,24 +3790,24 @@ _相关: [工单](#工单), [任务管理和待办清单](#任务管理和待办
 
 - [AnonAddy](https://anonaddy.com) - 用于创建别名的电子邮件转发服务。 ([源代码](https://github.com/anonaddy/anonaddy)) `MIT` `PHP/Docker`
 - [b1gMail](https://www.b1gmail.eu) - 完整的电子邮件解决方案，可在任何具有 PHP 和 MariaDB 的网络空间上运行。它支持 POP3 通配符邮箱，并且如果您运行自己的服务器，还可以与 Postfix 或 b1gMailServer 集成。 ([源代码](https://codeberg.org/b1gMail/b1gMail), [客户端](https://www.b1gmail.eu/en/start/addon-b1gmailserver/)) `GPL-2.0` `PHP`
-- [BBYEN](https://github.com/MarcelRobitaille/bbyen) - Bring Back YouTube Email Notifications! YouTube 上传 email 通知 replacement。 `MIT` `TypeScript`
+- [BBYEN](https://github.com/MarcelRobitaille/bbyen) - 用邮件通知替代 YouTube 上传提醒的工具。 `MIT` `TypeScript`
 - [Bulwark](https://bulwarkmail.org) - JMAP Webmail built for the 21st Century. A 现代化, 自托管 email 客户端 for Stalwart Mail 服务器 powered by the JMAP protocol. Email, 日历, contacts and 文件. 快速, 私有, and 开源. ([源代码](https://github.com/bulwarkmail/webmail)) `GPL-3.0` `TypeScript`
 - [DadaMail](https://dadamailproject.com/) - 用 Perl 编写的邮件列表管理器。 ([源代码](https://sourceforge.net/projects/dadamail/files/)) `GPL-2.0` `Perl`
 - [DebOps](https://docs.debops.org/) - 将基于 Debian 的数据中心装在一个盒子里。一组通用的 Ansible 角色，可用于管理 Debian 或 Ubuntu 主机。 ([源代码](https://github.com/debops/debops)) `GPL-3.0` `Ansible/Python`
 - [docker-mailserver](https://docker-mailserver.github.io/docker-mailserver/edge/) - 在容器中运行的生产就绪的全栈但简单的邮件服务器（SMTP、IMAP、LDAP、Antispam、Antivirus等）。仅配置文件，没有 SQL 数据库。 ([源代码](https://github.com/docker-mailserver/docker-mailserver)) `MIT` `Docker`
-- [Gmail Cleaner](https://gururagavendra.github.io/gmail-cleaner/) - Gmail Cleaner 是一个自托管的  应用。 ([源代码](https://github.com/Gururagavendra/gmail-cleaner)) `GPL-3.0` `Docker`
-- [Hyvor Relay](https://relay.hyvor.com) - Hyvor Relay 是一个自托管的  应用。 ([源代码](https://github.com/hyvor/relay)) `GPL-3.0` `Docker`
+- [Gmail Cleaner](https://gururagavendra.github.io/gmail-cleaner/) - 清理 Gmail 邮件的工具，支持批量删除、标记已读与退订。 ([源代码](https://github.com/Gururagavendra/gmail-cleaner)) `GPL-3.0` `Docker`
+- [Hyvor Relay](https://relay.hyvor.com) - 开源邮件发送 API，可作为 SES、Mailgun、SendGrid 的自托管替代。 ([源代码](https://github.com/hyvor/relay)) `GPL-3.0` `Docker`
 - [Inboxen](https://inboxen.org) - 让你拥有无限数量的唯一收件箱。 ([源代码](https://codeberg.org/Inboxen/Inboxen)) `GPL-3.0` `Python`
 - [iRedMail](https://www.iredmail.org/) - 基于Postfix和Dovecot的功能齐全的邮件服务器解决方案。 ([源代码](https://github.com/iredmail/iRedMail)) `GPL-3.0` `Shell`
 - [Maddy Mail Server](https://maddy.email/) - 一体化邮件服务器，实现了 SMTP（MTA 和 MX）与 IMAP 协议。用单一守护进程替代 Postfix、Dovecot、OpenDKIM、OpenSPF 和 OpenDMARC。 ([源代码](https://github.com/foxcpp/maddy)) `GPL-3.0` `Go`
 - [Mail-in-a-Box](https://mailinabox.email/) - 通过一个命令将任何Ubuntu服务器转变为功能齐全的邮件服务器。 ([源代码](https://github.com/mail-in-a-box/mailinabox)) `CC0-1.0` `Shell`
 - [Mailcow](https://mailcow.email/) - 基于Dovecot、Postfix和其他开源软件的邮件服务器套件，提供现代化的Web界面进行管理。 ([源代码](https://github.com/mailcow/mailcow-dockerized)) `GPL-3.0` `Docker/PHP`
-- [MailFlow](https://mailflow.sh) - MailFlow 是一个自托管的  应用。 ([源代码](https://github.com/maathimself/mailflow)) `GPL-3.0` `Docker`
+- [MailFlow](https://mailflow.sh) - 自托管的统一 Web 邮箱客户端。 ([源代码](https://github.com/maathimself/mailflow)) `GPL-3.0` `Docker`
 - [Mailpit](https://mailpit.axllent.org) - 面向开发者的电子邮件测试和调试工具。 ([源代码](https://github.com/axllent/mailpit)) `GPL-3.0` `Docker`
 - [Mailu](https://mailu.io/) - 简洁而功能完备的邮件服务器，以一组 Docker 镜像形式提供。 ([源代码](https://github.com/Mailu/Mailu)) `MIT` `Docker/Python`
 - [Modoboa](https://modoboa.org/en/) - 邮件托管与管理平台，提供现代简洁的 Web 用户界面。 ([源代码](https://github.com/modoboa/modoboa)) `ISC` `Python`
 - [Mox](https://www.xmox.nl/) - 完整的电子邮件解决方案，支持IMAP4、SMTP、SPF、DKIM、DMARC、MTA-STS、DANE和DNSSEC，基于声誉和内容的垃圾邮件过滤，国际化（IDNA），通过ACME和Let's Encrypt自动TLS，帐户自动配置和Webmail。 ([源代码](https://github.com/mjl-/mox)) `MIT` `Go`
-- [Nortix Mail](https://github.com/Zhoros/NortixMail) - Nortix Mail 是一个自托管的  应用。 `GPL-3.0` `Docker`
+- [Nortix Mail](https://github.com/Zhoros/NortixMail) - 易于部署的一次性临时邮箱服务器。 `GPL-3.0` `Docker`
 - [Postal](https://docs.postalserver.io/) - 面向网站和 Web 服务器的完整且功能齐全的邮件服务器。 ([源代码](https://github.com/postalserver/postal)) `MIT` `Docker/Ruby`
 - [Simple NixOS Mailserver](https://gitlab.com/simple-nixos-mailserver/nixos-mailserver) - 利用 Nix 生态系统的完整邮件服务器解决方案。 `GPL-3.0` `Nix`
 - [SimpleLogin](https://simplelogin.io) - 开源电子邮件别名解决方案，用于保护您的电子邮件地址。附带浏览器扩展和移动应用程序。 ([源代码](https://github.com/simple-login/app)) `MIT` `Docker/Python`
@@ -3886,98 +3874,97 @@ _相关: [客户关系管理（CRM）](#客户关系管理（crm）)_
 - [Artalk](https://artalk.js.org/) - 用 Golang 构建的评论系统，为您的网站提供轻量且高度可定制的评论解决方案。 ([源代码](https://github.com/ArtalkJS/Artalk)) `MIT` `Go/Docker`
 - [AsmBB](https://board.asm32.info) - 快速的、基于 SQLite 的论坛引擎，使用汇编语言编写。 ([源代码](https://asm32.info/fossil/asmbb/index)) `EUPL-1.2` `Assembly`
 - [BuddyPress](https://buddypress.org/about/) - 强大的插件，通过用户配置文件、活动流、用户组等社交网络功能，将您的 WordPress.org 强大的站点超越博客。 ([源代码](https://github.com/buddypress/BuddyPress)) `GPL-2.0` `PHP`
-- [Chat Ollama](https://github.com/sugarforever/chat-ollama) - ChatOllama is an 开源 AI chatbot that brings cutting-edge language 模型 to your fingertips while keeping your 数据 私有 and 安全. `MIT` `TypeScript`
+- [Chat Ollama](https://github.com/sugarforever/chat-ollama) - 开源的智能体应用，可在本地与托管模型上运行 AI 智能体。 `MIT` `TypeScript`
 - [Chatbot Ui](https://github.com/mckaywrigley/chatbot-ui) - AI 聊天 for any 模型. `MIT` `TypeScript`
-- [Chatgpt Next Web](https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web) - Chatgpt Next Web 是一个自托管的  应用。 `MIT` `Docker`
-- [Chatgpt Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) - 🚀💪Maximize your 效率 and 生产力. The ultimate hub to 管理, 自定义, and 分享 提示. (English/中文/Español/العربية). 让生产力加倍的 AI 快捷指令。更高效地管理提示词，在分享社区中发现适用于不同场景的灵感。 `MIT` `TypeScript`
+- [Chatgpt Next Web](https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web) - 零配置的 AI 聊天助手，支持 GPT、Claude、Gemini、DeepSeek 等百余种模型。 `MIT` `Docker`
+- [Chatgpt Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) - 可搜索的 AI 提示词库，汇集 ChatGPT、Claude 等常用提示。 `MIT` `TypeScript`
 - [Chatto](https://chatto.run) - 即时通讯和社交平台。 ([源代码](https://github.com/chattocorp/chatto)) `GPL-3.0` `Docker`
-- [Cially](https://cially.org) - 即时通讯和社交平台。 网站统计和数据分析平台。 ([源代码](https://github.com/cially/cially)) `GPL-3.0` `Docker`
+- [Cially](https://cially.org) - 面向 Discord 服务器的开源监控分析仪表板。 ([源代码](https://github.com/cially/cially)) `GPL-3.0` `Docker`
 - [circled.me](https://circled.me) - 即时通讯和社交平台。 ([源代码](https://github.com/circled-me/server)) `GPL-3.0` `Docker`
 - [Coral](https://coralproject.net/) - Vox Media提供的更好的评论体验。 ([源代码](https://github.com/coralproject/talk)) `Apache-2.0` `Docker/Node.js`
-- [Crproxy](https://github.com/wzshiming/crproxy) - Crproxy 是一个自托管的  应用。 `MIT` `Docker`
-- [Dailyhot](https://github.com/imsyy/DailyHot) - DailyHot 今日热榜前端页面 | API：https://GitHub.com/imsyy/DailyHotApi。 `MIT` `TypeScript`
+- [Crproxy](https://github.com/wzshiming/crproxy) - 通用的容器镜像仓库代理。 `MIT` `Docker`
+- [Dailyhot](https://github.com/imsyy/DailyHot) - 今日热榜聚合前端页面。 `MIT` `TypeScript`
 - [diaspora*](https://diasporafoundation.org/) - 分布式社交网络服务器。 ([源代码](https://github.com/diaspora/diaspora)) `AGPL-3.0` `Ruby`
 - [Digiboard](https://digiboard.app/) - 创建协作式白板（文档以法语提供）。 ([源代码](https://codeberg.org/ladigitale/digiboard)) `AGPL-3.0` `Node.js`
 - [Discourse](https://www.discourse.org/) - 基于Ruby和JS的高级论坛/社区解决方案。 ([演示](https://try.discourse.org/), [源代码](https://github.com/discourse/discourse)) `GPL-2.0` `Docker`
-- [Dribdat](https://dribdat.cc) - Dribdat 是一个自托管的  应用。 ([源代码](https://github.com/dribdat/dribdat)) `GPL-3.0` `Docker`
-- [Easyimages2.0](https://github.com/icret/EasyImages2.0) - Easyimages2.0 是一个自托管的  应用。 `MIT` `Docker`
-- [Element Web](https://github.com/vector-im/element-web) - Element Web 是一个自托管的  应用。 `MIT` `Docker`
+- [Dribdat](https://dribdat.cc) - 面向黑客松活动的自托管挑战看板。 ([源代码](https://github.com/dribdat/dribdat)) `GPL-3.0` `Docker`
+- [Easyimages2.0](https://github.com/icret/EasyImages2.0) - 无需数据库的简单图床系统。 `MIT` `Docker`
+- [Element Web](https://github.com/vector-im/element-web) - Matrix 协议的光滑 Web 协作客户端。 `MIT` `Docker`
 - [Elgg](https://elgg.org/) - 强大的开源社交网络引擎。 ([源代码](https://github.com/Elgg/Elgg)) `GPL-2.0` `PHP`
 - [Enigma 1/2 BBS](https://nuskooler.github.io/enigma-bbs/) - 现代的跨平台 BBS 引擎，支持无限数量的“呼叫者”以及对传统 DOS 外挂游戏的支持。 ([源代码](https://github.com/NuSkooler/enigma-bbs)) `BSD-2-Clause` `Shell/Docker/Node.js`
 - [Flarum](https://flarum.org) - 愉悦简单的论坛。让在线讨论再次变得有趣的下一代论坛软件。 ([源代码](https://github.com/flarum/flarum)) `MIT` `PHP`
-- [Foxel](https://github.com/DrizzleTime/Foxel) - Foxel 是一个自托管的  应用。 `MIT` `Docker`
+- [Foxel](https://github.com/DrizzleTime/Foxel) - 面向个人与团队的高扩展性私有云存储，支持 AI 语义搜索。 `MIT` `Docker`
 - [Friendica](https://friendi.ca/) - 社交通讯服务器。 ([源代码](https://github.com/friendica/friendica)) `AGPL-3.0` `PHP`
-- [Gaga](https://github.com/duckchat/gaga) - Gaga 是一个自托管的  应用。 `MIT` `Docker`
-- [Gemini Next Chat](https://github.com/u14app/gemini-next-chat) - Gemini Next Chat 是一个自托管的  应用。 `MIT` `Docker`
-- [Glimpse](https://github.com/jeremehancock/Glimpse) - Glimpse 是一个自托管的  应用。 `MIT` `Docker`
+- [Gaga](https://github.com/duckchat/gaga) - DuckChat 开源聊天软件的代码仓库。 `MIT` `Docker`
+- [Gemini Next Chat](https://github.com/u14app/gemini-next-chat) - 本地优先的 AI 聊天工作空间，支持模型、智能体、技能、插件、搜索、RAG、语音与记忆。 `MIT` `Docker`
+- [Glimpse](https://github.com/jeremehancock/Glimpse) - Plex 媒体查看器。 `MIT` `Docker`
 - [GoToSocial](https://docs.gotosocial.org/en/latest/) - 基于 ActivityPub 协议的联邦社交网络服务器，实现了 Mastodon 客户端 API。 ([源代码](https://codeberg.org/superseriousbusiness/gotosocial)) `AGPL-3.0` `Docker/Go`
 - [Hatsu](https://hatsu.cli.rs/) - 为您的静态站点代表与 Fediverse 交互的桥梁。 ([源代码](https://github.com/importantimport/hatsu)) `AGPL-3.0` `Docker/Rust`
 - [Heimdallr](https://github.com/AMEST/Heimdallr) - 应用仪表板和起始页。 `MIT` `Docker`
-- [Hivechat](https://github.com/HiveNexus/HiveChat) - Hivechat 是一个自托管的  应用。 `MIT` `Docker`
+- [Hivechat](https://github.com/HiveNexus/HiveChat) - 面向中小团队的 AI 聊天机器人，支持 DeepSeek、OpenAI、Claude、Gemini 等模型。 `MIT` `Docker`
 - [Hubzilla](https://hubzilla.org) - 分布式身份、隐私、发布、共享、云存储和通讯/社交平台。 ([源代码](https://framagit.org/hubzilla/core)) `MIT` `PHP`
 - [HumHub](https://www.humhub.org/) - 用于私人社交网络的灵活工具包。 ([源代码](https://github.com/humhub/humhub)) `AGPL-3.0` `PHP`
 - [Iceshrimp.NET](https://iceshrimp.net) - 基于 ActivityPub 协议通信的联邦式微博客服务器。 ([源代码](https://iceshrimp.dev/iceshrimp/iceshrimp.net)) `EUPL-1.2` `.NET/C#/Docker`
-- [Iptv Checker](https://github.com/zhimin-dev/iptv-checker) - IPTV checker 工具 for Docker && CMD, check your playlist is available。 `MIT` `TypeScript`
+- [Iptv Checker](https://github.com/zhimin-dev/iptv-checker) - IPTV 播放列表可用性检测工具，支持 Docker 与命令行。 `MIT` `TypeScript`
 - [Isso](https://isso-comments.de/) - 用Python和JavaScript编写的轻量级评论服务器。旨在成为Disqus的即插即用替代方案。 ([源代码](https://github.com/isso-comments/isso)) `MIT` `Python/Docker`
 - [Kimi Free Api](https://github.com/LLM-Red-Team/kimi-free-api) - 社交网络和论坛社区平台。 `MIT` `Docker`
-- [Ktistec](https://github.com/toddsundsted/ktistec) - ActivityPub (https://www.w3.org/TR/activitypub/) 服务器 for individual 用户 and small groups. `GPL-3.0` `Crystal`
+- [Ktistec](https://github.com/toddsundsted/ktistec) - 面向个人和小型群体的 ActivityPub 服务器。 `GPL-3.0` `Crystal`
 - [LanguageTool](https://languagetool.org/) - 适用于20多种语言的校对工具。它能发现许多简单拼写检查器无法检测到的错误。 ([源代码](https://github.com/languagetool-org/languagetool), [客户端](https://languagetool.org/insights/post/product-windows-app/)) `LGPL-2.1` `Java/Docker`
 - [Lemmy](https://join-lemmy.org/) - 联邦宇宙的链接聚合器（Reddit 的替代品）。 ([源代码](https://github.com/LemmyNet/lemmy)) `AGPL-3.0` `Docker/Rust`
-- [Lobe Chat](https://github.com/lobehub/lobe-chat) - Lobe Chat 是一个自托管的  应用。 `MIT` `Docker`
+- [Lobe Chat](https://github.com/lobehub/lobe-chat) - 支持多智能体协作的现代化 AI 聊天应用与智能体平台。 `MIT` `Docker`
 - [Loomio](https://www.loomio.org/) - 协作决策工具，让每个人都能轻松参与与自己相关的决策。 ([源代码](https://github.com/loomio/loomio)) `AGPL-3.0` `Docker`
 - [Mastodon](https://joinmastodon.org/) - 联合式微博服务。 ([源代码](https://github.com/mastodon/mastodon), [客户端](https://github.com/hyperupcall/awesome-mastodon)) `AGPL-3.0` `Ruby`
-- [Mattermost Mobile](https://github.com/mattermost/mattermost-mobile) - Mattermost Mobile 是一个自托管的  应用。 `MIT` `Docker`
-- [Mimo Proxy](https://github.com/myflavor/mimo-proxy) - Mimo Proxy 是一个自托管的  应用。 `MIT` `Docker`
-- [Miniboard](https://github.com/aceberg/miniboard) - Miniboard 是一个自托管的  应用。 `MIT` `Docker`
+- [Mattermost Mobile](https://github.com/mattermost/mattermost-mobile) - 使用 React Native 开发的 Mattermost 下一代 iOS 与 Android 客户端。 `MIT` `Docker`
+- [Miniboard](https://github.com/aceberg/miniboard) - 带标签页、在线监控与通知的轻量仪表板。 `MIT` `Docker`
 - [Misago](https://misago-project.org/) - 功能完备的现代论坛应用，快速、可扩展且响应灵敏。 ([源代码](https://github.com/rafalp/Misago)) `GPL-2.0` `Docker`
 - [Misskey](https://misskey.io/) - 去中心化的类应用微博服务器/社交网络服务，适用于 Fediverse，使用 ActivityPub 协议，类似于 GNU social 和 Mastodon。 ([源代码](https://github.com/misskey-dev/misskey)) `AGPL-3.0` `Node.js/Docker`
-- [Moltbot](https://github.com/moltbot/moltbot) - Moltbot 是一个自托管的  应用。 `MIT` `Docker`
-- [Moltis](https://github.com/moltis-org/moltis) - Moltis 是一个自托管的  应用。 `MIT` `Docker`
-- [Moments](https://github.com/kingwrcy/moments) - Moments 是一个自托管的  应用。 `MIT` `Docker`
+- [Moltbot](https://github.com/moltbot/moltbot) - 能真正执行任务的跨平台 AI 助手。 `MIT` `Docker`
+- [Moltis](https://github.com/moltis-org/moltis) - 使用 Rust 编写并注重安全的持久化个人智能体服务。 `MIT` `Docker`
+- [Moments](https://github.com/kingwrcy/moments) - 极简朋友圈。 `MIT` `Docker`
 - [Movim](https://movim.eu/) - 现代化的联邦社交网络，基于 XMPP，具有完整的群聊、订阅和微博功能。 ([源代码](https://github.com/movim/movim)) `AGPL-3.0` `PHP/Docker`
-- [Muximux](https://github.com/mescon/Muximux) - Muximux 是一个自托管的  应用。 `MIT` `Docker`
+- [Muximux](https://github.com/mescon/Muximux) - 自托管家庭实验室仪表板，可选内置反向代理让不支持 iframe 的应用也能嵌入。 `MIT` `Docker`
 - [MyBB](https://mybb.com/) - 免费、可扩展的论坛软件包。 ([源代码](https://github.com/mybb/mybb)) `LGPL-3.0` `PHP`
 - [NodeBB](https://nodebb.org/) - 面向现代网络构建的论坛软件。 ([演示](https://try.nodebb.org/), [源代码](https://github.com/NodeBB/NodeBB)) `GPL-3.0` `Node.js/Docker`
-- [Oasis](https://github.com/machengim/oasis) - Oasis 是一个自托管的  应用。 `MIT` `Docker`
-- [Oriontv](https://github.com/zimplexing/OrionTV) - Oriontv 是一个自托管的  应用。 `MIT` `Docker`
+- [Oasis](https://github.com/machengim/oasis) - 自托管文件服务器。 `MIT` `Docker`
+- [Oriontv](https://github.com/zimplexing/OrionTV) - 基于 React Native TVOS 与 Expo 构建的视频播放器。 `MIT` `Docker`
 - [OSSN](https://www.opensource-socialnetwork.org/) - 社交网络软件，允许您创建社交网络网站，帮助成员与拥有相似职业或个人兴趣的人建立社交关系。 ([源代码](https://github.com/opensource-socialnetwork/opensource-socialnetwork)) `CAL-1.0` `PHP`
-- [pad.ws](https://github.com/coderamp-labs/pad.ws) - pad.ws 是一个自托管的  应用。 `MIT` `Docker`
-- [Paopao Ce](https://github.com/rocboss/paopao-ce) - Paopao Ce 是一个自托管的  应用。 `MIT` `Docker`
+- [pad.ws](https://github.com/coderamp-labs/pad.ws) - 集白板与 IDE 于一体的在线绘图和编程环境，直接在浏览器中运行。 `MIT` `Docker`
+- [Paopao Ce](https://github.com/rocboss/paopao-ce) - 基于 Gin 后端与 TypeScript/Vue 前端的可扩展社交社区平台。 `MIT` `Docker`
 - [phpBB](https://www.phpbb.com/) - 一款平面论坛公告板软件解决方案，可用于与一群人保持联系，也可以为整个网站提供支持。 ([源代码](https://github.com/phpbb/phpbb)) `GPL-2.0` `PHP`
-- [Picgo Plugin Cloudimgs Uploader](https://github.com/qazzxxx/picgo-plugin-cloudimgs-uploader) - Picgo Plugin Cloudimgs Uploader 是一个自托管的  应用。 `MIT` `Docker`
+- [Picgo Plugin Cloudimgs Uploader](https://github.com/qazzxxx/picgo-plugin-cloudimgs-uploader) - PicGo 的云图-cloudimgs 图床上传插件。 `MIT` `Docker`
 - [PieFed](https://join.piefed.social) - 联邦宇宙的链接聚合器/Reddit 克隆（Reddit 的替代品）。 ([演示](https://piefed.social), [源代码](https://codeberg.org/rimu/pyfedi)) `AGPL-3.0` `Python/Docker`
 - [PixelFed](https://pixelfed.social) - 由 ActivityPub 联邦协议驱动的伦理化照片分享平台（Instagram 的替代方案）。 ([源代码](https://github.com/pixelfed/pixelfed)) `AGPL-3.0` `PHP`
 - [Pleroma](https://pleroma.social) - 联合式的微博服务器，兼容 Mastodon、GNU social 和 ActivityPub。 ([源代码](https://git.pleroma.social/pleroma/pleroma)) `AGPL-3.0` `Elixir`
 - [positive-intentions Chat](https://github.com/positive-intentions/chat) - 即时通讯和社交平台。 `GPL-3.0` `Docker`
-- [Priviblur](https://github.com/syeopite/priviblur) - Priviblur 是一个自托管的  应用。 `Apache-2.0` `Docker`
-- [Prompt Optimizer](https://github.com/linshenkx/prompt-optimizer) - Prompt Optimizer 是一个自托管的  应用。 `MIT` `Docker`
-- [Prompts.chat](https://github.com/f/prompts.chat) - Prompts.chat 是一个自托管的  应用。 `MIT` `Docker`
-- [Qm Music](https://github.com/chenqimiao/qm-music) - Qm Music 是一个自托管的  应用。 `MIT` `Docker`
+- [Priviblur](https://github.com/syeopite/priviblur) - 注重隐私的 Tumblr 替代前端。 `Apache-2.0` `Docker`
+- [Prompt Optimizer](https://github.com/linshenkx/prompt-optimizer) - AI 提示词优化工具，帮助编写更有效的提示词。 `MIT` `Docker`
+- [Prompts.chat](https://github.com/f/prompts.chat) - 分享、发现和收藏社区提示词的提示词平台。 `MIT` `Docker`
+- [Qm Music](https://github.com/chenqimiao/qm-music) - 私有音乐流媒体服务。 `MIT` `Docker`
 - [qpixel](https://codidact.com/) - 基于问答的社区知识共享软件。 ([源代码](https://github.com/codidact/qpixel)) `AGPL-3.0` `Ruby`
-- [Quetre](https://quetre.iket.me) - Quetre 是一个自托管的  应用。 ([源代码](https://github.com/zyachel/quetre)) `Apache-2.0` `Docker`
+- [Quetre](https://quetre.iket.me) - Quora 的自由前端替代品。 ([源代码](https://github.com/zyachel/quetre)) `Apache-2.0` `Docker`
 - [Redlib](https://github.com/redlib-org/redlib) `⚠` - Reddit 的私密替代前端，源自 Libreddit。 `AGPL-3.0` `Rust`
 - [remark42](https://remark42.com/) - 轻量且简洁的评论引擎，不追踪用户。可嵌入博客、文章或任何需要读者评论的地方。 ([演示](https://remark42.com/demo/), [源代码](https://github.com/umputun/remark42)) `MIT` `Docker/Go`
 - [Revive Adserver](https://www.revive-adserver.com/) - 广告投放系统，前身为 OpenX Adserver 和 phpAdsNew。 ([源代码](https://github.com/revive-adserver/revive-adserver)) `GPL-2.0` `PHP`
-- [Rocket.chat.reactnative](https://github.com/RocketChat/Rocket.Chat.ReactNative) - Rocket.chat.reactnative 是一个自托管的  应用。 `MIT` `Docker`
+- [Rocket.chat.reactnative](https://github.com/RocketChat/Rocket.Chat.ReactNative) - 高安全性的团队协作移动客户端。 `MIT` `Docker`
 - [Scoold](https://scoold.com) - 一个 JAR 中的 Stack Overflow。一款具备全文搜索、SAML、LDAP 集成和社交登录支持的企业级问答平台。 ([演示](https://live.scoold.com), [源代码](https://github.com/Erudika/scoold)) `Apache-2.0` `Java/Docker/K8S`
-- [Self Hosted](https://github.com/revoltchat/self-hosted) - Self Hosted 是一个自托管的  应用。 `MIT` `Docker`
-- [Shoebox](https://github.com/slackspace-io/shoebox) - Shoebox 是一个自托管的  应用。 `MIT` `Docker`
+- [Self Hosted](https://github.com/revoltchat/self-hosted) - 在自己的基础设施上自托管部署 Stoat 的方案。 `MIT` `Docker`
+- [Shoebox](https://github.com/slackspace-io/shoebox) - 用于长期整理与保存个人视频的数字摄影盒应用。 `MIT` `Docker`
 - [Simple Machines Forum](https://www.simplemachines.org/) - 免费、专业级的软件包，可让您在几分钟内建立自己的在线社区。 ([源代码](https://github.com/SimpleMachines/SMF)) `BSD-3-Clause` `PHP`
-- [Simpledash](https://github.com/securemindorg/SimpleDash) - Simpledash 是一个自托管的  应用。 `MIT` `Docker`
+- [Simpledash](https://github.com/securemindorg/SimpleDash) - 极简的个人仪表板。 `MIT` `Docker`
 - [Socialhome](https://socialhome.network) - 分布式和去中心化的个人资料构建器和社交网络引擎。 ([演示](https://socialhome.network/), [源代码](https://github.com/jaywink/socialhome)) `AGPL-3.0` `Docker/Python`
 - [Spacebar](https://spacebar.chat) - 自托管的 Discord 兼容聊天平台。 ([源代码](https://github.com/spacebarchat/spacebarchat)) `GPL-3.0` `Docker`
-- [Sqlchat](https://github.com/sqlchat/sqlchat) - Sqlchat 是一个自托管的  应用。 `MIT` `Docker`
-- [Storyden](https://www.storyden.org/) - Storyden 是一个自托管的  应用。 ([源代码](https://github.com/Southclaws/storyden)) `GPL-3.0` `Docker`
+- [Sqlchat](https://github.com/sqlchat/sqlchat) - 基于对话的 SQL 客户端与编辑器。 `MIT` `Docker`
+- [Storyden](https://www.storyden.org/) - 现代化的社区论坛与讨论区平台。 ([源代码](https://github.com/Southclaws/storyden)) `GPL-3.0` `Docker`
 - [Talkyard](https://www.talkyard.io/) - 创建一个社区，让您的用户提出想法并得到问题的解答。并进行友好的开放式讨论和聊天（类似 Slack/StackOverflow/Discourse/Reddit/Disqus 的混合体）。 ([演示](https://www.talkyard.io/forum/latest), [源代码](https://github.com/debiki/talkyard)) `AGPL-3.0` `Docker/Scala`
 - [Twikoo](https://twikoo.js.org) - 简洁、安全、免费的静态网站评论系统，支持云函数和自托管部署。 ([源代码](https://github.com/twikoojs/twikoo)) `MIT` `Node.js/Docker`
-- [Uniboard](https://github.com/Coooolfan/UniBoard) - Uniboard 是一个自托管的  应用。 `MIT` `Docker`
-- [VerneMQ](https://vernemq.com) - 即时通讯和社交平台。 物联网设备和智能家居管理平台。 ([源代码](https://github.com/vernemq/vernemq)) `GPL-3.0` `Docker`
-- [Vue Salt Rim](https://github.com/karlomikus/vue-salt-rim) - Vue Salt Rim 是一个自托管的  应用。 `MIT` `Docker`
+- [Uniboard](https://github.com/Coooolfan/UniBoard) - 集个人介绍、导航页、笔记、短链、文件分享与探针于一体的自托管面板。 `MIT` `Docker`
+- [VerneMQ](https://vernemq.com) - 基于 Erlang/OTP 的分布式 MQTT 消息代理，适用于高质量工业场景。 ([源代码](https://github.com/vernemq/vernemq)) `GPL-3.0` `Docker`
+- [Vue Salt Rim](https://github.com/karlomikus/vue-salt-rim) - 用于连接 Bar Assistant 服务的 Vue Web 客户端。 `MIT` `Docker`
 - [wanderer](https://github.com/open-wanderer/wanderer) - 自托管的户外徒步路线数据库。上传 GPX、规划路线、分享轨迹，支持 ActivityPub 联邦。 ([演示](https://demo.wanderer.to)) `AGPL-3.0` `Docker/Go/Node.js`
-- [Web Llm Chat](https://github.com/mlc-ai/web-llm-chat) - Web Llm Chat 是一个自托管的  应用。 `MIT` `Docker`
-- [Wechat Article Exporter](https://github.com/wechat-article/wechat-article-exporter) - Wechat Article Exporter 是一个自托管的  应用。 `MIT` `Docker`
-- [Wechattweak Macos](https://github.com/Sunnyyoung/WeChatTweak-macOS) - Wechattweak Macos 是一个自托管的  应用。 `MIT` `Docker`
-- [Yal](https://github.com/timo-reymann/yal) - Yal 是一个自托管的  应用。 `MIT` `Docker`
+- [Web Llm Chat](https://github.com/mlc-ai/web-llm-chat) - 在浏览器本地运行大模型并与之对话的隐私友好聊天应用。 `MIT` `Docker`
+- [Wechat Article Exporter](https://github.com/wechat-article/wechat-article-exporter) - 在线批量下载微信公众号文章并导出阅读量与评论数据的工具。 `MIT` `Docker`
+- [Wechattweak Macos](https://github.com/Sunnyyoung/WeChatTweak-macOS) - 用于调整微信 macOS 客户端的命令行工具，支持防撤回与多开。 `MIT` `Docker`
+- [Yal](https://github.com/timo-reymann/yal) - 简洁的链接导航与搜索主页，易于定制品牌。 `MIT` `Docker`
 - [yarn.social](https://yarn.social) - 自托管、类似Twitter™的分布式微日志平台。无广告、无追踪，您的内容，您的数据。 ([源代码](https://git.mills.io/yarnsocial/yarn)) `MIT` `Go`
 
 
@@ -3989,9 +3976,9 @@ _相关: [客户关系管理（CRM）](#客户关系管理（crm）)_
 
 _相关: [会议管理](#会议管理)_
 
-- [Arcall](https://github.com/anyRTC-UseCase/ARCall) - 一对一呼叫、邀请呼叫、音视频通话、多人通话，适合陌生人交友、在线教学、在线医疗、智能终端等场景；更能轻松实现腾讯会议，Zoom会议，钉钉课堂等多人音视频交互类场景。一对一音视频，一对多音视频。 `MIT` `JavaScript`
+- [Arcall](https://github.com/anyRTC-UseCase/ARCall) - 支持一对一、邀请呼叫、音视频通话与多人通话的实时通信方案。 `MIT` `JavaScript`
 - [BigBlueButton](https://bigbluebutton.org/) - 支持实时共享音频、视频、幻灯片（带有白板控制）、聊天和屏幕。教师可以通过投票、表情符号和分组房间与远程学生互动。 ([源代码](https://github.com/bigbluebutton/bigbluebutton)) `LGPL-3.0` `Java`
-- [Call Me](https://github.com/miroslavpejic85/call-me) - 🟢 WebRTC click-to-call platform for instant 实时 communication in a persistent shared room with unlimited participants where 用户 can join and call each other instantly. No signup or 设置 required. `MIT` `JavaScript/Docker`
+- [Call Me](https://github.com/miroslavpejic85/call-me) - 开源自托管 WebRTC 网页视频通话按钮方案，让访客一键发起通话。 `MIT` `JavaScript/Docker`
 - [Galene](https://galene.org/) - 易于部署且对服务器资源要求适中的视频会议服务器。 ([源代码](https://github.com/jech/galene)) `MIT` `Go`
 - [Janus](https://janus.conf.meetecho.com/) - 通用、轻量级、极简的WebRTC服务器。 ([演示](https://janus.conf.meetecho.com/demos/), [源代码](https://github.com/meetecho/janus-gateway)) `GPL-3.0` `C`
 - [Jitsi Meet](https://jitsi.org/Projects/JitsiMeet) - 使用 Jitsi Videobridge 提供高质量、可扩展视频会议的 WebRTC 应用程序。 ([演示](https://meet.jit.si), [源代码](https://github.com/jitsi/jitsi-meet)) `Apache-2.0` `Node.js/Docker/deb`
@@ -4037,7 +4024,7 @@ _相关: [会议管理](#会议管理)_
 - [Nametag](https://github.com/mattogodoy/nametag) - 域名管理和 DNS 记录工具。 `GPL-3.0` `Docker`
 - [Overcast](https://andrewchilds.github.io/overcast/) - 跨云服务商部署虚拟机，并通过 SSH 并行运行命令和脚本。 ([源代码](https://github.com/andrewchilds/overcast)) `MIT` `Node.js`
 - [Relaticle](https://relaticle.com) - 带 MCP 服务器、需人工确认更改的 AI 助手、REST API、自定义字段和看板的 CRM。 ([源代码](https://github.com/relaticle/relaticle)) `AGPL-3.0` `PHP/Docker`
-- [Semaphore](https://semaphoreui.com) - Ansible、Terraform 和 Shell 脚本的现代化 Web UI。支持运行任务、环境管理和访问控制。 ([源代码](https://github.com/semaphoreui/semaphore)) `MIT` `Go/Docker`
+- [Semaphore](https://semaphoreui.com) - 面向 Ansible、Terraform、OpenTofu、PowerShell 等 DevOps 工具的现代界面与 API。 ([源代码](https://github.com/semaphoreui/semaphore)) `MIT` `Go/Docker`
 
 
 ### 配置管理
