@@ -36,142 +36,142 @@
 
 ## 目录
 
-- [软件](#软件)
-  - [AI 上下文工程](#ai-上下文工程)
-  - [AI 个人助手](#ai-个人助手)
-  - [AI 个性化](#ai-个性化)
-  - [AI 智能体](#ai-智能体)
-  - [AI 第二大脑](#ai-第二大脑)
-  - [AI 记忆与持久化](#ai-记忆与持久化)
-  - [ChatOps](#chatops)
-  - [DNS](#dns)
-  - [DNS - 控制面板与域名管理](#dns---控制面板与域名管理)
-  - [DNS - 服务器](#dns---服务器)
-  - [IT 资产管理](#it-资产管理)
-  - [PaaS](#paas)
-  - [RSS 阅读器](#rss-阅读器)
-  - [URL 缩短服务](#url-缩短服务)
-  - [Web 服务器](#web-服务器)
-  - [个人仪表板](#个人仪表板)
-  - [书签和链接分享](#书签和链接分享)
-  - [人力资源管理（HRM）](#人力资源管理（hrm）)
-  - [代理](#代理)
-  - [代码粘贴工具](#代码粘贴工具)
-  - [代码编辑器](#代码编辑器)
-  - [任务管理和待办清单](#任务管理和待办清单)
-  - [企业资源规划（ERP）](#企业资源规划（erp）)
-  - [会议管理](#会议管理)
-  - [健康和健身](#健康和健身)
-  - [内容管理系统（CMS）](#内容管理系统（cms）)
-  - [分布式文件系统](#分布式文件系统)
-  - [分析](#分析)
-  - [制造设备管理](#制造设备管理)
-  - [办公套件](#办公套件)
-  - [包管理](#包管理)
-  - [协同办公](#协同办公)
-  - [博客平台](#博客平台)
-  - [图表绘制](#图表绘制)
-  - [在线学习与课程](#在线学习与课程)
-  - [地图和全球定位系统（GPS）](#地图和全球定位系统（gps）)
-  - [备份](#备份)
-  - [媒体管理](#媒体管理)
-  - [客户关系管理（CRM）](#客户关系管理（crm）)
-  - [家谱研究](#家谱研究)
-  - [容器](#容器)
-  - [密码管理器](#密码管理器)
-  - [工单](#工单)
-  - [工时记录](#工时记录)
-  - [库存管理](#库存管理)
-  - [投票和活动](#投票和活动)
-  - [持续集成和持续部署](#持续集成和持续部署)
-  - [指标采集](#指标采集)
-  - [控制面板](#控制面板)
-  - [搜索引擎](#搜索引擎)
-  - [故障排查](#故障排查)
-  - [数据库管理](#数据库管理)
-  - [文件传输 - 分布式文件系统](#文件传输---分布式文件系统)
-  - [文件传输 - 单击和拖放上传](#文件传输---单击和拖放上传)
-  - [文件传输 - 基于 Web 的文件管理器](#文件传输---基于-web-的文件管理器)
-  - [文件传输 - 对象存储和文件服务器](#文件传输---对象存储和文件服务器)
-  - [文件传输 - 点对点文件共享](#文件传输---点对点文件共享)
-  - [文件传输和同步](#文件传输和同步)
-  - [文档管理](#文档管理)
-  - [文档管理 - 图书馆自动化系统（ILS）](#文档管理---图书馆自动化系统（ils）)
-  - [文档管理 - 机构知识库和数字图书馆](#文档管理---机构知识库和数字图书馆)
-  - [文档管理 - 电子书](#文档管理---电子书)
-  - [旅行规划与管理](#旅行规划与管理)
-  - [日历和联系人](#日历和联系人)
-  - [日志管理](#日志管理)
-  - [时间服务器](#时间服务器)
-  - [服务发现](#服务发现)
-  - [构建工具](#构建工具)
-  - [档案和数字保存](#档案和数字保存)
-  - [流媒体](#流媒体)
-  - [流媒体 - 多媒体流媒体](#流媒体---多媒体流媒体)
-  - [流媒体 - 视频流媒体](#流媒体---视频流媒体)
-  - [流媒体 - 音频流媒体](#流媒体---音频流媒体)
-  - [消息队列](#消息队列)
-  - [游戏](#游戏)
-  - [游戏 - 管理工具和控制面板](#游戏---管理工具和控制面板)
-  - [版本控制](#版本控制)
-  - [物联网（IoT）](#物联网（iot）)
-  - [生成式人工智能（GenAI）](#生成式人工智能（genai）)
-  - [电子商务](#电子商务)
-  - [监控和状态页面](#监控和状态页面)
-  - [相册](#相册)
-  - [知识管理](#知识管理)
-  - [社区支持农业（CSA）](#社区支持农业（csa）)
-  - [笔记工具](#笔记工具)
-  - [维基](#维基)
-  - [网络工具](#网络工具)
-  - [网络配置管理](#网络配置管理)
-  - [联邦身份和认证](#联邦身份和认证)
-  - [自动化](#自动化)
-  - [自托管解决方案](#自托管解决方案)
-  - [虚拟专用网络（VPN）](#虚拟专用网络（vpn）)
-  - [虚拟化](#虚拟化)
-  - [视频监控](#视频监控)
-  - [财务与预算管理](#财务与预算管理)
-  - [路由器](#路由器)
-  - [身份管理 - LDAP](#身份管理---ldap)
-  - [身份管理 - 单点登录（SSO）](#身份管理---单点登录（sso）)
-  - [身份管理 - 工具和 Web 界面](#身份管理---工具和-web-界面)
-  - [软件开发](#软件开发)
-  - [软件开发 - API 管理](#软件开发---api-管理)
-  - [软件开发 - FaaS 和无服务器](#软件开发---faas-和无服务器)
-  - [软件开发 - IDE 和工具](#软件开发---ide-和工具)
-  - [软件开发 - 低代码](#软件开发---低代码)
-  - [软件开发 - 功能开关](#软件开发---功能开关)
-  - [软件开发 - 持续集成和部署](#软件开发---持续集成和部署)
-  - [软件开发 - 本地化](#软件开发---本地化)
-  - [软件开发 - 测试](#软件开发---测试)
-  - [软件开发 - 项目管理](#软件开发---项目管理)
-  - [远程桌面客户端](#远程桌面客户端)
-  - [远程访问](#远程访问)
-  - [通信 - IRC](#通信---irc)
-  - [通信 - SIP](#通信---sip)
-  - [通信 - XMPP - Web 客户端](#通信---xmpp---web-客户端)
-  - [通信 - XMPP - 服务器](#通信---xmpp---服务器)
-  - [通信 - 定制通信系统](#通信---定制通信系统)
-  - [通信 - 电子邮件 - Web 邮件客户端](#通信---电子邮件---web-邮件客户端)
-  - [通信 - 电子邮件 - 完整解决方案](#通信---电子邮件---完整解决方案)
-  - [通信 - 电子邮件 - 邮件传输代理](#通信---电子邮件---邮件传输代理)
-  - [通信 - 电子邮件 - 邮件列表和通讯](#通信---电子邮件---邮件列表和通讯)
-  - [通信 - 电子邮件 - 邮件投递代理](#通信---电子邮件---邮件投递代理)
-  - [通信 - 社交网络和论坛](#通信---社交网络和论坛)
-  - [通信 - 视频会议](#通信---视频会议)
-  - [邮件客户端](#邮件客户端)
-  - [部署自动化](#部署自动化)
-  - [配置管理](#配置管理)
-  - [配置管理数据库](#配置管理数据库)
-  - [静态网站生成器](#静态网站生成器)
-  - [预约与日程管理](#预约与日程管理)
-  - [食谱管理](#食谱管理)
-- [List of Licenses](#list-of-licenses)
-- [反特性](#反特性)
-- [外部链接](#外部链接)
-- [贡献](#贡献)
-- [许可证](#许可证)
+- [软件](#)
+  - [AI 上下文工程](#下文工程)
+  - [AI 个人助手](#人助手)
+  - [AI 个性化](#性化)
+  - [AI 智能体](#能体)
+  - [AI 第二大脑](#二大脑)
+  - [AI 记忆与持久化](#忆与持久化)
+  - [ChatOps](#ops)
+  - [DNS](#)
+  - [DNS - 控制面板与域名管理](#控制面板与域名管理)
+  - [DNS - 服务器](#服务器)
+  - [IT 资产管理](#产管理)
+  - [PaaS](#)
+  - [RSS 阅读器](#阅读器)
+  - [URL 缩短服务](#缩短服务)
+  - [Web 服务器](#服务器)
+  - [个人仪表板](#板)
+  - [书签和链接分享](#接分享)
+  - [人力资源管理（HRM）](#管理-hrm)
+  - [代理](#)
+  - [代码粘贴工具](#工具)
+  - [代码编辑器](#器)
+  - [任务管理和待办清单](#和待办清单)
+  - [企业资源规划（ERP）](#规划-erp)
+  - [会议管理](#)
+  - [健康和健身](#身)
+  - [内容管理系统（CMS）](#系统-cms)
+  - [分布式文件系统](#件系统)
+  - [分析](#)
+  - [制造设备管理](#管理)
+  - [办公套件](#)
+  - [包管理](#)
+  - [协同办公](#)
+  - [博客平台](#)
+  - [图表绘制](#)
+  - [在线学习与课程](#与课程)
+  - [地图和全球定位系统（GPS）](#球定位系统-gps)
+  - [备份](#)
+  - [媒体管理](#)
+  - [客户关系管理（CRM）](#管理-crm)
+  - [家谱研究](#)
+  - [容器](#)
+  - [密码管理器](#器)
+  - [工单](#)
+  - [工时记录](#)
+  - [库存管理](#)
+  - [投票和活动](#动)
+  - [持续集成和持续部署](#和持续部署)
+  - [指标采集](#)
+  - [控制面板](#)
+  - [搜索引擎](#)
+  - [故障排查](#)
+  - [数据库管理](#理)
+  - [文件传输 - 分布式文件系统](#-分布式文件系统)
+  - [文件传输 - 单击和拖放上传](#-单击和拖放上传)
+  - [文件传输 - 基于 Web 的文件管理器](#-基于-web-的文件管理器)
+  - [文件传输 - 对象存储和文件服务器](#-对象存储和文件服务器)
+  - [文件传输 - 点对点文件共享](#-点对点文件共享)
+  - [文件传输和同步](#和同步)
+  - [文档管理](#)
+  - [文档管理 - 图书馆自动化系统（ILS）](#-图书馆自动化系统-ils)
+  - [文档管理 - 机构知识库和数字图书馆](#-机构知识库和数字图书馆)
+  - [文档管理 - 电子书](#-电子书)
+  - [旅行规划与管理](#与管理)
+  - [日历和联系人](#系人)
+  - [日志管理](#)
+  - [时间服务器](#器)
+  - [服务发现](#)
+  - [构建工具](#)
+  - [档案和数字保存](#字保存)
+  - [流媒体](#)
+  - [流媒体 - 多媒体流媒体](#多媒体流媒体)
+  - [流媒体 - 视频流媒体](#视频流媒体)
+  - [流媒体 - 音频流媒体](#音频流媒体)
+  - [消息队列](#)
+  - [游戏](#)
+  - [游戏 - 管理工具和控制面板](#理工具和控制面板)
+  - [版本控制](#)
+  - [物联网（IoT）](#iot)
+  - [生成式人工智能（GenAI）](#工智能-genai)
+  - [电子商务](#)
+  - [监控和状态页面](#态页面)
+  - [相册](#)
+  - [知识管理](#)
+  - [社区支持农业（CSA）](#农业-csa)
+  - [笔记工具](#)
+  - [维基](#)
+  - [网络工具](#)
+  - [网络配置管理](#管理)
+  - [联邦身份和认证](#和认证)
+  - [自动化](#)
+  - [自托管解决方案](#决方案)
+  - [虚拟专用网络（VPN）](#网络-vpn)
+  - [虚拟化](#)
+  - [视频监控](#)
+  - [财务与预算管理](#算管理)
+  - [路由器](#)
+  - [身份管理 - LDAP](#-ldap)
+  - [身份管理 - 单点登录（SSO）](#-单点登录-sso)
+  - [身份管理 - 工具和 Web 界面](#-工具和-web-界面)
+  - [软件开发](#)
+  - [软件开发 - API 管理](#-api-管理)
+  - [软件开发 - FaaS 和无服务器](#-faas-和无服务器)
+  - [软件开发 - IDE 和工具](#-ide-和工具)
+  - [软件开发 - 低代码](#-低代码)
+  - [软件开发 - 功能开关](#-功能开关)
+  - [软件开发 - 持续集成和部署](#-持续集成和部署)
+  - [软件开发 - 本地化](#-本地化)
+  - [软件开发 - 测试](#-测试)
+  - [软件开发 - 项目管理](#-项目管理)
+  - [远程桌面客户端](#客户端)
+  - [远程访问](#)
+  - [通信 - IRC](#rc)
+  - [通信 - SIP](#ip)
+  - [通信 - XMPP - Web 客户端](#mpp-web-客户端)
+  - [通信 - XMPP - 服务器](#mpp-服务器)
+  - [通信 - 定制通信系统](#制通信系统)
+  - [通信 - 电子邮件 - Web 邮件客户端](#子邮件-web-邮件客户端)
+  - [通信 - 电子邮件 - 完整解决方案](#子邮件-完整解决方案)
+  - [通信 - 电子邮件 - 邮件传输代理](#子邮件-邮件传输代理)
+  - [通信 - 电子邮件 - 邮件列表和通讯](#子邮件-邮件列表和通讯)
+  - [通信 - 电子邮件 - 邮件投递代理](#子邮件-邮件投递代理)
+  - [通信 - 社交网络和论坛](#交网络和论坛)
+  - [通信 - 视频会议](#频会议)
+  - [邮件客户端](#端)
+  - [部署自动化](#化)
+  - [配置管理](#)
+  - [配置管理数据库](#数据库)
+  - [静态网站生成器](#生成器)
+  - [预约与日程管理](#程管理)
+  - [食谱管理](#)
+- [List of Licenses](#t-of-licenses)
+- [反特性](#)
+- [外部链接](#接)
+- [贡献](#)
+- [许可证](#)
 
 --------------------
 
@@ -702,7 +702,7 @@ _相关: [Web 服务器](#web-服务器)_
 
 [任务管理](https://en.wikipedia.org/wiki/Task_management#Task_management_software)软件。
 
-_相关: [软件开发 - 项目管理](#软件开发---项目管理), [工单](#工单)_
+_相关: [软件开发 - 项目管理](#软件开发-项目管理), [工单](#工单)_
 
 - [4ga Boards](https://4gaboards.com) - 简单直观的实时看板管理，用于直观的任务跟踪。提供优雅的暗色模式、可折叠的待办事项列表和多任务工具，以大幅提升团队生产力。 ([演示](https://demo.4gaboards.com), [源代码](https://github.com/RARgames/4gaBoards)) `MIT` `Node.js/Docker/K8S`
 - [AppFlowy](https://appflowy.io/) - 为不同项目构建详细的待办事项列表，并跟踪每项状态（Notion 的替代品）。 ([源代码](https://github.com/AppFlowy-IO/appflowy)) `AGPL-3.0` `Rust/Dart/Docker`
@@ -781,7 +781,7 @@ _相关: [财务与预算管理](#财务与预算管理), [库存管理](#库存
 
 用于提交[摘要](https://en.wikipedia.org/wiki/Abstract_management)和准备/管理学术会议的软件。
 
-_相关: [通信 - 视频会议](#通信---视频会议)_
+_相关: [通信 - 视频会议](#通信-视频会议)_
 
 - [indico](https://getindico.io/) - 功能丰富的会议管理系统，诞生于 CERN（万维网的发源地）。 ([演示](https://sandbox.getindico.io/), [源代码](https://github.com/indico/indico)) `MIT` `Python`
 - [motion.tools (Antragsgrün)](https://motion.tools/) - 管理（政治）大会的动议和修正案。 ([演示](https://sandbox.motion.tools/createsite), [源代码](https://github.com/CatoTH/antragsgruen)) `AGPL-3.0` `PHP/Docker`
@@ -813,8 +813,8 @@ _相关: [通信 - 视频会议](#通信---视频会议)_
 - [WeeWX](https://weewx.com/) - 用于您的气象站的开源软件。 ([演示](https://weewx.com/showcase.html), [源代码](https://github.com/weewx/weewx)) `GPL-3.0` `Python/deb`
 - [wger](https://wger.de/) - 基于Web的个人锻炼、健身和体重记录/跟踪工具。还可以用作简单的健身房管理实用工具，并提供完整的REST API。 ([演示](https://wger.de/en/dashboard), [源代码](https://github.com/wger-project/wger)) `AGPL-3.0` `Python/Docker`
 - [Workout Challenge](https://github.com/vanalmsick/workout_challenge) - 健康和健身追踪管理工具。 `GPL-3.0` `Docker`
-- [Workout Tracker](https://github.com/jovandeginste/workout-tracker) - 面向跑步与 GPX 运动数据的个人健身记录 Web 应用。 `GPL-3.0` `Docker`
 - [Workout.cool](https://workout.cool) - 健康和健身追踪管理工具。 ([源代码](https://github.com/Snouzy/workout-cool)) `GPL-3.0` `Docker`
+- [Workout Tracker](https://github.com/jovandeginste/workout-tracker) - 面向跑步与 GPX 运动数据的个人健身记录 Web 应用。 `GPL-3.0` `Docker`
 
 
 ### 内容管理系统（CMS）
@@ -1030,7 +1030,7 @@ _相关: [预约与日程管理](#预约与日程管理)_
 
 [博客](https://en.wikipedia.org/wiki/Blog)是由离散的、类日记式的文本条目（帖子）组成的讨论或信息性网站。
 
-_相关: [静态网站生成器](#静态网站生成器), [内容管理系统（CMS）](#内容管理系统（cms）)_
+_相关: [静态网站生成器](#静态网站生成器), [内容管理系统（CMS）](#内容管理系统-cms)_
 
 _另见: [WeblogMatrix](https://www.weblogmatrix.org/)_
 
@@ -1178,7 +1178,7 @@ _相关: [档案和数字保存](#档案和数字保存)_
 
 [数字媒体](https://en.wikipedia.org/wiki/Digital_media)管理工具和软件。
 
-_相关: [自动化](#自动化), [流媒体 - 音频流媒体](#流媒体---音频流媒体), [流媒体 - 多媒体流媒体](#流媒体---多媒体流媒体), [流媒体 - 视频流媒体](#流媒体---视频流媒体)_
+_相关: [自动化](#自动化), [流媒体 - 音频流媒体](#流媒体-音频流媒体), [流媒体 - 多媒体流媒体](#流媒体-多媒体流媒体), [流媒体 - 视频流媒体](#流媒体-视频流媒体)_
 
 - [Autoredact](https://github.com/karant-dev/AutoRedact) - 客户端本地 OCR 自动检测并模糊图片中敏感信息的隐私脱敏工具。 `MIT` `TypeScript`
 - [Bazarr](https://www.bazarr.media) - 字幕自动下载和管理工具。 ([源代码](https://github.com/morpheus65535/bazarr)) `GPL-3.0` `Docker`
@@ -1256,7 +1256,7 @@ _相关: [自动化](#自动化), [流媒体 - 音频流媒体](#流媒体---音
 
 [客户关系管理 (CRM)](https://en.wikipedia.org/wiki/Customer_relationship_management) 是组织用来管理、分析和改善与客户互动的战略过程。
 
-_相关: [通信 - 电子邮件 - 邮件列表和通讯](#通信---电子邮件---邮件列表和通讯), [分析](#分析), [日历和联系人](#日历和联系人)_
+_相关: [通信 - 电子邮件 - 邮件列表和通讯](#通信-电子邮件-邮件列表和通讯), [分析](#分析), [日历和联系人](#日历和联系人)_
 
 - [Atomic CRM](https://http://marmelab.com/atomic-crm/) - 客户关系和销售管理平台。 ([源代码](https://github.com/marmelab/atomic-crm)) `GPL-3.0` `Docker`
 - [Corteza](https://docs.cortezaproject.org) - 包含统一工作区、企业消息和低代码环境的CRM，可快速且安全地交付基于记录的管理解决方案。 ([演示](https://latest.cortezaproject.org), [源代码](https://github.com/cortezaproject/corteza)) `Apache-2.0` `Go`
@@ -1379,7 +1379,7 @@ _相关: [通信 - 电子邮件 - 邮件列表和通讯](#通信---电子邮件-
 
 [帮助台](https://en.wikipedia.org/wiki/Help_desk_software)、[缺陷](https://en.wikipedia.org/wiki/Bug_tracking_system)和[问题](https://en.wikipedia.org/wiki/Issue_tracking_system)跟踪软件，用于跟踪用户请求、缺陷和缺失的功能。
 
-_相关: [任务管理和待办清单](#任务管理和待办清单), [软件开发 - 项目管理](#软件开发---项目管理)_
+_相关: [任务管理和待办清单](#任务管理和待办清单), [软件开发 - 项目管理](#软件开发-项目管理)_
 
 - [ARA](https://ara.recordsansible.org) - 工单管理和 Helpdesk 客服系统。 ([源代码](https://github.com/ansible-community/ara)) `GPL-3.0` `Docker`
 - [BugPin](https://bugpin.io) - 面向 Web 应用的可视化缺陷报告与工单工具。 ([源代码](https://github.com/aranticlabs/bugpin)) `AGPL-3.0/MIT` `Docker`
@@ -1427,7 +1427,7 @@ _相关: [任务管理和待办清单](#任务管理和待办清单), [软件开
 
 [库存管理软件](https://en.wikipedia.org/wiki/Inventory_management_software)。
 
-_相关: [财务与预算管理](#财务与预算管理), [企业资源规划（ERP）](#企业资源规划（erp）)_
+_相关: [财务与预算管理](#财务与预算管理), [企业资源规划（ERP）](#企业资源规划-erp)_
 
 _另见: [awesome-sysadmin/IT资产管理](https://github.com/awesome-foss/awesome-sysadmin#it-asset-management)_
 
@@ -1895,7 +1895,7 @@ _相关: [协同办公](#协同办公)_
 
 [图书馆自动化系统](https://en.wikipedia.org/wiki/Integrated_library_system)是用于图书馆的企业资源规划系统，用于跟踪所拥有的物品、已下订单、已支付的账单以及借阅的读者。
 
-_相关: [内容管理系统（CMS）](#内容管理系统（cms）), [档案和数字保存](#档案和数字保存)_
+_相关: [内容管理系统（CMS）](#内容管理系统-cms), [档案和数字保存](#档案和数字保存)_
 
 - [Evergreen](https://evergreen-ils.org) - 面向图书馆的高度可扩展软件，帮助图书馆用户查找图书馆材料，并帮助图书馆管理、编目和流通这些材料。 ([源代码](https://github.com/evergreen-library-system/Evergreen)) `GPL-2.0` `PL/pgSQL`
 - [Koha](https://koha-community.org/) - 企业级图书馆管理系统，具有采购、流通、编目、标签打印、无网络访问时的脱机流通等模块。 ([演示](https://koha-community.org/demo/), [源代码](https://github.com/Koha-Community/Koha)) `GPL-3.0` `Perl`
@@ -1961,7 +1961,7 @@ _相关: [内容管理系统（CMS）](#内容管理系统（cms）), [档案和
 
 记录预订、查看行程、规划活动并追踪费用的旅行组织软件。
 
-_相关: [预约与日程管理](#预约与日程管理), [地图和全球定位系统（GPS）](#地图和全球定位系统（gps）)_
+_相关: [预约与日程管理](#预约与日程管理), [地图和全球定位系统（GPS）](#地图和全球定位系统-gps)_
 
 
 
@@ -2066,7 +2066,7 @@ _相关: [协同办公](#协同办公)_
 
 数字[存档](https://en.wikipedia.org/wiki/Archival_science)和[保存](https://en.wikipedia.org/wiki/Digital_preservation)软件。
 
-_相关: [备份](#备份), [内容管理系统（CMS）](#内容管理系统（cms）)_
+_相关: [备份](#备份), [内容管理系统（CMS）](#内容管理系统-cms)_
 
 _另见: [awesome-web-archiving](https://github.com/iipc/awesome-web-archiving)_
 
@@ -2104,7 +2104,7 @@ _另见: [流媒体系统列表 - Wikipedia](https://en.wikipedia.org/wiki/List_
 
 [多媒体](https://en.wikipedia.org/wiki/Multimedia)流媒体工具和软件。
 
-_相关: [流媒体 - 视频流媒体](#流媒体---视频流媒体), [流媒体 - 音频流媒体](#流媒体---音频流媒体), [媒体管理](#媒体管理)_
+_相关: [流媒体 - 视频流媒体](#流媒体-视频流媒体), [流媒体 - 音频流媒体](#流媒体-音频流媒体), [媒体管理](#媒体管理)_
 
 - [ClipBucket](https://clipbucket.fr/) - 在几分钟内启动自己的视频分享网站（YouTube/Netflix 克隆）。 ([演示](https://demo.clipbucket.oxygenz.fr/), [源代码](https://github.com/MacWarrior/clipbucket-v5)) `AAL` `Docker/PHP`
 - [cmyflix](https://github.com/farfalleflickan/cmyflix) - 简洁的 Plex/Jellyfin 替代品，用于视频流传输。 `AGPL-3.0` `C/deb`
@@ -2135,7 +2135,7 @@ _相关: [流媒体 - 视频流媒体](#流媒体---视频流媒体), [流媒体
 
 [视频](https://en.wikipedia.org/wiki/Video)流媒体工具和软件。
 
-_相关: [视频监控](#视频监控), [流媒体 - 多媒体流媒体](#流媒体---多媒体流媒体), [相册](#相册), [媒体管理](#媒体管理)_
+_相关: [视频监控](#视频监控), [流媒体 - 多媒体流媒体](#流媒体-多媒体流媒体), [相册](#相册), [媒体管理](#媒体管理)_
 
 - [Agregarr](https://github.com/agregarr/agregarr) - Plex 合集管理器，定期用各类来源的合集更新首页与推荐内容。 `GPL-3.0` `TypeScript`
 - [Aurral](https://aurral.org) - 在自己的服务器上发现、获取并播放音乐的工具。 ([源代码](https://github.com/lklynet/aurral)) `GPL-3.0` `JavaScript`
@@ -2310,7 +2310,7 @@ _相关: [媒体管理](#媒体管理)_
 
 多人游戏服务器和[浏览器游戏](https://en.wikipedia.org/wiki/Browser_game)。
 
-_相关: [游戏 - 管理工具和控制面板](#游戏---管理工具和控制面板)_
+_相关: [游戏 - 管理工具和控制面板](#游戏-管理工具和控制面板)_
 
 - [0 A.D.](https://play0ad.com/) - 跨平台的古代战争即时战略游戏。 ([源代码](https://gitea.wildfiregames.com/0ad/0ad)) `MIT/GPL-2.0/Zlib` `C++/C/deb`
 - [A Dark Room](https://github.com/doublespeakgames/adarkroom) - 适用于浏览器的极简主义文本冒险游戏。 ([演示](https://adarkroom.doublespeakgames.com/)) `MPL-2.0` `JavaScript`
@@ -2527,7 +2527,7 @@ _相关: [自动化](#自动化)_
 
 [电子商务](https://en.wikipedia.org/wiki/E-commerce)软件。
 
-_相关: [社区支持农业（CSA）](#社区支持农业（csa）)_
+_相关: [社区支持农业（CSA）](#社区支持农业-csa)_
 
 - [Aimeos](https://aimeos.org/) - 用于构建自定义网店、市场和复杂 B2B 应用的电子商务框架，可与 Laravel 集成并扩展到数十亿商品。 ([演示](https://demo.aimeos.org/), [源代码](https://github.com/aimeos/aimeos)) `LGPL-3.0/MIT` `PHP`
 - [Bagisto](https://bagisto.com/en/) - 领先的 Laravel 开源电子商务框架，具备多库存来源、税收、本地化、Dropshipping 等令人兴奋的功能。 ([演示](https://demo.bagisto.com/), [源代码](https://github.com/bagisto/bagisto)) `MIT` `PHP`
@@ -2671,7 +2671,7 @@ _相关: [个人仪表板](#个人仪表板)_
 
 “[相册软件](https://en.wikipedia.org/wiki/Gallery_Software) 是帮助用户发布或分享照片、图片、视频或其他数字媒体的软件。”
 
-_相关: [静态网站生成器](#静态网站生成器), [流媒体 - 视频流媒体](#流媒体---视频流媒体), [内容管理系统（CMS）](#内容管理系统（cms）)_
+_相关: [静态网站生成器](#静态网站生成器), [流媒体 - 视频流媒体](#流媒体-视频流媒体), [内容管理系统（CMS）](#内容管理系统-cms)_
 
 - [Bibliotheca](https://github.com/pickles4evaaaa/bibliotheca) - 照片管理和相册展示平台。 `MIT` `Docker`
 - [Chevereto](https://chevereto.com/) - 终极图片分享软件。在短短几分钟内创建您自己的个人图像托管网站。 ([源代码](https://github.com/chevereto/chevereto)) `AGPL-3.0` `PHP/Docker`
@@ -2945,7 +2945,7 @@ _另见: [awesome-sysadmin/Monitoring](https://github.com/awesome-foss/awesome-s
 
 [自动化](https://en.wikipedia.org/wiki/Automation)软件，旨在减少人类在流程中的干预。
 
-_相关: [物联网（IoT）](#物联网（iot）), [软件开发 - 持续集成和部署](#软件开发---持续集成和部署), [媒体管理](#媒体管理)_
+_相关: [物联网（IoT）](#物联网-iot), [软件开发 - 持续集成和部署](#软件开发-持续集成和部署), [媒体管理](#媒体管理)_
 
 - [Activepieces](https://www.activepieces.com) - 无代码业务自动化工具，类似于 Zapier 或 Tray。例如，您可以为每个新的 Trello 卡片发送 Slack 通知。 ([源代码](https://github.com/activepieces/activepieces)) `MIT` `Docker`
 - [AI-Git-Bot](https://gitbot.eu) `⚠` - 面向 Git 仓库的 AI 工作流自动化，为 Gitea、GitHub、GitLab、Bitbucket 和 Azure DevOps 提供 PR 审查、测试生成、议题优化、编码智能体、文档与翻译同步。 ([源代码](https://github.com/tmseidel/ai-git-bot/)) `MIT` `Java/Docker`
@@ -3116,7 +3116,7 @@ _另见: [Awesome-Tunneling](https://github.com/anderspitman/awesome-tunneling)_
 
 视频监控，也称为[闭路电视（CCTV）](https://en.wikipedia.org/wiki/Closed-circuit_television)，是在需要额外安全性或持续监视的区域使用视频摄像机进行监控的技术。
 
-_相关: [流媒体 - 视频流媒体](#流媒体---视频流媒体)_
+_相关: [流媒体 - 视频流媒体](#流媒体-视频流媒体)_
 
 - [Bluecherry](https://github.com/bluecherrydvr/bluecherry-apps) - 支持IP和模拟摄像机的闭路电视（CCTV）软件应用程序。 `GPL-2.0` `PHP`
 - [Frigate](https://frigate.video/) - 使用本地处理的人工智能监控您的安全摄像头。 ([源代码](https://github.com/blakeblackshear/frigate)) `MIT` `Docker/Python/Node.js`
@@ -3137,7 +3137,7 @@ _相关: [流媒体 - 视频流媒体](#流媒体---视频流媒体)_
 
 [资金管理](https://en.wikipedia.org/wiki/Money_management)和预算软件。
 
-_相关: [库存管理](#库存管理), [企业资源规划（ERP）](#企业资源规划（erp）)_
+_相关: [库存管理](#库存管理), [企业资源规划（ERP）](#企业资源规划-erp)_
 
 - [Actual](https://actualbudget.org) - 本地优先的个人理财工具，基于零基预算，支持多设备同步、自定义规则、手动导入交易（支持 QIF、OFX 和 QFX 文件），并可选与多家银行自动同步。 ([源代码](https://github.com/actualbudget/actual)) `MIT` `Node.js/Docker`
 - [Beancount Gs](https://github.com/BaoXuebin/beancount-gs) - 个人或企业财务与预算管理工具。 `MIT` `Docker`
@@ -3309,7 +3309,7 @@ _相关: [库存管理](#库存管理), [企业资源规划（ERP）](#企业资
 
 [集成开发环境 (IDE)](https://en.wikipedia.org/wiki/Integrated_development_environment) 是一种为计算机程序员提供全面开发工具的软件应用程序。
 
-_相关: [软件开发 - 低代码](#软件开发---低代码)_
+_相关: [软件开发 - 低代码](#软件开发-低代码)_
 
 - [Apktool](https://github.com/iBotPeaches/Apktool) - Android APK 文件逆向工程工具。 `MIT` `Java`
 - [Atheos](https://www.atheos.io) - 一个基于Web的 IDE 框架，占用空间小、要求最低，是 Codiad 的延续。 ([源代码](https://github.com/Atheos/Atheos)) `MIT` `PHP/Docker`
@@ -3351,7 +3351,7 @@ _相关: [软件开发 - 低代码](#软件开发---低代码)_
 
 [低代码](https://en.wikipedia.org/wiki/Low-code_development_platform) 开发平台 (LCDP) 提供一个通过图形用户界面创建应用软件的开发环境。
 
-_相关: [软件开发 - IDE 和工具](#软件开发---ide-和工具)_
+_相关: [软件开发 - IDE 和工具](#软件开发-ide-和工具)_
 
 - [Apitable](https://github.com/apitable/apitable) - 面向 API 的低代码协作表格平台。 `MIT` `TypeScript`
 - [Appsmith](https://www.appsmith.com/) - 构建管理面板、CRUD 应用和工作流。以 10 倍速度构建所需的一切。 ([源代码](https://github.com/appsmithorg/appsmith)) `Apache-2.0` `Java/Docker/K8S`
@@ -3374,7 +3374,7 @@ _相关: [软件开发 - IDE 和工具](#软件开发---ide-和工具)_
 
 软件开发中的[功能开关](https://en.wikipedia.org/wiki/Feature_toggle)为维护源代码中多个功能分支提供了一种替代方案。
 
-_相关: [软件开发 - IDE 和工具](#软件开发---ide-和工具)_
+_相关: [软件开发 - IDE 和工具](#软件开发-ide-和工具)_
 
 - [Featbit](https://www.featbit.co/) - 企业级功能开关平台，支持自托管。 ([源代码](https://github.com/featbit/featbit)) `MIT` `Docker/K8S`
 - [Flagsmith](https://flagsmith.com) - 用于为你的应用程序添加功能开关的仪表盘、API 和 SDK（LaunchDarkly 的替代方案）。 ([源代码](https://github.com/flagsmith/flagsmith)) `BSD-3-Clause` `Docker/K8S`
@@ -3580,7 +3580,7 @@ _相关: [工单](#工单), [任务管理和待办清单](#任务管理和待办
 - [Centrifugo](https://centrifugal.dev/) - 语言无关的实时消息（Websocket或SockJS）服务器。 ([演示](https://github.com/centrifugal/centrifugo#demo), [源代码](https://github.com/centrifugal/centrifugo)) `MIT` `Go/Docker/K8S`
 - [Chitchatter](https://chitchatter.im/) - 一个点对点的聊天应用，无需服务器，去中心化且消息短暂。 ([源代码](https://github.com/jeremyckahn/chitchatter)) `GPL-2.0` `Node.js`
 - [Conduit](https://conduit.rs/) - 由Matrix支持的简单、快速且可靠的聊天服务器。 ([源代码](https://gitlab.com/famedly/conduit)) `Apache-2.0` `Rust`
-- [Continuwuity](https://continuwuity.org/) - 社区驱动的 Matrix 家庭服务器，专注于用户体验和新功能（conduwuit 的延续，Conduit 的分支）。 ([源代码](https://forgejo.ellis.link/continuwuation/continuwuity)) `Apache-2.0` `Rust/Docker/K8S/deb`
+- [Continuwuity](https://continuwuity.org/) - 社区驱动的 Matrix 主服务器，专注于用户体验。 ([源代码](https://forgejo.ellis.link/continuwuation/continuwuity)) `Apache-2.0` `Rust/Docker/K8S/deb/Nix`
 - [Databag](https://github.com/balzack/databag) - 面向 Web、iOS 和 Android 的联合、端到端加密的消息服务，支持文本、照片、视频以及 WebRTC 视频和音频通话。 `Apache-2.0` `Docker`
 - [Element](https://element.io) - 用于Web、iOS和Android的功能齐全的Matrix客户端。 ([源代码](https://github.com/element-hq/element-web)) `Apache-2.0` `Node.js`
 - [Fizzy](https://fizzy.do) - 轻量级即时通讯平台。 ([源代码](https://github.com/basecamp/fizzy)) `GPL-3.0` `Docker`
@@ -3685,7 +3685,7 @@ _相关: [工单](#工单), [任务管理和待办清单](#任务管理和待办
 
 [邮件列表](https://en.wikipedia.org/wiki/Mailing_list)服务器和群发邮件软件 - 一条消息发送给多个接收者。
 
-_相关: [客户关系管理（CRM）](#客户关系管理（crm）)_
+_相关: [客户关系管理（CRM）](#客户关系管理-crm)_
 
 - [HyperKitty](https://wiki.list.org/HyperKitty) - 访问 GNU Mailman v3 存档。 ([演示](https://lists.mailman3.org/), [源代码](https://gitlab.com/mailman/hyperkitty)) `GPL-3.0` `Python`
 - [Keila](https://www.keila.io) - 可靠且易于使用的新闻通讯工具（Mailchimp 和 Sendinblue 的替代品）。 ([演示](https://app.keila.io), [源代码](https://github.com/pentacent/keila)) `AGPL-3.0` `Docker`
@@ -3762,7 +3762,6 @@ _相关: [客户关系管理（CRM）](#客户关系管理（crm）)_
 - [Misskey](https://misskey.io/) - 去中心化的类应用微博服务器/社交网络服务，适用于 Fediverse，使用 ActivityPub 协议，类似于 GNU social 和 Mastodon。 ([源代码](https://github.com/misskey-dev/misskey)) `AGPL-3.0` `Node.js/Docker`
 - [Moltbot](https://github.com/moltbot/moltbot) - 能真正执行任务的跨平台 AI 助手。 `MIT` `Docker`
 - [Moltis](https://github.com/moltis-org/moltis) - 使用 Rust 编写并注重安全的持久化个人智能体服务。 `MIT` `Docker`
-- [Moments](https://github.com/kingwrcy/moments) - 极简朋友圈。 `MIT` `Docker`
 - [Movim](https://movim.eu/) - 现代化的联邦社交网络，基于 XMPP，具有完整的群聊、订阅和微博功能。 ([源代码](https://github.com/movim/movim)) `AGPL-3.0` `PHP/Docker`
 - [Muximux](https://github.com/mescon/Muximux) - 自托管家庭实验室仪表板，可选内置反向代理让不支持 iframe 的应用也能嵌入。 `MIT` `Docker`
 - [MyBB](https://mybb.com/) - 免费、可扩展的论坛软件包。 ([源代码](https://github.com/mybb/mybb)) `LGPL-3.0` `PHP`
@@ -3898,7 +3897,7 @@ _相关: [会议管理](#会议管理)_
 
 **请访问 [staticsitegenerators.bevry.me](https://staticsitegenerators.bevry.me), [staticgen.com](https://www.staticgen.com)**
 
-_相关: [博客平台](#博客平台), [相册](#相册), [内容管理系统（CMS）](#内容管理系统（cms）)_
+_相关: [博客平台](#博客平台), [相册](#相册), [内容管理系统（CMS）](#内容管理系统-cms)_
 
 
 
