@@ -1976,11 +1976,11 @@ _相关: [协同办公](#协同办公)_
 - [Baïkal](https://sabre.io/baikal/) - 基于 sabre/dav 的轻量级 CalDAV 和 CardDAV 服务器。 ([源代码](https://github.com/sabre-io/Baikal)) `GPL-3.0` `PHP`
 - [DAViCal](https://www.davical.org/) - 用于日历共享（CalDAV）的服务器，使用 PostgreSQL 数据库作为数据存储。 ([源代码](https://gitlab.com/davical-project/davical)) `GPL-2.0` `PHP/deb`
 - [Davis](https://github.com/tchapi/davis) - 一个简单、可 Docker 化且完全可翻译的 sabre/dav 管理界面，基于 Symfony 5 和 Bootstrap 4，受 Baïkal 启发。 `MIT` `PHP`
-- [FluidCalendar](https://github.com/dotnetfactory/fluid-calendar) - 自托管的日历聚合与前端展示应用。 `GPL-3.0` `Docker`
+- [FluidCalendar](https://github.com/dotnetfactory/fluid-calendar) - 自托管的日历与任务管理应用。 `GPL-3.0` `Docker`
 - [Frigate-Notify](https://frigate-notify.0x2142.com/) - 为 Frigate NVR 提供事件通知的工具。 ([源代码](https://github.com/0x2142/frigate-notify)) `Apache-2.0` `Docker`
 - [Infisical Community Edition](https://infisical.com/) - 平台用于管理机密、证书和特权访问。 ([源代码](https://github.com/Infisical/infisical)) `MIT` `Docker/K8S/deb`
 - [Keeper.sh](https://keeper.sh/) - 日历同步工具，可通过 iCal/ICS 或 OAuth 在不同日历来源之间拉取和推送事件，支持匿名忙/闲状态。 ([源代码](https://github.com/ridafkih/keeper.sh)) `AGPL-3.0` `Docker`
-- [Luna](https://github.com/Opisek/luna) - 自托管的日历聚合与前端展示应用。 `GPL-3.0` `Docker`
+- [Luna](https://github.com/Opisek/luna) - 聚合多个日历源的自托管日历前端。 `GPL-3.0` `Docker`
 - [Manage My Damn Life](https://intri.in/manage-my-damn-life/) - Manage my Damn Life（MMDL）是一个用于管理 CalDAV 任务和日历的自托管前端。 ([源代码](https://github.com/intri-in/manage-my-damn-life-nextjs)) `GPL-3.0` `Node.js/Docker`
 - [Ontime](https://www.getontime.no) - 面向现场活动的开源计时与舞台管理工具。 ([源代码](https://github.com/cpvalente/ontime)) `GPL-3.0` `Docker`
 - [Radicale](https://radicale.org/) - 简单的日历和联系人服务器，管理开销极低。 ([源代码](https://github.com/Kozea/Radicale)) `GPL-3.0` `Python/deb`
@@ -2487,7 +2487,7 @@ _相关: [自动化](#自动化)_
 - [Maigret](https://github.com/soxoj/maigret) - 通过用户名在数千个网站上收集个人公开信息的调查工具。 `MIT` `Docker`
 - [Mcphub](https://github.com/samanhappy/mcphub) - 自托管 MCP 网关与控制平面，用于连接、控制和操作 MCP 服务器。 `MIT` `Docker`
 - [MedAssist](https://github.com/njic/medassist) - 个人用药提醒与管理助手。 `MIT` `Docker`
-- [Minipaint](https://github.com/viliusle/miniPaint) - 在线图片编辑器。 `MIT` `Docker`
+- [Minipaint](https://github.com/viliusle/miniPaint) - 轻量的在线图片编辑工具。 `MIT` `Docker`
 - [Mirofish](https://github.com/666ghj/MiroFish) - 简洁通用的群体智能引擎。 `MIT` `Docker`
 - [Mumuainovel](https://github.com/xiamuceer-j/MuMuAINovel) - 基于 AI 的小说创作助手。 `MIT` `Docker`
 - [New Api](https://github.com/Calcium-Ion/new-api) - 开源的大模型 API 网关，兼容 OpenAI、Claude、Gemini 等接口。 `MIT` `Docker`
@@ -2699,7 +2699,7 @@ _相关: [静态网站生成器](#静态网站生成器), [流媒体 - 视频流
 - [Memtly](https://docs.memtly.com/) - 活动照片分享平台与图库，带有幻灯片功能，宾客可通过二维码浏览和分享回忆。 ([演示](https://demo.memtly.com/), [源代码](https://github.com/Memtly/Memtly.Community)) `GPL-3.0` `C#/Docker`
 - [Nextcloud Memories](https://memories.gallery/) - 快速、现代化和先进的照片管理套件。作为Nextcloud应用运行。 ([演示](https://demo.memories.gallery/apps/memories/), [源代码](https://github.com/pulsejet/memories)) `AGPL-3.0` `PHP`
 - [Photofield](https://github.com/SmilyOrg/photofield) - 实验性的快速照片查看器。 `MIT` `Docker/Go`
-- [Photopea](https://github.com/photopea/photopea) - 在线图片编辑器。 `MIT` `Docker`
+- [Photopea](https://github.com/photopea/photopea) - 兼容 PSD 等格式的在线图片编辑器。 `MIT` `Docker`
 - [PhotoPrism](https://photoprism.org) - 由Go和Google TensorFlow支持的个人照片管理。浏览、组织和共享您的个人照片集，使用最新技术自动标记和查找图片。 ([演示](https://demo.photoprism.app/library/browse), [源代码](https://github.com/photoprism/photoprism)) `AGPL-3.0` `Go/Docker`
 - [Photoshow](https://github.com/thibaud-rohmer/PhotoShow) - 支持拖拽上传的 PHP Web 相册。 `MIT` `Docker`
 - [Photoview](https://photoview.github.io/) - 面向个人服务器的简洁且用户友好的照片图库。它专为摄影师打造，旨在提供一种轻松、快速的目录浏览方式，即使面对成千上万张高分辨率照片也能流畅使用。 ([演示](https://photoview.github.io/), [源代码](https://github.com/photoview/photoview)) `GPL-3.0` `Go/Docker`
