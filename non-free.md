@@ -311,7 +311,7 @@
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
-- [Bamboo](https://www.atlassian.com/software/bamboo) - 持续集成服务器。 `⊘ Proprietary` `Java`
+- [Bamboo](https://www.atlassian.com/software/bamboo) - Atlassian 的持续集成与持续部署服务器（专有软件）。 `⊘ Proprietary` `Java`
 - [BrowserStack Automate TurboScale](https://www.browserstack.com/automate-turboscale) - 可扩展的浏览器自动化网格，在您的云上（AWS、GCP 和 Azure）支持 Selenium 和 Playwright，用于软件开发测试。 `⊘ Proprietary` `Docker`
 - [Moon](https://aerokube.com/moon/) - 在 Kubernetes 或 Openshift 中高效运行的 Selenium 协议实现。 `⊘ Proprietary` `Go`
 - [Sentry Self-Hosted](https://github.com/getsentry/self-hosted) - 强大的错误跟踪平台，支持多种编程语言，具有强大的 API。 ([源代码](https://github.com/getsentry/sentry)) `BUSL-1.1` `Python`
