@@ -321,13 +321,13 @@
 
 **[`^        返回顶部        ^`](##awesome-selfhosted---non-free-software)**
 
-- [Active Collab](https://activecollab.com/) - 项目管理。 `⊘ Proprietary` `PHP`
+- [Active Collab](https://activecollab.com/) - 面向团队的项目管理与协作平台，支持任务、文档与时间跟踪。 `⊘ Proprietary` `PHP`
 - [BitBucket Server](https://www.atlassian.com/software/bitbucket/enterprise/data-center) - 企业级 Git 解决方案（GitLab 的替代品）。 `⊘ Proprietary` `Java`
 - [Buddy Enterprise](https://buddy.works/) - Git 和持续集成/交付平台。 `⊘ Proprietary` `Node.js/Java`
 - [Crucible](https://www.atlassian.com/software/crucible) - 同行代码审查应用程序。 `⊘ Proprietary` `Java`
 - [eigenfocus](https://eigenfocus.com/) - 项目管理、计划和时间跟踪应用。从个人项目到多成员团队，Eigenfocus 适应您的工作流程。 ([源代码](https://github.com/Eigenfocus/eigenfocus)) `⊘ Proprietary` `Docker`
 - [Kanban Tool](https://kanbantool.com/kanban-tool-on-site) - 具有时间跟踪功能的高级看板工具。 `⊘ Proprietary` `Ruby`
-- [Kantree](https://kantree.io) - 工作管理和协作。 `⊘ Proprietary` `Python`
+- [Kantree](https://kantree.io) - 基于看板的工作管理与团队协作平台。 `⊘ Proprietary` `Python`
 - [Solo](https://www.getsoloapp.com/) - 为自由职业者创建的免费项目管理应用。创建联系人、管理任务、上传文件、跟踪项目进展并记笔记。 ([演示](https://www.getsoloapp.com/demo/)) `⊘ Proprietary` `PHP`
 
 
