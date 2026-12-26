@@ -801,7 +801,6 @@ _相关: [通信 - 视频会议](#通信-视频会议)_
 - [Endurain](https://docs.endurain.com/) - 健身追踪服务，旨在让用户完全控制他们的数据和托管环境。 ([源代码](https://codeberg.org/endurain-project/endurain)) `AGPL-3.0` `Docker`
 - [Fasttrack](https://github.com/theqldcoalminer/fasttrack) - 用于记录禁食与体重变化的自托管应用。 `MIT` `Docker`
 - [FitTrackee](https://docs.fittrackee.org/) - 简单的锻炼/活动跟踪器。 ([源代码](https://github.com/SamR1/FitTrackee)) `AGPL-3.0` `Python/Docker`
-- [Flint](https://github.com/0xchasercat/flint) - 自托管的个人财务与记账工具。 `GPL-3.0` `Docker`
 - [Garmin Grafana](https://github.com/arpanghosh8453/garmin-grafana) - Garmin 健康数据的 Grafana 可视化仪表板。 `GPL-3.0` `Docker`
 - [Habitica](https://habitica.com/) - 将你的目标变成角色扮演游戏的习惯追踪应用。 ([源代码](https://github.com/HabitRPG/habitica)) `GPL-3.0/CC-BY-SA-3.0` `Node.js/Docker`
 - [MediKeep](https://github.com/afairgiant/MediKeep) - 轻量自托管的个人医疗信息管理应用。 `GPL-3.0` `Docker`
@@ -1012,7 +1011,6 @@ _相关: [预约与日程管理](#预约与日程管理)_
 - [Digiwall](https://digiwall.app/) - 为面对面或远程工作创建多媒体协作墙（法语文档）. ([源代码](https://codeberg.org/ladigitale/digiwall)) `AGPL-3.0` `Node.js`
 - [egroupware](https://www.egroupware.org/) - 软件套件包括日历、通讯录、记事本、项目管理工具、客户关系管理工具（CRM）、知识管理工具、维基和内容管理系统（CMS）。 ([源代码](https://github.com/EGroupware/egroupware)) `GPL-2.0` `PHP`
 - [Group Office](https://www.group-office.com) - 企业级CRM和群件工具。与同事和客户在线共享项目、日历、文件和电子邮件。 ([源代码](https://github.com/Intermesh/groupoffice/)) `AGPL-3.0` `PHP`
-- [HymnoScribe](https://hymnoscribe.de) - 赞美诗与歌谱编排书写工具。 ([源代码](https://github.com/Revisor01/HymnoScribe)) `Apache-2.0` `Docker`
 - [Oikos](https://github.com/ulsklyc/oikos) - 自托管的家庭规划中心，整合任务、日历、预算、餐食与健康管理。 `MIT` `Docker`
 - [Openmeetings](https://openmeetings.apache.org/index.html) - 使用 Red5 流媒体服务器的 API 功能实现视频会议、即时消息、白板、协作文档编辑及其他群组协作工具。 ([源代码](https://github.com/apache/openmeetings)) `Apache-2.0` `Java`
 - [Skyoffice](https://github.com/kevinshen56714/SkyOffice) - 基于 Phaser 与 WebRTC 的沉浸式虚拟办公室。 `MIT` `Docker`
@@ -1317,7 +1315,6 @@ _相关: [通信 - 电子邮件 - 邮件列表和通讯](#通信-电子邮件-�
 - [Dockpeek](https://github.com/dockpeek/dockpeek) - 跨主机查看和访问 Docker 容器 Web 界面与更新状态的仪表板。 `Apache-2.0` `Docker`
 - [DockTail](https://docktail.org) - 基于标签为 Docker 容器自动配置 Tailscale 服务。 ([源代码](https://github.com/marvinvr/docktail)) `GPL-3.0` `Docker`
 - [Dockwatch](https://dockwatch.wiki) - 带 Web 界面的 Docker 容器自动管理与通知工具。 ([源代码](https://github.com/Notifiarr/dockwatch)) `GPL-3.0` `Docker`
-- [Doku](https://github.com/amerkurev/doku) - Docker 磁盘占用监控仪表板。 `Apache-2.0` `Docker`
 - [ImgCompress](https://imgcompress.karimzouine.com) - 完全运行于 Docker 的图像处理工具，支持压缩、格式转换、调整尺寸、批量处理，以及使用本地 AI 去除背景。 ([源代码](https://github.com/karimz1/imgcompress)) `GPL-3.0` `Docker`
 - [Lazydocker](https://github.com/jesseduffield/lazydocker) - 在终端中管理 Docker 容器与镜像的图形化工具。 `MIT` `Go`
 - [LoggiFly](https://clemcer.github.io/LoggiFly/) - 监控 Docker 容器日志并发送告警的工具。 ([源代码](https://github.com/clemcer/LoggiFly)) `GPL-3.0` `Docker`
@@ -1731,7 +1728,6 @@ _相关: [协同办公](#协同办公)_
 - [All In One](https://github.com/nextcloud/all-in-one) - Nextcloud 官方一体化安装镜像，内置大部分功能组件。 `MIT` `PHP/Docker`
 - [Cloud Commander](https://cloudcmd.io) - 带有终端与编辑器的 Web 端文件管理器。 ([源代码](https://github.com/coderaiser/cloudcmd)) `GPL-3.0` `JavaScript/Docker`
 - [Cloudsaver](https://github.com/jiangrui1994/CloudSaver) - 一个基于 Vue 3 + Express 的网盘资源搜索与转存工具。 `MIT` `TypeScript`
-- [Compose Craft](https://composecraft.com) - 可视化编写和管理 Docker Compose 文件的工具。 ([源代码](https://github.com/composecraft/composecraft)) `Apache-2.0` `Docker`
 - [Convert to it!](https://github.com/p2r3/convert) - 通用在线文件转换工具。 `GPL-3.0` `TypeScript`
 - [Dock-Dploy](https://docker-compose.hhf.technology) - 用于构建、管理和转换 Docker Compose 配置的 Web 工具。 ([源代码](https://github.com/hhftechnology/Dock-Dploy)) `GPL-3.0` `Docker`
 - [Dockman](https://dockman.radn.dev/) - 面向家庭实验室的 Docker Compose 管理工具。 ([源代码](https://github.com/RA341/dockman)) `GPL-3.0` `Docker`
@@ -3750,7 +3746,6 @@ _相关: [客户关系管理（CRM）](#客户关系管理-crm)_
 - [Iceshrimp.NET](https://iceshrimp.net) - 基于 ActivityPub 协议通信的联邦式微博客服务器。 ([源代码](https://iceshrimp.dev/iceshrimp/iceshrimp.net)) `EUPL-1.2` `.NET/C#/Docker`
 - [Iptv Checker](https://github.com/zhimin-dev/iptv-checker) - IPTV 播放列表可用性检测工具，支持 Docker 与命令行。 `MIT` `TypeScript`
 - [Isso](https://isso-comments.de/) - 用Python和JavaScript编写的轻量级评论服务器。旨在成为Disqus的即插即用替代方案。 ([源代码](https://github.com/isso-comments/isso)) `MIT` `Python/Docker`
-- [Kimi Free Api](https://github.com/LLM-Red-Team/kimi-free-api) - 将 Kimi 官网接口转换为标准 API 的代理服务。 `MIT` `Docker`
 - [Ktistec](https://github.com/toddsundsted/ktistec) - 面向个人和小型群体的 ActivityPub 服务器。 `GPL-3.0` `Crystal`
 - [LanguageTool](https://languagetool.org/) - 适用于20多种语言的校对工具。它能发现许多简单拼写检查器无法检测到的错误。 ([源代码](https://github.com/languagetool-org/languagetool), [客户端](https://languagetool.org/insights/post/product-windows-app/)) `LGPL-2.1` `Java/Docker`
 - [Lemmy](https://join-lemmy.org/) - 联邦宇宙的链接聚合器（Reddit 的替代品）。 ([源代码](https://github.com/LemmyNet/lemmy)) `AGPL-3.0` `Docker/Rust`
